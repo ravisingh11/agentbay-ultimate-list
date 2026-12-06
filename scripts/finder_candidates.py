@@ -4,12 +4,14 @@ import base64
 import datetime
 import hashlib
 import json
+from pathlib import Path
 import re
 import subprocess
 import uuid
 from urllib.parse import unquote, urlsplit
 
 MAX_ADDITIONS = 50
+SOURCE_HOLDS = frozenset(json.loads((Path(__file__).resolve().parents[1]/'data/refresh-source-holds.json').read_text()))
 REPOSITORY = re.compile(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z')
 SHA = re.compile(r'[0-9a-f]{40}\Z')
 EXCLUDED = {'test','tests','testdata','test-data','test_data','fixtures','template','templates','node_modules','vendor'}
@@ -93,7 +95,7 @@ def propose(index, rows, curation, providers, verify=inspect, now=None, limit=MA
             raise ValueError('Unsafe finder path')
         # Older accepted finder snapshots can contain internal fixtures. They
         # are not install candidates and must not block unrelated valid sources.
-        if any(p.casefold() in EXCLUDED for p in path.split('/')):
+        if repo.casefold() in SOURCE_HOLDS or any(p.casefold() in EXCLUDED for p in path.split('/')):
             deferred += 1
             continue
         if key in known or key in excluded or key in seen or blob in seen_blobs or blob in represented_blobs:

@@ -14,6 +14,7 @@ import subprocess
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORIGIN = 'https://agentbay.io'
 PREFERRED_PROVIDERS = json.loads((ROOT/'data/preferred-providers.json').read_text())
+SOURCE_HOLDS = frozenset(json.loads((ROOT/'data/refresh-source-holds.json').read_text()))
 PATHS = ['catalog.json', 'legacy-catalog.json', 'catalog-enrichment.json',
          'repository-status.json', 'catalog-edits-snapshot.json', 'skill-repository-metadata.json', 'api/catalog', 'api/visibility', 'api/github-metadata']
 # Maintained metadata for curated projects supplied by the upstream compatibility feed.
@@ -570,6 +571,20 @@ def augment(existing, incoming, aliases):
             'removed_automatically': 0}
 
 
+def defer_held_sources(existing, incoming, aliases):
+    held_ids = {row['id'] for row in existing
+                if (repo_key(row['repository_url']) or '').casefold() in SOURCE_HOLDS}
+    accepted, deferred = [], []
+    for row in incoming:
+        repo = (repo_key(row['repository_url']) or '').casefold()
+        if repo in SOURCE_HOLDS or aliases.get(row['id'], row['id']) in held_ids:
+            deferred.append({'id': row['id'], 'repository': row['repository_url'],
+                             'reason': 'maintainer_hold'})
+        else:
+            accepted.append(row)
+    return accepted, deferred
+
+
 def refresh_review(existing, incoming, merged, aliases):
     before = {r['id']: r for r in existing}
     after = {r['id']: r for r in merged}
@@ -933,8 +948,10 @@ def main():
         if not incoming: raise ValueError('Empty upstream result; preserving current catalog')
         validate_rows(incoming)
         before = current
+        incoming, held = defer_held_sources(before, incoming, aliases)
         current, delta = augment(current, incoming, aliases)
         review = refresh_review(before, incoming, current, aliases)
+        review['held_upstream_records'] = held
         now = datetime.datetime.now(datetime.timezone.utc).isoformat()
         manifest['upstream'] = {'url':ORIGIN,'imported_at':now,
             'mode':'packaged_snapshot' if args.snapshot else 'live_api',

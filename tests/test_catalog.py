@@ -35,6 +35,17 @@ def evidence():
 
 
 class MaintenanceTests(unittest.TestCase):
+    def test_refresh_defers_held_sources_and_renames_of_retained_ids(self):
+        previous = row('held', repository_url='https://github.com/meta/pyrefly')
+        incoming = [row('alias', repository_url='https://github.com/example/other'),
+                    row('new-held', repository_url='https://github.com/pyrefly-org/pyrefly'),
+                    row('unrelated')]
+        accepted, held = catalog.defer_held_sources([previous], incoming, {'alias': 'held'})
+        self.assertEqual([item['id'] for item in held], ['alias', 'new-held'])
+        self.assertTrue(all(item['reason'] == 'maintainer_hold' for item in held))
+        merged, _ = catalog.augment([previous], accepted, {'alias': 'held'})
+        self.assertEqual(merged, [previous, incoming[2]])
+
     def test_refresh_review_names_retained_records_and_resolves_aliases(self):
         before = [row('keep'), row('absent', name='Review this source')]
         incoming = [row('alias', name='Updated'), row('new')]

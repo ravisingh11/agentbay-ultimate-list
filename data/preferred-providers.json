@@ -93,6 +93,13 @@
       "homepage_url": "https://www.docker.com/"
     },
     {
+      "name": "Elastic",
+      "github_owners": [
+        "elastic"
+      ],
+      "homepage_url": "https://www.elastic.co/"
+    },
+    {
       "name": "ElevenLabs",
       "github_owners": [
         "elevenlabs"
@@ -134,6 +141,13 @@
         "dart-lang"
       ],
       "homepage_url": "https://www.google.com/"
+    },
+    {
+      "name": "HashiCorp",
+      "github_owners": [
+        "hashicorp"
+      ],
+      "homepage_url": "https://www.hashicorp.com/"
     },
     {
       "name": "Hugging Face",
@@ -265,6 +279,13 @@
         "getsentry"
       ],
       "homepage_url": "https://sentry.io/"
+    },
+    {
+      "name": "Shopify",
+      "github_owners": [
+        "shopify"
+      ],
+      "homepage_url": "https://www.shopify.com/"
     },
     {
       "name": "Snowflake",
