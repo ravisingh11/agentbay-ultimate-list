@@ -4,8 +4,11 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-53.md)
 
-10,642 listings · Page 54 of 54
+10,645 listings · Page 54 of 54
 
+- **Z1Code/google-oauth-cli** — [Website](<https://github.com/z1code/google-oauth-cli>) · [GitHub](<https://github.com/z1code/google-oauth-cli>) · **License: MIT** · Stars: not recorded — Z1Code/google-oauth-cli is listed as an agent-skill repository. Its catalogue topics include software engineering, security and privacy, and authentication workflows.
+- **ZachRouan/gridhand** — [Website](<https://github.com/zachrouan/gridhand>) · [GitHub](<https://github.com/zachrouan/gridhand>) · **License: MIT** · Stars: not recorded — ZachRouan/gridhand is listed as an agent-skill repository. Its catalogue topics include software engineering and workflow automation.
+- **zacklecon/claude-skills** — [Website](<https://github.com/zacklecon/claude-skills>) · [GitHub](<https://github.com/zacklecon/claude-skills>) · **License: MIT** · Stars: not recorded — zacklecon/claude-skills is listed as an agent-skill repository. Its catalogue topics include software engineering and data analysis.
 - **zamushwani/biomedical-ai-skills** — [Website](<https://github.com/zamushwani/biomedical-ai-skills>) · [GitHub](<https://github.com/zamushwani/biomedical-ai-skills>) · **License: MIT** · Stars: not recorded — zamushwani/biomedical-ai-skills is listed as an agent-skill repository. Its catalogue topics include software engineering and data analysis.
 - **Zandereins/hydra** — [Website](<https://github.com/zandereins/hydra>) · [GitHub](<https://github.com/zandereins/hydra>) · **License: MIT** · Stars: not recorded — Zandereins/hydra is listed as an agent-skill repository. Its catalogue topics include software engineering and security and privacy.
 - **zarazhangrui/frontend-slides** — [Website](<https://github.com/zarazhangrui/frontend-slides>) · [GitHub](<https://github.com/zarazhangrui/frontend-slides>) · **License: MIT** · Stars: not recorded — zarazhangrui/frontend-slides is listed as an agent skill. Its catalogue topics include software engineering, document and knowledge workflows, and productivity and collaboration.

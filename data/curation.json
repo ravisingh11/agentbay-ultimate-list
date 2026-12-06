@@ -6805,6 +6805,252 @@
           "note": "Requires access to the relevant ad library and browser tooling. Examples and visible ad longevity do not establish actual performance or profitability. No scraping or advertising account operation was performed."
         }
       ]
+    },
+    {
+      "id": "community:868b5a50-d97d-425b-830c-e4db2efed4d7",
+      "fields": {
+        "name": "binomial-bug-hunter",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-bug-hunter/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "Bug hunting",
+          "Code review"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-bug-hunter/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Discovery and independent skeptical review of bug hypotheses with evidence dispositions and explicit runtime limits. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-bug-hunter/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
+    },
+    {
+      "id": "community:3f26adcd-4fa6-493a-8ad0-0504f1c3a604",
+      "fields": {
+        "name": "binomial-code-review",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-code-review/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "Code review",
+          "Change review"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-code-review/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Bounded source-change review with revision-bound evidence, findings and verification gaps. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-code-review/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
+    },
+    {
+      "id": "community:ed518fcb-6d72-4c5a-bdc7-1f6f52942c14",
+      "fields": {
+        "name": "binomial-commit-message-enforcer",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-commit-message-enforcer/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "Conventional Commits",
+          "Commit messages"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-commit-message-enforcer/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Separate commit grammar, team type policy, parser evidence and diff-alignment judgments. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-commit-message-enforcer/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
+    },
+    {
+      "id": "community:77209160-1319-41e2-8764-9fe68f577544",
+      "fields": {
+        "name": "binomial-github-actions-hardening",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-github-actions-hardening/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "GitHub Actions",
+          "CI security"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-github-actions-hardening/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Review workflow permissions, source references, untrusted inputs and runner trust boundaries. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-github-actions-hardening/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
+    },
+    {
+      "id": "community:e5ba26f1-7603-42ec-830b-f7c0247bd720",
+      "fields": {
+        "name": "binomial-multi-tenant-readiness",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-multi-tenant-readiness/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "Multi-tenant systems",
+          "Isolation testing"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-multi-tenant-readiness/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Review explicit tenant or account boundaries and propose synthetic own-resource and reciprocal cross-boundary checks. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-multi-tenant-readiness/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
+    },
+    {
+      "id": "community:b19c0ff7-c1fc-45d3-bec1-93a91112e7c7",
+      "fields": {
+        "name": "binomial-security-audit-lite",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-security-audit-lite/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "SKILL.md",
+          "Security review",
+          "Source review"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-06",
+        "github_stars": null,
+        "github_stars_checked_at": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-security-audit-lite/SKILL.md",
+          "checked_at": "2026-12-06",
+          "note": "Verified exact component path and published bytes at the pinned revision. Bounded source security review with redacted evidence, uncertainty and safe verification proposals. Listing verification did not execute the linked skill."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills/binomial-security-audit-lite/LICENSE",
+          "checked_at": "2026-12-06",
+          "note": "The individual skill directory includes the Binomial MIT license; license scope is the skill bundle."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial",
+          "checked_at": "2026-12-06",
+          "note": "Verified public active repository identity and source revision. Publisher-affiliated contribution; no official-provider attribution or website eligibility change is proposed."
+        }
+      ]
     }
   ],
   "corrections": [

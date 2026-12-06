@@ -15,7 +15,7 @@
   ],
   "source_links": "Public website_url and repository_url fields in catalog.json",
   "limitations": "Metadata-based summaries; no new capability, compatibility, security, or maintenance audit. Not a legal clearance certificate.",
-  "entry_count": 20440,
+  "entry_count": 20446,
   "records": {
     "b509748d-11d9-5b18-a654-ef87a6a67799": {
       "input_sha256": "974364973b2d947146384e683404e18acaef14e76f8e3fef6a1f084a8c17900f",
@@ -26074,6 +26074,60 @@
       "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
       "topics": [
         "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:868b5a50-d97d-425b-830c-e4db2efed4d7": {
+      "input_sha256": "2efde1afda26552e1e934627d67d021f4897b5b57fd001d07abbd205ad4e27e4",
+      "description_sha256": "f5e2ba61c5cebf31358e6721700e3165384b3312d9a651a953bac98421da7116",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:3f26adcd-4fa6-493a-8ad0-0504f1c3a604": {
+      "input_sha256": "cdd598ce2e7ca68c7fbfa09ca200f8938a22ef45c1b9f73121db8421159f9705",
+      "description_sha256": "a6f090d9e08214862f4df7b100bc70496f9c06d703e4435a699872cdd567d356",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:ed518fcb-6d72-4c5a-bdc7-1f6f52942c14": {
+      "input_sha256": "e2fb25ceeb0bc027031db410f09b436944a3dc5640dda775ce9b326611462287",
+      "description_sha256": "65058488dfac7a13f5ff55c927431d039e8f0ccb4b5353514b3fc3722d5312f7",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:77209160-1319-41e2-8764-9fe68f577544": {
+      "input_sha256": "0f64de7dfd136ca1db8dcdbbb9f165d18c7c33258ce93993b4f5c8ec6b93e936",
+      "description_sha256": "10196eef5234d594b1e7d277f09b28db9183df6cf07b760d06fac0eb237564bd",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:e5ba26f1-7603-42ec-830b-f7c0247bd720": {
+      "input_sha256": "e9770cb5ac422846aa66c3717d6f37ad250a71a528fba1344802240e27e1009f",
+      "description_sha256": "a0c522317b3152e3a4aee75be719c403c74ccfad210fdf071d98a99d3a9d2236",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:b19c0ff7-c1fc-45d3-bec1-93a91112e7c7": {
+      "input_sha256": "8897bf29b0436904da8d9e4af221b3cebff1181fbcde1d66c7ba203dac36229d",
+      "description_sha256": "f6dafe07d3b6227858d1f6456e0a7b6d3d0ef9e2e1e8a7a8dcdb2c6d55aacfc4",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
       ],
       "capability_topic_unresolved": false
     },

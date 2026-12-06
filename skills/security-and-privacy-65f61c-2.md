@@ -4,8 +4,11 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](security-and-privacy-65f61c-1.md)
 
-252 listings · Page 2 of 2
+255 listings · Page 2 of 2
 
+- **security-audit** — [Website](<https://github.com/cloudflare/security-audit-skill>) · [GitHub](<https://github.com/cloudflare/security-audit-skill>) · **License: MIT** · **★ 66,234** (as of 2026-11-08) · **Cloudflare · Official source** — security-audit is listed as an agent skill. Its catalogue topics include security and privacy.
+- **senzelden/claude-setup-audit** — [Website](<https://github.com/senzelden/claude-setup-audit>) · [GitHub](<https://github.com/senzelden/claude-setup-audit>) · **License: MIT** · Stars: not recorded — senzelden/claude-setup-audit is listed as an agent-skill repository. Its catalogue topics include security and privacy, software engineering, and MCP tool integration.
+- **Sertac0708/github-repo-pruefer** — [Website](<https://github.com/sertac0708/github-repo-pruefer>) · [GitHub](<https://github.com/sertac0708/github-repo-pruefer>) · **License: MIT** · Stars: not recorded — Sertac0708/github-repo-pruefer is listed as an agent-skill repository. Its catalogue topics include security and privacy and software engineering.
 - **Servosity/msp-skills** — [Website](<https://github.com/servosity/msp-skills>) · [GitHub](<https://github.com/servosity/msp-skills>) · **License: LicenseRef-Publisher-Modified-Apache-2.0-a64b8677e6** · Stars: not recorded — Servosity/msp-skills is listed as an agent-skill repository. Its catalogue topics include security and privacy and MCP tool integration.
 - **setting-up-cloudtrail-multi-region** — [Website](<https://github.com/aws/agent-toolkit-for-aws/blob/8eee01d92fc1b2573e5169149ef6844b3d77ed81/skills/specialized-skills/operations-skills/setting-up-cloudtrail-multi-region/SKILL.md>) · [GitHub](<https://github.com/aws/agent-toolkit-for-aws>) · **License: Apache-2.0** · **★ 3,432** (as of 2026-11-08) · **Amazon Web Services · Official source** — setting-up-cloudtrail-multi-region is listed as an agent skill. Its catalogue topics include security and privacy and monitoring and operations.
 - **setup** — [Website](<https://github.com/aws/agent-toolkit-for-aws/blob/main/plugins/aws-agents-for-devsecops/commands/setup.md>) · [GitHub](<https://github.com/aws/agent-toolkit-for-aws>) · **License: Apache-2.0** · **★ 3,432** (as of 2026-11-08) · **Amazon Web Services · Official source** — setup is listed as an agent skill. Its catalogue topics include security and privacy and deployment and cloud operations.
