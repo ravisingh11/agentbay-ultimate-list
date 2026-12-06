@@ -355,3 +355,22 @@ third-party asset clearance, service-entitlement check, or execution of the skil
 A removal can be reconsidered with new public permission evidence in a focused
 curation change. Restoring an older whole catalogue would also restore unrelated
 unverified entries and should not be used as a routine rollback.
+
+
+## Binomial component listings (December 6, 2026)
+
+The publisher-affiliated addition selects six individual bundles from
+[Binomial at the reviewed revision](https://github.com/ravisingh11/binomial/tree/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills):
+`binomial-bug-hunter`, `binomial-code-review`,
+`binomial-commit-message-enforcer`, `binomial-github-actions-hardening`,
+`binomial-multi-tenant-readiness` and `binomial-security-audit-lite`.
+Each has its own instruction path, bundled references and MIT license, so
+sharing one repository does not make these six components duplicates.
+
+Their stable community IDs, pinned `SKILL.md` URLs and per-skill license
+evidence are maintained in [data/curation.json](../data/curation.json).
+Future corrections should retain those IDs and review changed source or terms
+before updating pins. The catalogue lists the components without copying or
+executing their instructions; unknown adoption counts remain unrecorded.
+This addition changes no official-provider attribution or finder eligibility
+policy and does not by itself publish the entries on AgentBay.io.
