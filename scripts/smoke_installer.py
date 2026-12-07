@@ -13,6 +13,7 @@ import zipfile
 
 import installer
 import example_bundle
+import catalog
 
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 DEFAULT_IMAGE='agentbay-installer-smoke:codex-0.163.0'
@@ -276,8 +277,9 @@ def main():
         require(observed_file_read(completed,'.agents/skills/'+child_name+'/SKILL.md',child.read_text()),'installed_upstream_instructions_read')
         receipt['upstream_skill_sha256']=installer.digest(child.read_bytes())
         receipt['upstream_lock']=lock;receipt['selected_skill']=child_name
-        owners={o for p in json.loads((catalogue/'data/preferred-providers.json').read_text())['providers'] for o in p['github_owners']}
-        require(lock.get('sourceType')=='github' and lock.get('source','').split('/')[0].lower() in owners and
+        policy=json.loads((catalogue/'data/preferred-providers.json').read_text())
+        catalog.validate_policy(policy)
+        require(lock.get('sourceType')=='github' and catalog.preferred_provider('https://github.com/'+lock.get('source',''),policy) and
                 lock.get('skillPath','').endswith('/SKILL.md') and
                 bool(re.fullmatch(r'[0-9a-f]{40}',lock.get('ref',''))),'verified_official_upstream_selected')
         upstream_url='https://raw.githubusercontent.com/'+lock['source']+'/'+lock['ref']+'/'+lock['skillPath']

@@ -2,9 +2,9 @@
 
 # Preferred providers
 
-[Home](../README.md) · [Maintained owner registry](../data/preferred-providers.json)
+[Home](../README.md) · [Maintained source registry](../data/preferred-providers.json)
 
-Provider names identify verified official repository owners. Attribution does not imply a recommendation or endorsement.
+Provider names identify reviewed official publisher sources, scoped to GitHub owners or individual repositories. Attribution does not imply a recommendation or endorsement.
 
 Counts below are listings in this repository, including repository-level entries. AgentBay’s website finder counts verified individual SKILL.md files in its eligible source pool; those counts have a different scope.
 
@@ -15,6 +15,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Amazon Web Services](https://aws.amazon.com/) | 1,518 |
 | [Anthropic](https://www.anthropic.com/) | 555 |
 | [Apple](https://www.apple.com/) | 37 |
+| [Binomial](https://binomial.network) | 6 |
 | [Browserbase](https://www.browserbase.com/) | 14 |
 | [ByteDance](https://www.bytedance.com/) | 180 |
 | [Clerk](https://clerk.com/) | 20 |

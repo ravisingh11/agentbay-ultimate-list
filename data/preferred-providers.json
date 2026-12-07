@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "meaning": "Provider names identify verified official repository owners. Attribution does not imply a recommendation or endorsement.",
+  "meaning": "Provider names identify reviewed official publisher sources, scoped to GitHub owners or individual repositories. Attribution does not imply a recommendation or endorsement.",
   "providers": [
     {
       "name": "Adobe",
@@ -41,6 +41,14 @@
         "ml-explore"
       ],
       "homepage_url": "https://www.apple.com/"
+    },
+    {
+      "name": "Binomial",
+      "github_owners": [],
+      "github_repositories": [
+        "ravisingh11/binomial"
+      ],
+      "homepage_url": "https://binomial.network"
     },
     {
       "name": "Browserbase",

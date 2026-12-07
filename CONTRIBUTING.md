@@ -24,7 +24,7 @@ The accepted list is retained in root `catalog.json`. Future maintainer-run Agen
 
 Edit curation inputs, then regenerate the outputs together. Do not independently edit generated descriptions, CSVs, subset JSON, browsing pages, summary/alias provenance or `sync-manifest.json`. All six downloads share one schema and one record set. See [maintenance](docs/maintenance.md) for the import policy. Keep execution traces, temporary projects and local validation output outside the checkout. Include the tested revision and observed results in your pull request; retain catalogue source provenance and stable-ID aliases.
 
-Hand-maintained documentation can be edited directly. The root README, browsing pages under `skills/` and `projects/`, and `docs/providers.md` are generated; change their rendering in `scripts/catalog.py` instead. The official-owner registry is maintained separately in [`data/preferred-providers.json`](data/preferred-providers.json).
+Hand-maintained documentation can be edited directly. The root README, browsing pages under `skills/` and `projects/`, and `docs/providers.md` are generated; change their rendering in `scripts/catalog.py` instead. The official-source registry is maintained separately in [`data/preferred-providers.json`](data/preferred-providers.json).
 
 ### Contribute to AgentBay Skill Installer
 
@@ -102,9 +102,9 @@ Add an entry to `exclusions` with `id`, `reason` and an `evidence` array in the 
 
 ## Official publisher attribution
 
-The registry matches verified GitHub owners, not repository names or self-declared labels. When a source matches, the generated listing shows **Provider · Official source** and sets `preferred_provider` to the verified provider name. The `recommended` compatibility field remains false; use `preferred_provider` for verified publisher attribution. Neither label establishes quality, security, affiliation with AgentBay or suitability for a particular task.
+The reviewed registry matches GitHub owners or explicit `owner/repo` scopes; a repository scope takes precedence over an owner scope. Repository scoping does not attribute the owner’s other repositories. When a source matches, the generated listing shows **Provider · Official source** and sets `preferred_provider` to the reviewed provider name. The `recommended` compatibility field remains false; use `preferred_provider` for reviewed publisher attribution. Neither label establishes quality, security, affiliation with AgentBay or suitability for a particular task.
 
-To change an owner, provide an official provider page linking the GitHub organization or equivalent ownership evidence. Do not add a community fork as an official source. Registry changes need maintainer review and coordination with AgentBay's published policy.
+To change a source scope, provide an official provider page linking the GitHub owner or repository, or equivalent ownership evidence. Record publisher attestations and self-declarations explicitly; do not describe them as independently verified domain control. Do not add a community fork as an official source. Registry changes need maintainer review and coordination with AgentBay's published policy.
 
 The website finder has its own eligibility rules: preferred official sources have no star/fork minimum; community finder repositories need 5,000 stars or 2,000 forks. This broader catalogue also contains repository and collection listings. Do not apply finder counts or eligibility to the whole catalogue.
 

@@ -26,6 +26,17 @@ class FinderCandidateTests(unittest.TestCase):
         self.assertEqual(a, b); self.assertEqual(a[0]['fields']['license'], '')
         self.assertEqual(report['automatic_removals'], 0)
 
+    def test_repository_scope_only_exempts_the_named_repository(self):
+        policy = {'providers': [{'name': 'Binomial', 'github_owners': [],
+                                'github_repositories': ['ravisingh11/binomial']}]}
+        for repo, expected in [('RaviSingh11/Binomial', 1), ('ravisingh11/other', 0)]:
+            with self.subTest(repository=repo):
+                skill = {**SKILL, 'repository': repo}
+                additions, _ = m.propose({'skills': [skill], 'repositories': {}}, [], CURATION, policy,
+                    verify=lambda _: {**META, 'full_name': repo},
+                    now=datetime.datetime(2026, 1, 1, tzinfo=datetime.timezone.utc))
+                self.assertEqual(len(additions), expected)
+
     def test_existing_path_matches_across_upstream_revisions(self):
         url = 'https://github.com/cloudflare/skills/blob/main/skills/worker/SKILL.md'
         a, report = self.propose(rows=[{'id': 'keep', 'website_url': url}])

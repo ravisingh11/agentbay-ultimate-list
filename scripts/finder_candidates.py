@@ -73,6 +73,7 @@ def inspect(skill, get=api):
 def propose(index, rows, curation, providers, verify=inspect, now=None, limit=MAX_ADDITIONS):
     now = now or datetime.datetime.now(datetime.timezone.utc)
     owners = {owner for p in providers['providers'] for owner in p['github_owners']}
+    repositories = {repo for p in providers['providers'] for repo in p.get('github_repositories', [])}
     if not isinstance(index.get('skills'), list) or not index['skills'] or not isinstance(index.get('repositories'), dict):
         raise ValueError('Incomplete finder snapshot')
     known = {component(row['website_url']) for row in rows}
@@ -109,7 +110,7 @@ def propose(index, rows, curation, providers, verify=inspect, now=None, limit=MA
         except IneligibleSource:
             deferred += 1
             continue
-        official = repo.split('/')[0].casefold() in owners
+        official = repo.casefold() in repositories or repo.split('/')[0].casefold() in owners
         stars, forks = meta.get('stargazers_count'), meta.get('forks_count')
         if type(stars) is not int or type(forks) is not int or min(stars, forks) < 0:
             raise ValueError('Repository counts are unavailable')

@@ -37,7 +37,7 @@ My starting point is official sources from companies such as **Anthropic, OpenAI
 
 Here is what matters when choosing a skill:
 
-- **A source you can trace.** Our [preferred-provider registry](docs/providers.md) identifies verified publisher ownership and links back to official sources.
+- **A source you can trace.** Our [preferred-provider registry](docs/providers.md) identifies reviewed publisher sources and links back to their attribution evidence.
 - **A repository worth investigating.** Stars and forks can point to community momentum; recent commits, releases and issue responses help you judge whether that attention comes with ongoing maintenance. Follow the repository link and look at the evidence.
 - **A fit for the job.** AgentBay reads the publisher’s actual skill instructions and checks prerequisites before using a selected skill. The name alone is not enough.
 

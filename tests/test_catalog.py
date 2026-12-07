@@ -139,6 +139,37 @@ class MaintenanceTests(unittest.TestCase):
         fork, _ = catalog.normalize([row(name='Microsoft example')])
         self.assertEqual(fork[0]['preferred_provider'],'')
 
+    def test_repository_provider_scope_does_not_claim_personal_account(self):
+        policy = {'providers': [{'name': 'Binomial', 'github_owners': [],
+            'github_repositories': ['ravisingh11/binomial'], 'homepage_url': 'https://binomial.network'}]}
+        catalog.validate_policy(policy)
+        self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial.git', policy), 'Binomial')
+        for repository in ('agentbay-ultimate-list', 'ai-software-toolkit', 'binomial-fork'):
+            self.assertEqual(catalog.preferred_provider('https://github.com/ravisingh11/' + repository, policy), '')
+
+    def test_exact_repository_provider_precedes_owner_scope(self):
+        policy = {'providers': [
+            {'name': 'Owner', 'github_owners': ['example'], 'homepage_url': 'https://example.com'},
+            {'name': 'Component', 'github_owners': [], 'github_repositories': ['example/component'],
+             'homepage_url': 'https://example.com/component'}]}
+        catalog.validate_policy(policy)
+        self.assertEqual(catalog.preferred_provider('https://github.com/example/component', policy), 'Component')
+        self.assertEqual(catalog.preferred_provider('https://github.com/example/other', policy), 'Owner')
+
+    def test_provider_registry_rejects_invalid_or_duplicate_scopes(self):
+        provider = {'name': 'Scoped', 'github_owners': [], 'github_repositories': ['example/component'],
+                    'homepage_url': 'https://example.com'}
+        for repositories in ([], 'example/component', ['Example/component'], ['example/component/extra'],
+                             ['https://github.com/example/component'], ['example/..'], ['example/.'],
+                             ['example/component.git'], ['example/component', 'example/component'], [None]):
+            with self.subTest(repositories=repositories), self.assertRaises(ValueError):
+                catalog.validate_policy({'providers': [{**provider, 'github_repositories': repositories}]})
+        for second in ({**provider, 'name': 'Other'}, {**provider, 'github_repositories': ['example/other']}):
+            with self.subTest(second=second), self.assertRaises(ValueError):
+                catalog.validate_policy({'providers': [provider, second]})
+        with self.assertRaises(ValueError):
+            catalog.validate_policy({'providers': [{**provider, 'github_owners': 'example'}]})
+
     def test_original_summaries_do_not_copy_publisher_prose(self):
         value = row();value['description']='UNTRUSTED PUBLISHER TEXT';value['use_cases']=['Arbitrary copied claim']
         safe, _ = catalog.summarize_catalog([value])

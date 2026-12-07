@@ -31,11 +31,14 @@ FIELDS = ['id', 'name', 'description', 'type', 'website_url', 'repository_url',
 
 
 
-def preferred_provider(repository_url):
-    policy = PREFERRED_PROVIDERS
-    key = repo_key(repository_url)
-    owner = key.split('/')[0].casefold() if key else ''
-    return next((p['name'] for p in policy['providers'] if owner in p['github_owners']), '')
+def preferred_provider(repository_url, policy=None):
+    policy = PREFERRED_PROVIDERS if policy is None else policy
+    key = (repo_key(repository_url) or '').casefold()
+    key = re.sub(r'\.git$', '', key)
+    owner = key.split('/')[0] if key else ''
+    # A reviewed repository scope is more specific than an owner-wide scope.
+    scoped = next((p['name'] for p in policy['providers'] if key in p.get('github_repositories', [])), '')
+    return scoped or next((p['name'] for p in policy['providers'] if owner in p['github_owners']), '')
 
 SUMMARY_POLICY = 'structured-factual-v2'
 # These are locally authored descriptions of metadata topics, not publisher prose.
@@ -428,17 +431,26 @@ def validate_rows(rows):
 
 
 def validate_policy(policy):
-    providers, owners = set(), set()
+    providers, owners, repositories = set(), set(), set()
     if not isinstance(policy.get('providers'), list):
         raise ValueError('Missing preferred-provider registry')
     for provider in policy['providers']:
-        if provider['name'] in providers or not provider['github_owners']:
-            raise ValueError('Duplicate provider or empty official-owner list')
-        providers.add(provider['name']); link_url(provider['homepage_url'])
-        for owner in provider['github_owners']:
-            if not re.fullmatch(r'[a-z0-9-]+', owner) or owner in owners:
-                raise ValueError('Duplicate or noncanonical GitHub owner: '+owner)
+        if not isinstance(provider, dict) or not isinstance(provider.get('name'), str) or not provider['name'].strip():
+            raise ValueError('Invalid provider name')
+        name = provider['name'].casefold()
+        owner_scopes, repo_scopes = provider.get('github_owners'), provider.get('github_repositories', [])
+        if name in providers or not isinstance(owner_scopes, list) or not isinstance(repo_scopes, list) or not (owner_scopes or repo_scopes):
+            raise ValueError('Duplicate provider or invalid/empty source scopes')
+        providers.add(name); link_url(provider['homepage_url'])
+        for owner in owner_scopes:
+            if not isinstance(owner, str) or not re.fullmatch(r'[a-z0-9-]+', owner) or owner in owners:
+                raise ValueError('Duplicate or noncanonical GitHub owner: '+str(owner))
             owners.add(owner)
+        for repository in repo_scopes:
+            if (not isinstance(repository, str) or not re.fullmatch(r'[a-z0-9-]+/[a-z0-9_.-]+', repository)
+                    or repository.split('/')[-1] in ('.', '..') or repository.endswith('.git') or repository in repositories):
+                raise ValueError('Duplicate or noncanonical GitHub repository: '+str(repository))
+            repositories.add(repository)
 
 
 def checked_evidence(entry):
@@ -607,7 +619,7 @@ def render_browse(rows, manifest):
                 lines += [listing_line(row) for row in page]
                 outputs[path] = ('\n'.join(lines+['',nav,''])).encode()
         outputs[group+'/README.md'] = ('\n'.join(index+['','[MIT License](../LICENSE) · [License scope](../LICENSING.md)',''])).encode()
-    provider_lines = [GENERATED, '', '# Preferred providers', '', '[Home](../README.md) · [Maintained owner registry](../data/preferred-providers.json)', '',
+    provider_lines = [GENERATED, '', '# Preferred providers', '', '[Home](../README.md) · [Maintained source registry](../data/preferred-providers.json)', '',
         PREFERRED_PROVIDERS['meaning'], '',
         'Counts below are listings in this repository, including repository-level entries. AgentBay’s website finder counts verified individual SKILL.md files in its eligible source pool; those counts have a different scope.', '',
         '| Provider | Catalogue listings |', '| --- | ---: |']
@@ -641,7 +653,7 @@ def render_browse(rows, manifest):
         '## How we vet skills', '',
         'My starting point is official sources from companies such as **Anthropic, OpenAI, Google, Microsoft, AWS and Cloudflare**, alongside GitHub projects with visible adoption and maintenance. Established teams often bring documented processes, review practices and continuity that are useful reasons to look at their work first.', '',
         'Here is what matters when choosing a skill:', '',
-        '- **A source you can trace.** Our [preferred-provider registry](docs/providers.md) identifies verified publisher ownership and links back to official sources.',
+        '- **A source you can trace.** Our [preferred-provider registry](docs/providers.md) identifies reviewed publisher sources and links back to their attribution evidence.',
         '- **A repository worth investigating.** Stars and forks can point to community momentum; recent commits, releases and issue responses help you judge whether that attention comes with ongoing maintenance. Follow the repository link and look at the evidence.',
         '- **A fit for the job.** AgentBay reads the publisher’s actual skill instructions and checks prerequisites before using a selected skill. The name alone is not enough.', '',
         '[See how we check sources, review instructions and test examples](docs/skill-vetting.md).', '',

@@ -103,3 +103,12 @@ The model-backed HTML review used catalogue revision `fca4e2ea1a71214678a7c9ca3b
 The first restricted invocation correctly reported that the sandbox blocked `.agents` writes. The subsequent CLI invocation used its supported approval-aware mode; the narrowly scoped installation retry succeeded. Permission errors must not be relabelled as installs. The model’s task commands used Node 26.5.1; native discovery and the outer installer command used pinned Node 24.22.2. This was a native disposable-project test with existing user authentication, not a fresh Docker home or desktop UI session. No new Claude desktop/Code execution pass is claimed. Project/global command selection is tested separately; the test did not install a global copy.
 
 A separate discovery-only “Excel to PDF” request searched the same catalogue and inspected pinned upstream files. It identified Adobe `adobe-anypdf` as supporting XLSX → PDF while reporting missing Adobe tools and unestablished Codex compatibility. It also inspected Microsoft `doc-format-converter` as a local reconstruction alternative, reported missing Python dependencies and layout limits, and rejected PDF → Excel / Excel → Markdown as equivalent conversions. No conversion or additional installation was performed in this test.
+
+## Repository-scoped official-source selection
+
+The smoke selector follows the maintained provider registry: explicit
+`github_repositories` matches take precedence over `github_owners` matches.
+A repository-scoped publisher can satisfy official-source selection without
+claiming unrelated repositories under a personal account. Registry validation
+rejects duplicate or malformed scopes before selection. This is source
+attribution only; it does not execute or establish the quality of a skill.

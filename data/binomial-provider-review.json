@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "provider": "Binomial",
+  "observed_at": "2026-12-06",
+  "approved_scope": {
+    "github_owners": [],
+    "github_repositories": [
+      "ravisingh11/binomial"
+    ]
+  },
+  "homepage_url": "https://binomial.network",
+  "ownership_basis": "Publisher-attested Binomial ownership and authority to publish under MIT; public repository self-declaration.",
+  "public_sources": [
+    {
+      "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/README.md",
+      "supports": "Public Binomial name and self-declared binomial.network link."
+    },
+    {
+      "url": "https://github.com/ravisingh11/binomial/tree/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills",
+      "supports": "Reviewed individual skill paths; per-skill MIT license URLs remain pinned in curation."
+    }
+  ],
+  "limitations": [
+    "Domain control was not independently verified.",
+    "Public self-declaration does not independently establish authorship or ownership.",
+    "No owner-wide attribution to ravisingh11; no automatic source-pool enrollment or listing approval.",
+    "Linked skill instructions were not executed during catalog validation."
+  ]
+}

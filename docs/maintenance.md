@@ -13,7 +13,7 @@ source, instruction and tested-example checks.
 | `skills/`, `projects/` | Generated subset downloads, category indexes and browsing pages. |
 | `skills/agentbay-skill-installer/SKILL.md` | Maintained first-party installer instructions; excluded from generated catalogue pages. |
 | `data/curation.json` | Maintained additions, corrections and explicit exclusions. |
-| `data/preferred-providers.json` | Maintained official-owner attribution policy. |
+| `data/preferred-providers.json` | Maintained owner/repository source attribution policy. |
 | `provenance/` | Generated summary fingerprints and stable-ID aliases required for catalogue integrity. |
 | `sync-manifest.json` | Source/import evidence, input hashes and generated-file integrity. |
 | `docs/` | Installation, task walkthroughs, data contracts and maintainer procedures. |
@@ -101,7 +101,7 @@ The maintainer workflow stages the normal import and independently checks missin
 
 The PR's `data/maintenance-report.json` records source revisions/hashes, counts, deferred entries and candidate evidence. It contains only public facts. Website recommendations, personal curation, accounts, notes and favorites are never imported through this process. A failed or incomplete inspection does not publish a partial proposal. The schedule remains off until a real manual run has created the expected App-authored PRs and a second run has updated them without duplicates.
 
-To add a provider, use the [provider nomination form](https://github.com/ravisingh11/agentbay-ultimate-list/issues/new?template=add-provider.yml). Supply an official website, evidence connecting it to the GitHub organization, actual pinned SKILL.md links, license information and an observation date. Weekly discovery can propose leads, but missing ownership evidence must be completed before approval. Maintainers review registry changes here; the website generates its copy from an identified approved commit and verifies the manifest hash. Adding an owner does not discover or accept every repository it owns. Source-pool enrollment and individual listings remain separate reviewed changes.
+To add a provider, use the [provider nomination form](https://github.com/ravisingh11/agentbay-ultimate-list/issues/new?template=add-provider.yml). Supply an official website, evidence connecting it to the GitHub owner or specifically scoped repository, actual pinned SKILL.md links, license information and an observation date. Weekly discovery can propose leads, but missing ownership evidence must be completed before approval. Maintainers review registry changes here; the website generates its copy from an identified approved commit and verifies the manifest hash. Adding an owner does not discover or accept every repository it owns. Source-pool enrollment and individual listings remain separate reviewed changes.
 
 For a review that names changed or absent upstream records, use `python3 scripts/catalog.py refresh --report ../agentbay-refresh-review.json` with a new output filename outside the checkout. The report resolves aliases and lists new/changed upstream records and records retained despite absence; absence alone is not permission to remove them. Public catalogue schemas and default refresh behavior remain compatible.
 
@@ -359,18 +359,28 @@ unverified entries and should not be used as a routine rollback.
 
 ## Binomial component listings (December 6, 2026)
 
-The publisher-affiliated addition selects six individual bundles from
+The publisher-affiliated addition selects individual bundles from
 [Binomial at the reviewed revision](https://github.com/ravisingh11/binomial/tree/b32b18fc4357f60a89e6bc118fa885681c4d579e/skills):
 `binomial-bug-hunter`, `binomial-code-review`,
 `binomial-commit-message-enforcer`, `binomial-github-actions-hardening`,
 `binomial-multi-tenant-readiness` and `binomial-security-audit-lite`.
 Each has its own instruction path, bundled references and MIT license, so
-sharing one repository does not make these six components duplicates.
+sharing one repository does not make these components duplicates.
 
 Their stable community IDs, pinned `SKILL.md` URLs and per-skill license
 evidence are maintained in [data/curation.json](../data/curation.json).
 Future corrections should retain those IDs and review changed source or terms
 before updating pins. The catalogue lists the components without copying or
 executing their instructions; unknown adoption counts remain unrecorded.
-This addition changes no official-provider attribution or finder eligibility
-policy and does not by itself publish the entries on AgentBay.io.
+Binomial is attributed only to `ravisingh11/binomial`, using the optional
+`github_repositories` scope. The personal account is not an official-owner
+scope. Existing owner mappings are preserved; exact repository scopes take
+precedence. The finder candidate popularity exemption and smoke selector use
+the same scope rules. This does not enroll additional finder sources or publish
+entries on AgentBay.io.
+
+[Provider evidence](../data/binomial-provider-review.json) records publisher-attested
+Binomial ownership and the public repository's self-declared website link. It
+does not claim independent verification of domain control. Source and per-skill
+MIT pins remain at the reviewed revision; the later count-independent README
+revision does not change those skill bytes.

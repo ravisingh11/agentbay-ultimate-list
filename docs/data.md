@@ -24,7 +24,7 @@ The combined [`catalog.json`](../catalog.json) is a UTF-8 JSON array. [`catalog.
 | `github_stars` | nonnegative integer or null | Cached repository star count, shared by components in that repository. |
 | `github_stars_checked_at` | ISO timestamp or null | Observation time of the cached count. |
 | `recommended` | boolean | Deprecated compatibility field; always false. |
-| `preferred_provider` | string | Verified official publisher from the owner registry, or empty. |
+| `preferred_provider` | string | Reviewed official publisher from the source registry, or empty. |
 
 CSV arrays are JSON-encoded inside cells. Booleans are `true`/`false`; nulls are empty CSV cells. For example, parse a categories cell with `json.loads(row['categories'])` in Python. JSON remains the unambiguous representation of null versus empty text.
 
@@ -47,3 +47,19 @@ See [LICENSING.md](../LICENSING.md) before reusing linked third-party material. 
 Maintenance PR reports are supporting public evidence, not a new catalogue schema or an endorsement. A stable `community:` ID identifies a proposed individual skill across repeated runs. Source paths are compared independently of upstream commit changes, and explicit exclusions remain effective. The finder snapshot hash identifies the inspected feed; each proposed addition separately verifies its pinned publisher bytes. Candidate-provider reports never set official attribution by themselves.
 
 The README’s Proof badge is repository-check evidence with its own evaluated revision. It is not a catalogue data field or a third-party skill quality score.
+
+## Provider source scopes
+
+`data/preferred-providers.json` schema version 1 accepts `github_owners` and
+optional `github_repositories` lists. Repository scopes use canonical lowercase
+`owner/repo` strings, without URLs, extra path segments or `.git` suffixes.
+Both lists cannot be empty. Duplicate provider names (case-insensitive), owner
+scopes and repository scopes are rejected. An exact repository scope takes
+precedence over an owner-wide scope; lookup normalizes repository URL casing
+and a trailing `.git`. Existing owner mappings retain their behavior.
+
+A repository-scoped provider does not claim the owner's other repositories.
+The catalog renderer, finder candidate popularity exemption and smoke selection
+use these scopes. Attribution neither enrolls a repository into the finder
+source pool nor approves new individual listings. Evidence for Binomial is in
+[data/binomial-provider-review.json](../data/binomial-provider-review.json).
