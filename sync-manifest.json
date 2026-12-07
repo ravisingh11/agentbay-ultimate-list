@@ -43,7 +43,7 @@
   },
   "inputs": {
     "data/curation.json": {
-      "sha256": "79ca38d8cbdcdb55699ecfbc487f20dbc363dd9bf3f382702b2934e39f9771c6"
+      "sha256": "d59ead19b9a6821edfb57154acbe1e6691c2b0db3c66789938189968b3e9e15c"
     },
     "data/preferred-providers.json": {
       "sha256": "d6d8d649cba92bc3ca2f31ecc57d379cb8aa60bbf2cb6ec7e39b19ac53feab33"
@@ -249,11 +249,11 @@
       "bytes": 10279
     },
     "catalog.csv": {
-      "sha256": "3998ec974fee2f1de585a120863abea9e63150e6ff2206c624447eec0d5acef0",
+      "sha256": "3a2d198e908b45af65a3f52b996cd8aad1b2274b241dd4814b529f3c54314328",
       "bytes": 14318678
     },
     "catalog.json": {
-      "sha256": "fb88f3d6630f7f6e75a0e5bf1ceaef231825670fe24eab9e3ae89ddb696c1ec6",
+      "sha256": "ec1b4952d14d81e91a3afa0b58c015367627fca92b78c1bc4ffec62880552a22",
       "bytes": 23828001
     },
     "docs/providers.md": {
@@ -417,11 +417,11 @@
       "bytes": 7400
     },
     "skills/catalog.csv": {
-      "sha256": "ee10f0a7941080be08bace314f40f1c5f7390ad05cf59e54400731a7f77a1e37",
+      "sha256": "509864c4e349952f59bc3a5be347817c4232aeef6ae2262c9441bdc1e3ebbd4d",
       "bytes": 14114444
     },
     "skills/catalog.json": {
-      "sha256": "fba4a086e9277d9ceee8b62fcdbae693e3354d2dbb314db2a5ccd57894138932",
+      "sha256": "ba2fce12e3cccb0a22c6dde262dacdee2bfc8f82dcda9904093456001afcfb24",
       "bytes": 23485167
     },
     "skills/content-creation-b3b99b.md": {
@@ -637,7 +637,7 @@
       "bytes": 9253
     },
     "skills/security-and-privacy-65f61c-1.md": {
-      "sha256": "fb902a6cef7f4164ca426b60ae65a16bdbd945435032519402f43f4686409855",
+      "sha256": "c706f374abbd1694c7fe0959138c4d258a026542d44d30749218ade5e7a31c2d",
       "bytes": 72774
     },
     "skills/security-and-privacy-65f61c-2.md": {
@@ -861,7 +861,7 @@
       "bytes": 91538
     },
     "skills/software-development-e36077-8.md": {
-      "sha256": "69ae6ed99370792e2731a1abcc4c66dc8c9ec8103908b0a8415dc0c0421b90db",
+      "sha256": "0676b57248f34321f9f5d226c7a22ac99c2b2f46d54895fbf7bdec9a139e578f",
       "bytes": 85707
     },
     "skills/software-development-e36077-9.md": {

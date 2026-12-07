@@ -83286,7 +83286,7 @@
     "name": "binomial-bug-hunter",
     "description": "binomial-bug-hunter is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-bug-hunter/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-bug-hunter/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83304,7 +83304,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
@@ -83316,7 +83316,7 @@
     "name": "binomial-code-review",
     "description": "binomial-code-review is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-code-review/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-code-review/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83334,7 +83334,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
@@ -83346,7 +83346,7 @@
     "name": "binomial-commit-message-enforcer",
     "description": "binomial-commit-message-enforcer is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-commit-message-enforcer/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-commit-message-enforcer/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83364,7 +83364,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
@@ -83376,7 +83376,7 @@
     "name": "binomial-github-actions-hardening",
     "description": "binomial-github-actions-hardening is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-github-actions-hardening/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-github-actions-hardening/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83394,7 +83394,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
@@ -83406,7 +83406,7 @@
     "name": "binomial-multi-tenant-readiness",
     "description": "binomial-multi-tenant-readiness is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-multi-tenant-readiness/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-multi-tenant-readiness/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83424,7 +83424,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
@@ -83436,7 +83436,7 @@
     "name": "binomial-security-audit-lite",
     "description": "binomial-security-audit-lite is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-security-audit-lite/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-security-audit-lite/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83454,7 +83454,7 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
