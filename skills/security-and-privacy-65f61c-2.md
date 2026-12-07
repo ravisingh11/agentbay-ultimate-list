@@ -4,8 +4,12 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](security-and-privacy-65f61c-1.md)
 
-255 listings · Page 2 of 2
+259 listings · Page 2 of 2
 
+- **scottmartinanderson/clearfront** — [Website](<https://github.com/scottmartinanderson/clearfront>) · [GitHub](<https://github.com/scottmartinanderson/clearfront>) · **License: MIT** · Stars: not recorded — scottmartinanderson/clearfront is listed as an agent-skill repository. Its catalogue topics include security and privacy and MCP tool integration.
+- **search-atlas-group/amm-founding-circle** — [Website](<https://github.com/search-atlas-group/amm-founding-circle>) · [GitHub](<https://github.com/search-atlas-group/amm-founding-circle>) · **License: MIT** · Stars: not recorded — search-atlas-group/amm-founding-circle is listed as an agent-skill repository. Its catalogue topics include security and privacy, marketing and outreach, and search optimization.
+- **Searxng** — [Website](<https://github.com/abk234/searxng>) · [GitHub](<https://github.com/abk234/searxng>) · **License: AGPL-3.0-only** · **★ 0** (as of 2026-11-08) — Searxng is listed as an agent skill. Its catalogue topics include security and privacy and document and knowledge workflows.
+- **security-and-hardening** — [Website](<https://github.com/addyosmani/agent-skills>) · [GitHub](<https://github.com/addyosmani/agent-skills>) · **License: MIT** · **★ 113,979** (as of 2026-11-08) — security-and-hardening is listed as an agent skill. Its catalogue topics include security and privacy and authentication workflows.
 - **security-audit** — [Website](<https://github.com/cloudflare/security-audit-skill>) · [GitHub](<https://github.com/cloudflare/security-audit-skill>) · **License: MIT** · **★ 66,234** (as of 2026-11-08) · **Cloudflare · Official source** — security-audit is listed as an agent skill. Its catalogue topics include security and privacy.
 - **senzelden/claude-setup-audit** — [Website](<https://github.com/senzelden/claude-setup-audit>) · [GitHub](<https://github.com/senzelden/claude-setup-audit>) · **License: MIT** · Stars: not recorded — senzelden/claude-setup-audit is listed as an agent-skill repository. Its catalogue topics include security and privacy, software engineering, and MCP tool integration.
 - **Sertac0708/github-repo-pruefer** — [Website](<https://github.com/sertac0708/github-repo-pruefer>) · [GitHub](<https://github.com/sertac0708/github-repo-pruefer>) · **License: MIT** · Stars: not recorded — Sertac0708/github-repo-pruefer is listed as an agent-skill repository. Its catalogue topics include security and privacy and software engineering.
