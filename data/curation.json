@@ -6805,6 +6805,222 @@
           "note": "Requires access to the relevant ad library and browser tooling. Examples and visible ad longevity do not establish actual performance or profitability. No scraping or advertising account operation was performed."
         }
       ]
+    },
+    {
+      "id": "community:c96b6c88-c1d9-5e89-9310-a177dff09aca",
+      "fields": {
+        "name": "binomial-bug-hunter",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-bug-hunter/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "Bug hunting",
+          "Code review",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-bug-hunter/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-bug-hunter/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
+    },
+    {
+      "id": "community:53ae1dd6-21f6-5de9-9128-6a371a82ddc4",
+      "fields": {
+        "name": "binomial-code-review",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-code-review/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "Code review",
+          "Pull requests",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-code-review/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-code-review/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
+    },
+    {
+      "id": "community:6a2c6056-cf8b-5893-9c50-e471d0e22720",
+      "fields": {
+        "name": "binomial-commit-message-enforcer",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-commit-message-enforcer/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Binomial",
+          "Commit messages",
+          "Conventional Commits",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-commit-message-enforcer/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-commit-message-enforcer/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
+    },
+    {
+      "id": "community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f",
+      "fields": {
+        "name": "binomial-github-actions-hardening",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-github-actions-hardening/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "GitHub Actions",
+          "CI security",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-github-actions-hardening/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-github-actions-hardening/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
+    },
+    {
+      "id": "community:07378af9-b103-5439-a3df-7c163e54d6f5",
+      "fields": {
+        "name": "binomial-multi-tenant-readiness",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-multi-tenant-readiness/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "Multi-tenancy",
+          "Tenant isolation",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-multi-tenant-readiness/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-multi-tenant-readiness/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
+    },
+    {
+      "id": "community:055b71d5-2e14-5fa0-9892-1bfdae031d5d",
+      "fields": {
+        "name": "binomial-security-audit-lite",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-security-audit-lite/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/binomial",
+        "categories": [
+          "Security and privacy"
+        ],
+        "tags": [
+          "Binomial",
+          "Security review",
+          "AppSec",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-07T01:11:27.844175+00:00",
+        "github_stars": 0,
+        "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-security-audit-lite/SKILL.md",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Verified pinned SKILL.md bytes, frontmatter and standalone references. Public active Binomial source."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/skills/binomial-security-audit-lite/LICENSE",
+          "checked_at": "2026-12-07T01:11:27.844175+00:00",
+          "note": "Reviewed bundle MIT licence; exact bytes match the repository MIT grant and Binomial copyright."
+        }
+      ]
     }
   ],
   "corrections": [

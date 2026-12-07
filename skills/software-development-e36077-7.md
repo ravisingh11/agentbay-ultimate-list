@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-6.md) · [Next →](software-development-e36077-8.md)
 
-10,642 listings · Page 7 of 54
+10,645 listings · Page 7 of 54
 
 - **azure-functions-help** — [Website](<https://github.com/Azure/azure-functions-skills/blob/8c0999a4704460a1ad63ab09e73d3fb7861580b1/.github/plugins/azure-functions-skills/skills/azure-functions-help/SKILL.md>) · [GitHub](<https://github.com/Azure/azure-functions-skills>) · **License: MIT** · **★ 20** (as of 2026-11-08) · **Microsoft · Official source** — azure-functions-help is listed as an agent skill. Its catalogue topics include software engineering.
 - **azure-functions-hosted-skills** — [Website](<https://github.com/Azure/azure-functions-skills/blob/8c0999a4704460a1ad63ab09e73d3fb7861580b1/.github/plugins/azure-functions-skills/skills/azure-functions-hosted-skills/SKILL.md>) · [GitHub](<https://github.com/Azure/azure-functions-skills>) · **License: MIT** · **★ 20** (as of 2026-11-08) · **Microsoft · Official source** — azure-functions-hosted-skills is listed as an agent skill. Its catalogue topics include software engineering.

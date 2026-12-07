@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07T01:11:27.844175+00:00",
+  "repository": "ravisingh11/binomial",
+  "revision": "84781b3c79a7b31637fd80c7e3b6c96323e5f754",
+  "version": "0.1.0-rc1",
+  "providerScope": "Exact repository only; no owner-wide attribution for ravisingh11.",
+  "license": "MIT",
+  "skillCount": 6,
+  "skills": [
+    {
+      "path": "skills/binomial-bug-hunter/SKILL.md",
+      "blob": "ba314267de1c1a6941fc4881ea41c8f4c1531b55",
+      "sha256": "de991575e92d6fcb718e6eb1ade9367882c9583289d65ed6d496382e8b4062c1",
+      "licencePath": "skills/binomial-bug-hunter/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-code-review/SKILL.md",
+      "blob": "bf73903bcbacb525c4404b155df78e7d04cacec8",
+      "sha256": "c2e1c983d0f21ffbcc8ec9b372b61938f8196a6c0b51aac5c08321cfb5021689",
+      "licencePath": "skills/binomial-code-review/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/SKILL.md",
+      "blob": "16111e0c0522a984d787b982e0ebc7e24f75d4c2",
+      "sha256": "2bc2a850ddb0a32cdf01987bf55f0eec4531f8b62abed44f858d8f7620644937",
+      "licencePath": "skills/binomial-commit-message-enforcer/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/SKILL.md",
+      "blob": "d35d0143e611d276b77276b6c779c35eb225adec",
+      "sha256": "b34a94c0c6b4737c573266906eb78d298ca1820e5ec03d0d9b42cfe8a6cad248",
+      "licencePath": "skills/binomial-github-actions-hardening/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/SKILL.md",
+      "blob": "9fe2c6434b2b3e28019c45b6948037bc109728a2",
+      "sha256": "e8bbe90a5098a3df764b490f4d53250fe96bdc1d5d720013127f276b311ab512",
+      "licencePath": "skills/binomial-multi-tenant-readiness/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/SKILL.md",
+      "blob": "18e69b3a1b069b31d59fad1f55c414483f0c2d8d",
+      "sha256": "ca1d0ba9ae926f32f0390162b9f33de7f66be48be6dd7bce7146cc7c091a3e02",
+      "licencePath": "skills/binomial-security-audit-lite/LICENSE",
+      "licenceSha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    }
+  ],
+  "verification": "Public metadata, instruction format, pinned Git blobs and bundled licence bytes reviewed. No skill was executed.",
+  "updates": "Maintained skill-finder source pool follows public default-branch revisions through reviewed refreshes. Existing disabled-source and licence gates remain in force."
+}

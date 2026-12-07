@@ -2,9 +2,9 @@
 
 # Preferred providers
 
-[Home](../README.md) · [Maintained owner registry](../data/preferred-providers.json)
+[Home](../README.md) · [Maintained publisher registry](../data/preferred-providers.json)
 
-Provider names identify verified official repository owners. Attribution does not imply a recommendation or endorsement.
+Provider names identify verified official repository owners or explicitly approved repositories. Attribution does not imply a recommendation or endorsement.
 
 Counts below are listings in this repository, including repository-level entries. AgentBay’s website finder counts verified individual SKILL.md files in its eligible source pool; those counts have a different scope.
 
@@ -15,6 +15,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Amazon Web Services](https://aws.amazon.com/) | 1,518 |
 | [Anthropic](https://www.anthropic.com/) | 555 |
 | [Apple](https://www.apple.com/) | 37 |
+| [Binomial](https://binomial.network/) | 6 |
 | [Browserbase](https://www.browserbase.com/) | 14 |
 | [ByteDance](https://www.bytedance.com/) | 180 |
 | [Clerk](https://clerk.com/) | 20 |
@@ -35,8 +36,8 @@ Counts below are listings in this repository, including repository-level entries
 | [Microsoft](https://www.microsoft.com/) | 3,462 |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 50 |
 | [MongoDB](https://www.mongodb.com/) | 40 |
-| [NVIDIA](https://www.nvidia.com/) | 1,457 |
 | [Neon](https://neon.com/) | 10 |
+| [NVIDIA](https://www.nvidia.com/) | 1,457 |
 | [OpenAI](https://openai.com/) | 264 |
 | [Qwen](https://qwen.ai/) | 51 |
 | [Redis](https://redis.io/) | 79 |

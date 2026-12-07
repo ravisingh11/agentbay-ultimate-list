@@ -102,7 +102,7 @@ Add an entry to `exclusions` with `id`, `reason` and an `evidence` array in the 
 
 ## Official publisher attribution
 
-The registry matches verified GitHub owners, not repository names or self-declared labels. When a source matches, the generated listing shows **Provider · Official source** and sets `preferred_provider` to the verified provider name. The `recommended` compatibility field remains false; use `preferred_provider` for verified publisher attribution. Neither label establishes quality, security, affiliation with AgentBay or suitability for a particular task.
+The registry matches verified GitHub owners or explicitly approved repository identities, not self-declared labels. A repository-scoped entry applies only to that repository, never the publisher’s other projects. When a source matches, the generated listing shows **Provider · Official source** and sets `preferred_provider` to the verified provider name. The `recommended` compatibility field remains false; use `preferred_provider` for verified publisher attribution. Neither label establishes quality, security, affiliation with AgentBay or suitability for a particular task.
 
 To change an owner, provide an official provider page linking the GitHub organization or equivalent ownership evidence. Do not add a community fork as an official source. Registry changes need maintainer review and coordination with AgentBay's published policy.
 
