@@ -4,8 +4,11 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](documents-and-knowledge-09e32e-5.md)
 
-1,033 listings · Page 6 of 6
+1,036 listings · Page 6 of 6
 
+- **wyuee912-ops/sai-poster-studio** — [Website](<https://github.com/wyuee912-ops/sai-poster-studio>) · [GitHub](<https://github.com/wyuee912-ops/sai-poster-studio>) · **License: MIT** · Stars: not recorded — wyuee912-ops/sai-poster-studio is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
+- **x0c/agent-doc-skills** — [Website](<https://github.com/x0c/agent-doc-skills>) · [GitHub](<https://github.com/x0c/agent-doc-skills>) · **License: MIT** · Stars: not recorded — x0c/agent-doc-skills is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows, data analysis, and software engineering.
+- **xberg-io/xberg** — [Website](<https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg>) · [GitHub](<https://github.com/xberg-io/xberg>) · **License: Elastic-2.0** · Stars: not recorded — xberg-io/xberg is listed as an agent skill. Its catalogue topics include document and knowledge workflows and productivity and collaboration.
 - **XBlueSky/cc-marketspec** — [Website](<https://github.com/xbluesky/cc-marketspec>) · [GitHub](<https://github.com/xbluesky/cc-marketspec>) · **License: MIT** · Stars: not recorded — XBlueSky/cc-marketspec is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows, software engineering, and MCP tool integration.
 - **Xindaan/claude-skills** — [Website](<https://github.com/xindaan/claude-skills>) · [GitHub](<https://github.com/xindaan/claude-skills>) · **License: MIT** · Stars: not recorded — Xindaan/claude-skills is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
 - **Xingzaozhan43-ultimate/pptx-bilingual-translate** — [Website](<https://github.com/xingzaozhan43-ultimate/pptx-bilingual-translate>) · [GitHub](<https://github.com/xingzaozhan43-ultimate/pptx-bilingual-translate>) · **License: MIT** · Stars: not recorded — Xingzaozhan43-ultimate/pptx-bilingual-translate is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.

@@ -83282,11 +83282,101 @@
     "preferred_provider": "Microsoft"
   },
   {
+    "id": "community:62bdfcfb-e435-58c5-8250-5f6f8447fdc9",
+    "name": "binomial-api-contract-auditor",
+    "description": "binomial-api-contract-auditor is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-api-contract-auditor/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "API contracts",
+      "Compatibility",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:d90aa1b1-71d2-56c2-b9d9-d284a022a1ca",
+    "name": "binomial-app-store-launch-studio",
+    "description": "binomial-app-store-launch-studio is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-app-store-launch-studio/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "App launch",
+      "Release planning",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc",
+    "name": "binomial-app-store-readiness-review",
+    "description": "binomial-app-store-readiness-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-app-store-readiness-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "App Store",
+      "Release readiness",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
     "id": "community:c96b6c88-c1d9-5e89-9310-a177dff09aca",
     "name": "binomial-bug-hunter",
     "description": "binomial-bug-hunter is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-bug-hunter/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-bug-hunter/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83304,10 +83394,10 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
@@ -83316,7 +83406,7 @@
     "name": "binomial-code-review",
     "description": "binomial-code-review is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-code-review/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-code-review/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83334,10 +83424,10 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
@@ -83346,7 +83436,7 @@
     "name": "binomial-commit-message-enforcer",
     "description": "binomial-commit-message-enforcer is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-commit-message-enforcer/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-commit-message-enforcer/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Software development"
@@ -83364,10 +83454,221 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:7efd9014-a4e8-5ff2-8152-34d699f5d630",
+    "name": "binomial-config-drift-auditor",
+    "description": "binomial-config-drift-auditor is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-config-drift-auditor/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Configuration",
+      "Drift detection",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:a447fe77-e386-5047-912b-b73f0288a81e",
+    "name": "binomial-data-model-migration-review",
+    "description": "binomial-data-model-migration-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-data-model-migration-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Data migrations",
+      "Schema compatibility",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:b4a14130-1a7f-5d71-81fd-40fd2b4b2e43",
+    "name": "binomial-dependency-remediation",
+    "description": "binomial-dependency-remediation is listed as an agent skill. Its catalogue topics include security and privacy.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-dependency-remediation/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Security and privacy"
+    ],
+    "tags": [
+      "Binomial",
+      "Dependencies",
+      "Vulnerability remediation",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with security-focused reviews"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:bc97f2b0-432b-5f1b-a23a-eead0afa40c5",
+    "name": "binomial-dependency-risk-review",
+    "description": "binomial-dependency-risk-review is listed as an agent skill. Its catalogue topics include security and privacy.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-dependency-risk-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Security and privacy"
+    ],
+    "tags": [
+      "Binomial",
+      "Dependencies",
+      "Upgrade planning",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with security-focused reviews"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:c9cb8df8-9331-5d4a-9b97-1b7b06f88b9a",
+    "name": "binomial-docs-sync",
+    "description": "binomial-docs-sync is listed as an agent skill. Its catalogue topics include document and knowledge workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-docs-sync/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Documents and knowledge"
+    ],
+    "tags": [
+      "Binomial",
+      "Documentation",
+      "Drift detection",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize document-oriented tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:a061fa24-2d16-565a-b292-cb6086f5b3f5",
+    "name": "binomial-frontend-regression-review",
+    "description": "binomial-frontend-regression-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-frontend-regression-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Binomial",
+      "Frontend",
+      "Accessibility",
+      "Regression testing",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:2dbd1c98-b08e-5d36-b852-5e9de79d4e08",
+    "name": "binomial-full-product-review",
+    "description": "binomial-full-product-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-full-product-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Product review",
+      "Architecture",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
@@ -83376,7 +83677,7 @@
     "name": "binomial-github-actions-hardening",
     "description": "binomial-github-actions-hardening is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-github-actions-hardening/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-github-actions-hardening/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83394,10 +83695,250 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:56d381a8-1f21-534b-b71a-1a838b984416",
+    "name": "binomial-ios-release-qa",
+    "description": "binomial-ios-release-qa is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-ios-release-qa/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Binomial",
+      "iOS",
+      "Release QA",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:d8bdcd5f-48bd-54cc-bb5b-6f269e01f832",
+    "name": "binomial-ios-testflight-release-cycle",
+    "description": "binomial-ios-testflight-release-cycle is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-ios-testflight-release-cycle/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "iOS",
+      "Beta releases",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:5f089b7b-0868-5c9f-8b3f-893f24993a36",
+    "name": "binomial-license-compliance",
+    "description": "binomial-license-compliance is listed as an agent skill. Its catalogue topics include security and privacy.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-license-compliance/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Security and privacy"
+    ],
+    "tags": [
+      "Binomial",
+      "Licensing",
+      "Compliance",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with security-focused reviews"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:5bd7d7f9-8651-5565-99f7-e220ec6448a4",
+    "name": "binomial-linked-app-architecture-review",
+    "description": "binomial-linked-app-architecture-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-architecture-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "App architecture",
+      "Shared libraries",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:7f9d872d-134a-5ddf-8b7f-58831d6d7c34",
+    "name": "binomial-linked-app-diagnose",
+    "description": "binomial-linked-app-diagnose is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-diagnose/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Debugging",
+      "Shared libraries",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:7c936a84-583b-5188-984b-88144cf7470c",
+    "name": "binomial-linked-app-handoff",
+    "description": "binomial-linked-app-handoff is listed as an agent skill. Its catalogue topics include document and knowledge workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-handoff/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Documents and knowledge"
+    ],
+    "tags": [
+      "Binomial",
+      "Documentation",
+      "Handoff",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize document-oriented tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:60d17032-0c9e-56ac-af16-5df7c5ff674e",
+    "name": "binomial-linked-app-implementation-slice",
+    "description": "binomial-linked-app-implementation-slice is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-implementation-slice/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Implementation",
+      "Shared libraries",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:a004ac75-fdbc-50a8-a807-0e487f5d6bc0",
+    "name": "binomial-linked-app-tdd",
+    "description": "binomial-linked-app-tdd is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-tdd/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Binomial",
+      "Test-driven development",
+      "Shared libraries",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
@@ -83406,7 +83947,7 @@
     "name": "binomial-multi-tenant-readiness",
     "description": "binomial-multi-tenant-readiness is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-multi-tenant-readiness/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-multi-tenant-readiness/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83424,10 +83965,220 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:e3e6db89-7b04-503b-9a4c-edb52c9bfe3a",
+    "name": "binomial-observability-gap-review",
+    "description": "binomial-observability-gap-review is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-observability-gap-review/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Binomial",
+      "Observability",
+      "Diagnostics",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:1c09b9d4-896e-5afa-8f80-a169cc91e0e5",
+    "name": "binomial-onboarding-doc-builder",
+    "description": "binomial-onboarding-doc-builder is listed as an agent skill. Its catalogue topics include document and knowledge workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-onboarding-doc-builder/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Documents and knowledge"
+    ],
+    "tags": [
+      "Binomial",
+      "Documentation",
+      "Onboarding",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize document-oriented tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:e21f5a70-130f-5bd8-93a1-fb8ca214afbd",
+    "name": "binomial-refactor-safety-check",
+    "description": "binomial-refactor-safety-check is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-refactor-safety-check/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Refactoring",
+      "Regression review",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:549a7f24-8ac8-59d9-8f63-988c970aa096",
+    "name": "binomial-release-readiness",
+    "description": "binomial-release-readiness is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-release-readiness/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Releases",
+      "Readiness",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:f4bc2487-7022-598f-8a08-936a92849e6e",
+    "name": "binomial-repo-admin-hygiene",
+    "description": "binomial-repo-admin-hygiene is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-repo-admin-hygiene/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Repository governance",
+      "Metadata",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:9fc2be11-ec3d-5915-9685-e87c41852ce5",
+    "name": "binomial-repo-bootstrap",
+    "description": "binomial-repo-bootstrap is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-repo-bootstrap/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Repository setup",
+      "Templates",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:97bc1ca1-2479-5858-b25e-75a1b90ac455",
+    "name": "binomial-ruleset-governance",
+    "description": "binomial-ruleset-governance is listed as an agent skill. Its catalogue topics include security and privacy.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-ruleset-governance/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Security and privacy"
+    ],
+    "tags": [
+      "Binomial",
+      "Branch protection",
+      "Repository governance",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with security-focused reviews"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
@@ -83436,7 +84187,7 @@
     "name": "binomial-security-audit-lite",
     "description": "binomial-security-audit-lite is listed as an agent skill. Its catalogue topics include security and privacy.",
     "type": "Skill",
-    "website_url": "https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/skills/binomial-security-audit-lite/SKILL.md",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-security-audit-lite/SKILL.md",
     "repository_url": "https://github.com/ravisingh11/binomial",
     "categories": [
       "Security and privacy"
@@ -83454,10 +84205,100 @@
     "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
     "listing_scope": "community",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-12-07T04:05:37.038560+00:00",
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "agentbay_url": "",
     "github_stars": 0,
-    "github_stars_checked_at": "2026-12-07T01:11:27.844175+00:00",
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:17a79924-f3dd-54e7-a2ab-7c03e90c9c22",
+    "name": "binomial-spec-driven-development",
+    "description": "binomial-spec-driven-development is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-spec-driven-development/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Binomial",
+      "Specifications",
+      "Acceptance criteria",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:c25dd8ce-e91f-5875-af08-f87b7e3b847c",
+    "name": "binomial-test-gap-finder",
+    "description": "binomial-test-gap-finder is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-test-gap-finder/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Binomial",
+      "Test coverage",
+      "Regression testing",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "recommended": false,
+    "preferred_provider": "Binomial"
+  },
+  {
+    "id": "community:62e1a10d-54be-5ce9-9ed7-db6aa602d764",
+    "name": "binomial-testflight-feedback-triage",
+    "description": "binomial-testflight-feedback-triage is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-testflight-feedback-triage/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/binomial",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Binomial",
+      "TestFlight",
+      "Feedback triage",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-07T17:00:18.949210+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-07T17:00:18.949210+00:00",
     "recommended": false,
     "preferred_provider": "Binomial"
   },
