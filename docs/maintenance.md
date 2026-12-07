@@ -355,3 +355,13 @@ third-party asset clearance, service-entitlement check, or execution of the skil
 A removal can be reconsidered with new public permission evidence in a focused
 curation change. Restoring an older whole catalogue would also restore unrelated
 unverified entries and should not be used as a routine rollback.
+
+## Updating Binomial source revisions
+
+Binomial is attributed only to `ravisingh11/binomial`, with [binomial.network](https://binomial.network/) as its provider site. The public catalogue uses reviewed commit-pinned source links. The website finder follows the repository's default branch through its separately reviewed scanner and deployment process. Publishing new Binomial commits does not by itself update an already deployed index or these curated pins.
+
+The [latest source refresh record](../data/binomial-source-refresh-2026-12-06.json) binds the current catalogue links to commit `8e4ce3e5c20cfebb354c9d65fc157b83a3155567`, including skill instructions, companion examples and references, agent metadata, MIT notices and root documentation. This is the current main revision after the original `0.1.0-rc1` release candidate; it is not a new tagged release. The earlier source-review record remains historical evidence.
+
+For another refresh, resolve the public default-branch commit, verify each complete bundle and its license against that revision, and update only the matching curation entries and evidence. Preserve stable IDs and exact-repository attribution. Regenerate and check the catalogue exports. Review new paths and missing paths separately instead of silently adding or removing entries. Refresh and deploy the website finder separately, then verify its published commit and blob for every expected skill.
+
+For current usage, examples and evaluation limits, use the publisher's [README](https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/README.md), [validation record](https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/VALIDATION.md), and [worked-example review](https://github.com/ravisingh11/binomial/blob/8e4ce3e5c20cfebb354c9d65fc157b83a3155567/evals/skill-quality/REVIEW.md). The model evaluations and the real-PR review have different scopes; neither certifies application security or improved real-world detection.
