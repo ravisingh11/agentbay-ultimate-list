@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-3.md) · [Next →](software-development-e36077-5.md)
 
-10,642 listings · Page 4 of 54
+10,645 listings · Page 4 of 54
 
 - **andrometiq/sshgate** — [Website](<https://github.com/andrometiq/sshgate>) · [GitHub](<https://github.com/andrometiq/sshgate>) · **License: MIT** · **★ 2** (as of 2026-11-08) — andrometiq/sshgate is listed as an agent-skill repository. Its catalogue topics include software engineering and MCP tool integration.
 - **andyed/muriel** — [Website](<https://github.com/andyed/muriel>) · [GitHub](<https://github.com/andyed/muriel>) · **License: MIT** · **★ 20** (as of 2026-11-08) — andyed/muriel is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
