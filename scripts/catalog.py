@@ -34,9 +34,9 @@ FIELDS = ['id', 'name', 'description', 'type', 'website_url', 'repository_url',
 
 def preferred_provider(repository_url):
     policy = PREFERRED_PROVIDERS
-    key = repo_key(repository_url)
+    key = (repo_key(repository_url) or '').casefold()
     owner = key.split('/')[0].casefold() if key else ''
-    return next((p['name'] for p in policy['providers'] if owner in p['github_owners']), '')
+    return next((p['name'] for p in policy['providers'] if key in p.get('github_repositories',[]) or owner in p['github_owners']), '')
 
 SUMMARY_POLICY = 'structured-factual-v2'
 # These are locally authored descriptions of metadata topics, not publisher prose.
@@ -429,17 +429,23 @@ def validate_rows(rows):
 
 
 def validate_policy(policy):
-    providers, owners = set(), set()
+    providers, owners, repositories = set(), set(), set()
     if not isinstance(policy.get('providers'), list):
         raise ValueError('Missing preferred-provider registry')
     for provider in policy['providers']:
-        if provider['name'] in providers or not provider['github_owners']:
-            raise ValueError('Duplicate provider or empty official-owner list')
+        if provider['name'] in providers or (not provider['github_owners'] and not provider.get('github_repositories')):
+            raise ValueError('Duplicate provider or empty official-source list')
         providers.add(provider['name']); link_url(provider['homepage_url'])
         for owner in provider['github_owners']:
             if not re.fullmatch(r'[a-z0-9-]+', owner) or owner in owners:
                 raise ValueError('Duplicate or noncanonical GitHub owner: '+owner)
             owners.add(owner)
+        if not isinstance(provider.get('github_repositories',[]),list):
+            raise ValueError('Invalid official repository list')
+        for repo in provider.get('github_repositories',[]):
+            if not isinstance(repo,str) or not re.fullmatch(r'[a-z0-9-]+/[a-z0-9_.-]+',repo) or repo in repositories:
+                raise ValueError('Duplicate or noncanonical official repository')
+            repositories.add(repo)
 
 
 def checked_evidence(entry):
@@ -622,7 +628,7 @@ def render_browse(rows, manifest):
                 lines += [listing_line(row) for row in page]
                 outputs[path] = ('\n'.join(lines+['',nav,''])).encode()
         outputs[group+'/README.md'] = ('\n'.join(index+['','[MIT License](../LICENSE) · [License scope](../LICENSING.md)',''])).encode()
-    provider_lines = [GENERATED, '', '# Preferred providers', '', '[Home](../README.md) · [Maintained owner registry](../data/preferred-providers.json)', '',
+    provider_lines = [GENERATED, '', '# Preferred providers', '', '[Home](../README.md) · [Maintained publisher registry](../data/preferred-providers.json)', '',
         PREFERRED_PROVIDERS['meaning'], '',
         'Counts below are listings in this repository, including repository-level entries. AgentBay’s website finder counts verified individual SKILL.md files in its eligible source pool; those counts have a different scope.', '',
         '| Provider | Catalogue listings |', '| --- | ---: |']

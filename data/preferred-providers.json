@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "meaning": "Provider names identify verified official repository owners. Attribution does not imply a recommendation or endorsement.",
+  "meaning": "Provider names identify verified official repository owners or explicitly approved repositories. Attribution does not imply a recommendation or endorsement.",
   "providers": [
     {
       "name": "Adobe",
@@ -41,6 +41,14 @@
         "ml-explore"
       ],
       "homepage_url": "https://www.apple.com/"
+    },
+    {
+      "name": "Binomial",
+      "github_owners": [],
+      "github_repositories": [
+        "ravisingh11/binomial"
+      ],
+      "homepage_url": "https://binomial.network/"
     },
     {
       "name": "Browserbase",
@@ -214,6 +222,13 @@
       "homepage_url": "https://www.mongodb.com/"
     },
     {
+      "name": "Neon",
+      "github_owners": [
+        "neondatabase"
+      ],
+      "homepage_url": "https://neon.com/"
+    },
+    {
       "name": "NVIDIA",
       "github_owners": [
         "nvidia",
@@ -221,13 +236,6 @@
         "nvidia-nemo"
       ],
       "homepage_url": "https://www.nvidia.com/"
-    },
-    {
-      "name": "Neon",
-      "github_owners": [
-        "neondatabase"
-      ],
-      "homepage_url": "https://neon.com/"
     },
     {
       "name": "OpenAI",
