@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-1.md) · [Next →](software-development-e36077-3.md)
 
-10,660 listings · Page 2 of 54
+10,659 listings · Page 2 of 54
 
 - **add-opencode** — [Website](<https://github.com/microsoft/amplifier-app-nanoclaw/blob/85a2d934766d21e4696ac1b00157179f28bca9e3/.claude/skills/add-opencode/SKILL.md>) · [GitHub](<https://github.com/microsoft/amplifier-app-nanoclaw>) · **License: MIT** · **★ 5** (as of 2026-10-31) · **Microsoft · Official source** — add-opencode is listed as an agent skill. Its catalogue topics include software engineering.
 - **add-operational-value** — [Website](<https://github.com/githubnext/gh-cao/blob/75da3918a269feaa3f935bd5cd1dcc487cf5d051/.github/skills/add-operational-value/SKILL.md>) · [GitHub](<https://github.com/githubnext/gh-cao>) · **License: MIT** · **★ 17** (as of 2026-11-08) · **GitHub · Official source** — add-operational-value is listed as an agent skill. Its catalogue topics include software engineering.

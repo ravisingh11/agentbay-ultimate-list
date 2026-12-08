@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-34.md) · [Next →](software-development-e36077-36.md)
 
-10,660 listings · Page 35 of 54
+10,659 listings · Page 35 of 54
 
-- **pa-clinical-policy** — [Website](<https://github.com/awslabs/hcls-agent-skills/blob/4603541c396cdd845dbae554800a65132d12bb63/skills/pa-clinical-policy/SKILL.md>) · [GitHub](<https://github.com/awslabs/hcls-agent-skills>) · **License: MIT-0** · **★ 74** (as of 2026-11-08) · **Amazon Web Services · Official source** — pa-clinical-policy is listed as an agent skill. Its catalogue topics include software engineering.
 - **pa-decision-automation** — [Website](<https://github.com/awslabs/hcls-agent-skills/blob/4603541c396cdd845dbae554800a65132d12bb63/skills/pa-decision-automation/SKILL.md>) · [GitHub](<https://github.com/awslabs/hcls-agent-skills>) · **License: MIT-0** · **★ 74** (as of 2026-11-08) · **Amazon Web Services · Official source** — pa-decision-automation is listed as an agent skill. Its catalogue topics include software engineering.
 - **paanSinghCoder/pr-review-skill-generator** — [Website](<https://github.com/paansinghcoder/pr-review-skill-generator>) · [GitHub](<https://github.com/paansinghcoder/pr-review-skill-generator>) · **License: MIT** · Stars: not recorded — paanSinghCoder/pr-review-skill-generator is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **Pablo-aps/prove-it** — [Website](<https://github.com/pablo-aps/prove-it>) · [GitHub](<https://github.com/pablo-aps/prove-it>) · **License: Apache-2.0** · Stars: not recorded — Pablo-aps/prove-it is listed as an agent-skill repository. Its catalogue topics include software engineering and deployment and cloud operations.
@@ -206,5 +205,6 @@
 - **plan** — [Website](<https://github.com/aws-samples/sample-AI4LoB/blob/6f97155894c9e83d6c85c136bccb1bb7b2d8be1c/core-skills/plan/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-AI4LoB>) · **License: MIT-0** · **★ 9** (as of 2026-11-08) · **Amazon Web Services · Official source** — plan is listed as an agent skill. Its catalogue topics include software engineering.
 - **plan** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocobrew/plan/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — plan is listed as an agent skill. Its catalogue topics include software engineering.
 - **plan** — [Website](<https://github.com/Azure-Samples/Spec2Cloud/blob/cbcdcf5c5ea904b3d81a32abfa75c6bc0bc49a83/plugins/lean-spec2cloud/skills/plan/SKILL.md>) · [GitHub](<https://github.com/Azure-Samples/Spec2Cloud>) · **License: MIT** · **★ 38** (as of 2026-11-08) · **Microsoft · Official source** — plan is listed as an agent skill. Its catalogue topics include software engineering.
+- **plan-alm** — [Website](<https://github.com/microsoft/power-platform-skills/blob/0a55a88fa2855404029d1e5450faf92878baf763/plugins/power-pages/skills/plan-alm/SKILL.md>) · [GitHub](<https://github.com/microsoft/power-platform-skills>) · **License: MIT** · **★ 1,091** (as of 2026-10-31) · **Microsoft · Official source** — plan-alm is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-34.md) · [Next →](software-development-e36077-36.md)

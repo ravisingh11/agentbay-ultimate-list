@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-4.md) · [Next →](software-development-e36077-6.md)
 
-10,660 listings · Page 5 of 54
+10,659 listings · Page 5 of 54
 
 - **asklearn** — [Website](<https://github.com/microsoft/purview-dlm-mcp/blob/581bb114b206b54294ce908bb23f743efafc874d/.claude/skills/asklearn/SKILL.md>) · [GitHub](<https://github.com/microsoft/purview-dlm-mcp>) · **License: MIT** · **★ 9** (as of 2026-10-31) · **Microsoft · Official source** — asklearn is listed as an agent skill. Its catalogue topics include software engineering.
 - **asm0dey/precedent** — [Website](<https://github.com/asm0dey/precedent>) · [GitHub](<https://github.com/asm0dey/precedent>) · **License: MIT** · **★ 5** (as of 2026-11-08) — asm0dey/precedent is listed as an agent-skill repository. Its catalogue topics include software engineering.

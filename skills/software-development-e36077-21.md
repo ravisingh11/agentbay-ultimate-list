@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-20.md) · [Next →](software-development-e36077-22.md)
 
-10,660 listings · Page 21 of 54
+10,659 listings · Page 21 of 54
 
-- **first-run** — [Website](<https://github.com/anthropics/claude-quickstarts/blob/1a18c340ca42b9137d991637afe867bdcf70a9ce/computer-use-best-practices/.claude/skills/first-run/SKILL.md>) · [GitHub](<https://github.com/anthropics/claude-quickstarts>) · **License: MIT** · **★ 19,161** (as of 2026-11-08) · **Anthropic · Official source** — first-run is listed as an agent skill. Its catalogue topics include software engineering.
 - **fishzjp/qa-skills** — [Website](<https://github.com/fishzjp/qa-skills>) · [GitHub](<https://github.com/fishzjp/qa-skills>) · **License: MIT** · **★ 62** (as of 2026-11-08) — fishzjp/qa-skills is listed as an agent skill. Its catalogue topics include software engineering, document and knowledge workflows, and browser workflows.
 - **fix** — [Website](<https://github.com/GoogleCloudPlatform/magic-modules/blob/620be9f642083e16c88a182d02c923ece1a698b6/.agents/skills/operations/fix/SKILL.md>) · [GitHub](<https://github.com/GoogleCloudPlatform/magic-modules>) · **License: Apache-2.0** · **★ 975** (as of 2026-11-08) · **Google · Official source** — fix is listed as an agent skill. Its catalogue topics include software engineering.
 - **fix-bug** — [Website](<https://github.com/JetBrains/Exposed/blob/cb643693947c86745cf45414dd9dfb07249c82bc/.claude/skills/fix-bug/SKILL.md>) · [GitHub](<https://github.com/JetBrains/Exposed>) · **License: Apache-2.0** · **★ 9,301** (as of 2026-11-08) · **JetBrains · Official source** — fix-bug is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **fx-carry-trade** — [Website](<https://github.com/anthropics/financial-services/blob/60565064557ca77b12f62aa7877f365d111c129d/plugins/partner-built/lseg/skills/fx-carry-trade/SKILL.md>) · [GitHub](<https://github.com/anthropics/financial-services>) · **License: Apache-2.0** · **★ 41,125** (as of 2026-11-08) · **Anthropic · Official source** — fx-carry-trade is listed as an agent skill. Its catalogue topics include software engineering.
 - **G59-Toneli/agent-harness** — [Website](<https://github.com/g59-toneli/agent-harness>) · [GitHub](<https://github.com/g59-toneli/agent-harness>) · **License: Apache-2.0** · **★ 1** (as of 2026-11-08) — G59-Toneli/agent-harness is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and agent memory and context.
 - **g761007/figloo** — [Website](<https://github.com/g761007/figloo>) · [GitHub](<https://github.com/g761007/figloo>) · **License: MIT** · **★ 1** (as of 2026-11-08) — g761007/figloo is listed as an agent-skill repository. Its catalogue topics include software engineering, security and privacy, and design workflows.
+- **gadget-apple-homepod-mini** — [Website](<https://github.com/facebookincubator/muse-gadget-sdk/blob/1b894f551e64416e2844452ec6056ec56d6a10f1/skills/gadget-apple-homepod-mini/SKILL.md>) · [GitHub](<https://github.com/facebookincubator/muse-gadget-sdk>) · **License: Apache-2.0** · **★ 2,641** (as of 2026-11-08) · **Meta · Official source** — gadget-apple-homepod-mini is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-20.md) · [Next →](software-development-e36077-22.md)

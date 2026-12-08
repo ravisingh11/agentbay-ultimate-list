@@ -730,9 +730,9 @@ def build_outputs(rows, aliases, manifest, root=ROOT):
     disabled = read_json(root/'data/disabled-skills.json')['skills']
     excluded_sources = excluded_source_reasons(root)
     lines = [GENERATED, '', '# Unavailable source paths', '', '[Skills](README.md)', '',
-             'These paths were absent from the inspected publisher revision and are excluded from search. A skill may still exist at another source.', '']
+             'These skills are excluded by a recorded review decision or were unavailable at the inspected source path. Read each reason; an existing upstream skill can still be disabled here.', '']
     for item in disabled:
-        line = '- **Disabled path** · '+md(item['name'])+' · '+md(item['repository'])+' · `'+md(item['path'])+'` · '+md(item['reason'])
+        line = ('- **Disabled** · ' if item.get('decision')=='quality-disabled' else '- **Disabled path** · ')+md(item['name'])+' · '+md(item['repository'])+' · `'+md(item['path'])+'` · '+md(item['reason'])
         alternate = item.get('replacement')
         if alternate:
             if not isinstance(alternate, dict):

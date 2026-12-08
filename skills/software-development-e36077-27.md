@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-26.md) · [Next →](software-development-e36077-28.md)
 
-10,660 listings · Page 27 of 54
+10,659 listings · Page 27 of 54
 
-- **iwsdk-ray** — [Website](<https://github.com/meta/immersive-web-sdk/blob/fdc8330664b3095dcec403c4e1e604654cae9295/packages/create/guidance/claude/.claude/skills/iwsdk-ray/SKILL.md>) · [GitHub](<https://github.com/meta/immersive-web-sdk>) · **License: MIT** · **★ 349** (as of 2026-10-31) · **Meta · Official source** — iwsdk-ray is listed as an agent skill. Its catalogue topics include software engineering.
 - **iwsdk-ui** — [Website](<https://github.com/meta/immersive-web-sdk/blob/fdc8330664b3095dcec403c4e1e604654cae9295/packages/create/guidance/claude/.claude/skills/iwsdk-ui/SKILL.md>) · [GitHub](<https://github.com/meta/immersive-web-sdk>) · **License: MIT** · **★ 349** (as of 2026-10-31) · **Meta · Official source** — iwsdk-ui is listed as an agent skill. Its catalogue topics include software engineering.
 - **iwsdk-ui-panel** — [Website](<https://github.com/meta/immersive-web-sdk/blob/fdc8330664b3095dcec403c4e1e604654cae9295/.claude/skills/iwsdk-ui-panel/SKILL.md>) · [GitHub](<https://github.com/meta/immersive-web-sdk>) · **License: MIT** · **★ 349** (as of 2026-10-31) · **Meta · Official source** — iwsdk-ui-panel is listed as an agent skill. Its catalogue topics include software engineering.
 - **izyanrajwani/agent-skills-library** — [Website](<https://github.com/izyanrajwani/agent-skills-library>) · [GitHub](<https://github.com/izyanrajwani/agent-skills-library>) · **License: MIT** · **★ 4** (as of 2026-11-08) — izyanrajwani/agent-skills-library is listed as an agent-skill repository. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **kimojio-json-decoder** — [Website](<https://github.com/Azure/kimojio-rs/blob/23210bdd1c47a563fd9dd9675e3a13921203b128/.github/skills/kimojio-json-decoder/SKILL.md>) · [GitHub](<https://github.com/Azure/kimojio-rs>) · **License: MIT** · **★ 272** (as of 2026-11-08) · **Microsoft · Official source** — kimojio-json-decoder is listed as an agent skill. Its catalogue topics include software engineering.
 - **kiraak-h/adsense-compliance-auditor** — [Website](<https://github.com/kiraak-h/adsense-compliance-auditor>) · [GitHub](<https://github.com/kiraak-h/adsense-compliance-auditor>) · **License: MIT** · **★ 0** (as of 2026-11-08) — kiraak-h/adsense-compliance-auditor is listed as an agent-skill repository. Its catalogue topics include software engineering and deployment and cloud operations.
 - **kiril6/vibeaudio** — [Website](<https://github.com/kiril6/vibeaudio>) · [GitHub](<https://github.com/kiril6/vibeaudio>) · **License: MIT** · **★ 2** (as of 2026-11-08) — kiril6/vibeaudio is listed as an agent-skill repository. Its catalogue topics include software engineering and audio and speech workflows.
+- **kiro-cli** — [Website](<https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock/blob/396dc96139e66eb8a973bdb705b22383e61626e1/skills/openclaw-kirocli-skill/skills/kiro-cli/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock>) · **License: MIT-0** · **★ 415** (as of 2026-11-08) · **Amazon Web Services · Official source** — kiro-cli is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-26.md) · [Next →](software-development-e36077-28.md)

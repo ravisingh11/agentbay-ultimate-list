@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-33.md) · [Next →](software-development-e36077-35.md)
 
-10,660 listings · Page 34 of 54
+10,659 listings · Page 34 of 54
 
-- **oc-status** — [Website](<https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/litigation-legal/skills/oc-status/SKILL.md>) · [GitHub](<https://github.com/anthropics/claude-for-legal>) · **License: Apache-2.0** · **★ 9,932** (as of 2026-11-08) · **Anthropic · Official source** — oc-status is listed as an agent skill. Its catalogue topics include software engineering.
 - **office-excel** — [Website](<https://github.com/aws-samples/sample-agent-skills/blob/dd0bdc07ec0485e9594e4deb497c108724a80400/office-excel/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-agent-skills>) · **License: MIT-0** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — office-excel is listed as an agent skill. Its catalogue topics include software engineering.
 - **office-powerpoint** — [Website](<https://github.com/aws-samples/sample-agent-skills/blob/dd0bdc07ec0485e9594e4deb497c108724a80400/office-powerpoint/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-agent-skills>) · **License: MIT-0** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — office-powerpoint is listed as an agent skill. Its catalogue topics include software engineering.
 - **office-word** — [Website](<https://github.com/aws-samples/sample-agent-skills/blob/dd0bdc07ec0485e9594e4deb497c108724a80400/office-word/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-agent-skills>) · **License: MIT-0** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — office-word is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **oyekamal/harness-evolve** — [Website](<https://github.com/oyekamal/harness-evolve>) · [GitHub](<https://github.com/oyekamal/harness-evolve>) · **License: MIT** · Stars: not recorded — oyekamal/harness-evolve is listed as an agent-skill repository. Its catalogue topics include software engineering, security and privacy, and monitoring and operations.
 - **ozankasikci/sol-skill** — [Website](<https://github.com/ozankasikci/sol-skill>) · [GitHub](<https://github.com/ozankasikci/sol-skill>) · **License: MIT** · Stars: not recorded — ozankasikci/sol-skill is listed as an agent-skill repository. Its catalogue topics include software engineering and data analysis.
 - **p2p2sp/viber** — [Website](<https://github.com/p2p2sp/viber>) · [GitHub](<https://github.com/p2p2sp/viber>) · **License: MIT** · Stars: not recorded — p2p2sp/viber is listed as an agent-skill repository. Its catalogue topics include software engineering.
+- **pa-clinical-policy** — [Website](<https://github.com/awslabs/hcls-agent-skills/blob/4603541c396cdd845dbae554800a65132d12bb63/skills/pa-clinical-policy/SKILL.md>) · [GitHub](<https://github.com/awslabs/hcls-agent-skills>) · **License: MIT-0** · **★ 74** (as of 2026-11-08) · **Amazon Web Services · Official source** — pa-clinical-policy is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-33.md) · [Next →](software-development-e36077-35.md)

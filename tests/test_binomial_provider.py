@@ -26,7 +26,9 @@ class BinomialProviderTests(unittest.TestCase):
   review=json.loads((ROOT/'data/binomial-source-refresh-2026-12-07.json').read_text())
   expected={'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+f['path'] for f in review['tree'] if f['path'].endswith('/SKILL.md')}
   rows=json.loads((ROOT/'skills/catalog.json').read_text());rows=[r for r in rows if r['repository_url']=='https://github.com/'+review['repository']]
-  self.assertEqual(len(expected),34);self.assertEqual(len(rows),len(expected));self.assertEqual({r['website_url']for r in rows},expected)
+  self.assertEqual(len(expected),34);disabled=json.loads((ROOT/'data/disabled-skills.json').read_text())['skills'];blocked={r['path'] for r in disabled if r.get('decision')=='quality-disabled' and r['repository']==review['repository']}
+  expected={url for url in expected if url.split('/blob/'+review['revision']+'/')[1] not in blocked}
+  self.assertEqual(len(rows),32);self.assertEqual({r['website_url']for r in rows},expected)
   self.assertEqual(len({r['id']for r in rows}),len(rows))
   original_ids={
    'binomial-bug-hunter':'community:c96b6c88-c1d9-5e89-9310-a177dff09aca',
@@ -43,3 +45,16 @@ class BinomialProviderTests(unittest.TestCase):
    self.assertIn('skills/'+r['name']+'/LICENSE',paths)
    self.assertEqual(r['preferred_provider'],'Binomial');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
 if __name__=='__main__':unittest.main()
+
+class BinomialQualityExclusionTests(unittest.TestCase):
+ def test_quality_exclusions_block_future_finder_proposals(self):
+  curation=json.loads((ROOT/'data/curation.json').read_text())
+  disabled=[r for r in json.loads((ROOT/'data/disabled-skills.json').read_text())['skills'] if r.get('decision')=='quality-disabled']
+  self.assertEqual(len(disabled),2)
+  rows=[{'repository':r['repository'],'path':r['path'],'name':r['name'],'commit':r['checked_commit'],'blob':r['old_blob']} for r in disabled]
+  meta={'stargazers_count':0,'forks_count':0,'license':{'spdx_id':'MIT'}}
+  added,_=finder.propose({'skills':rows,'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)
+  self.assertEqual(added,[])
+  markdown=(ROOT/'skills/README.md').read_text();disabled_page=(ROOT/'skills/disabled.md').read_text()
+  for r in disabled:
+   self.assertNotIn(r['name'],markdown);self.assertIn(r['name'],disabled_page);self.assertIn(r['reason'],disabled_page)

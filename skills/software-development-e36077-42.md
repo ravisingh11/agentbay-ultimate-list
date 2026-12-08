@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-41.md) · [Next →](software-development-e36077-43.md)
 
-10,660 listings · Page 42 of 54
+10,659 listings · Page 42 of 54
 
-- **run-workshop** — [Website](<https://github.com/aws-samples/sample-ontology-discovery-workshop/blob/885c91561c984de87b80491fd4949219681d12d3/plugins/ontoforge-workshop/skills/run-workshop/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-ontology-discovery-workshop>) · **License: Apache-2.0** · **★ 8** (as of 2026-11-08) · **Amazon Web Services · Official source** — run-workshop is listed as an agent skill. Its catalogue topics include software engineering.
 - **runapi-ai/cli-skill** — [Website](<https://github.com/runapi-ai/cli-skill>) · [GitHub](<https://github.com/runapi-ai/cli-skill>) · **License: Apache-2.0** · Stars: not recorded — runapi-ai/cli-skill is listed as an agent-skill repository. Its catalogue topics include software engineering, deployment and cloud operations, and audio and speech workflows.
 - **runapi-ai/grok** — [Website](<https://github.com/runapi-ai/grok>) · [GitHub](<https://github.com/runapi-ai/grok>) · **License: Apache-2.0** · Stars: not recorded — runapi-ai/grok is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **runbook** — [Website](<https://github.com/anthropics/knowledge-work-plugins/blob/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/operations/skills/runbook/SKILL.md>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — runbook is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **search-strategy** — [Website](<https://github.com/anthropics/knowledge-work-plugins/blob/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/enterprise-search/skills/search-strategy/SKILL.md>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — search-strategy is listed as an agent skill. Its catalogue topics include software engineering.
 - **sebin-gg/article-sweeper** — [Website](<https://github.com/sebin-gg/article-sweeper>) · [GitHub](<https://github.com/sebin-gg/article-sweeper>) · **License: MIT** · Stars: not recorded — sebin-gg/article-sweeper is listed as an agent-skill repository. Its catalogue topics include software engineering and browser workflows.
 - **second-opinion** — [Website](<https://github.com/microsoft/amplifier-bundle-skills/blob/2f58408a879535df36da5c92d2b073f49271ade4/skills/second-opinion/SKILL.md>) · [GitHub](<https://github.com/microsoft/amplifier-bundle-skills>) · **License: MIT** · **★ 12** (as of 2026-10-31) · **Microsoft · Official source** — second-opinion is listed as an agent skill. Its catalogue topics include software engineering.
+- **secondeye** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/secondeye/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — secondeye is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-41.md) · [Next →](software-development-e36077-43.md)

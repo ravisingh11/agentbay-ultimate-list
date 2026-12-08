@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-5.md) · [Next →](software-development-e36077-7.md)
 
-10,660 listings · Page 6 of 54
+10,659 listings · Page 6 of 54
 
 - **aws-diagram** — [Website](<https://github.com/aws-samples/sample-claude-code-plugins-for-startups/blob/3360d439a94e59fbf13eb0019eaf5735e4a23d8a/plugins/aws-dev-toolkit/skills/aws-diagram/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-claude-code-plugins-for-startups>) · **License: MIT-0** · **★ 16** (as of 2026-11-08) · **Amazon Web Services · Official source** — aws-diagram is listed as an agent skill. Its catalogue topics include software engineering.
 - **aws-drawio-diagram** — [Website](<https://github.com/aws-samples/sample-kiro-sagemaker-bank-marketing-prediction-workshop/blob/a39b7722165613336ffbba9834788feb6c416246/.kiro/skills/aws-drawio-diagram/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-kiro-sagemaker-bank-marketing-prediction-workshop>) · **License: Apache-2.0** · **★ 4** (as of 2026-11-08) · **Amazon Web Services · Official source** — aws-drawio-diagram is listed as an agent skill. Its catalogue topics include software engineering.

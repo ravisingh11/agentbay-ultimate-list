@@ -3283,7 +3283,7 @@
     {
       "id": "community:e6f576c7-53f5-50cf-8c83-62c9d3da9df0",
       "fields": {
-        "name": "FBOSS Link Log Analysis — AgentBay adaptation (Meta upstream)",
+        "name": "FBOSS Link Log Analysis \u2014 AgentBay adaptation (Meta upstream)",
         "type": "Skill",
         "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/1e90c03a368edf62eeed9c252604f7356b6fc588/skills/agentbay-fboss-link-log-analysis/SKILL.md",
         "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
@@ -3331,7 +3331,7 @@
     {
       "id": "community:ec44fd7f-3625-511e-982b-86a37bd7c1a6",
       "fields": {
-        "name": "FBOSS QSFP Log Analysis — AgentBay adaptation (Meta upstream)",
+        "name": "FBOSS QSFP Log Analysis \u2014 AgentBay adaptation (Meta upstream)",
         "type": "Skill",
         "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/1e90c03a368edf62eeed9c252604f7356b6fc588/skills/agentbay-fboss-qsfp-log-analysis/SKILL.md",
         "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
@@ -3461,7 +3461,7 @@
     {
       "id": "community:41791f30-8516-5a60-8912-6a86f1892ba1",
       "fields": {
-        "name": "OpenZL Benchmark Scenarios — AgentBay adaptation (Meta upstream)",
+        "name": "OpenZL Benchmark Scenarios \u2014 AgentBay adaptation (Meta upstream)",
         "type": "Skill",
         "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/71b0133f67eff90cacd85bae84e5b826a8568b3d/skills/agentbay-openzl-benchmark-scenarios/SKILL.md",
         "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
@@ -141321,6 +141321,38 @@
           "url": "https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/sql-agent.ipynb",
           "checked_at": "2026-11-22",
           "note": "Reviewed source identity and applicable published terms; decision listed_source_file_unavailable. Exact source/tree/licence hashes and limits are recorded in data/catalogue-license-review-2026-11-22.json."
+        }
+      ]
+    },
+    {
+      "id": "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc",
+      "reason": "Still a separate package. It repeats candidate/artifact identity, release gates, evidence status and go/no-go reporting from Release Readiness; the planned consolidation has not happened.",
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-app-store-readiness-review/SKILL.md",
+          "checked_at": "2026-12-07",
+          "note": "Reviewed standalone scope against the retained release-readiness workflow; source exists. This quality exclusion does not assert deprecation or a licence defect."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-release-readiness/SKILL.md",
+          "checked_at": "2026-12-07",
+          "note": "Retained release-readiness workflow; consolidation of platform-specific checklists is still required, not claimed complete."
+        }
+      ]
+    },
+    {
+      "id": "community:56d381a8-1f21-534b-b71a-1a838b984416",
+      "reason": "Still a separate package. Candidate binding, supplied-test assessment, missing release evidence and the release recommendation overlap the retained release-readiness workflow; the planned consolidation has not happened.",
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-ios-release-qa/SKILL.md",
+          "checked_at": "2026-12-07",
+          "note": "Reviewed standalone scope against the retained release-readiness workflow; source exists. This quality exclusion does not assert deprecation or a licence defect."
+        },
+        {
+          "url": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-release-readiness/SKILL.md",
+          "checked_at": "2026-12-07",
+          "note": "Retained release-readiness workflow; consolidation of platform-specific checklists is still required, not claimed complete."
         }
       ]
     }

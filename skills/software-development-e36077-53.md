@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-52.md) · [Next →](software-development-e36077-54.md)
 
-10,660 listings · Page 53 of 54
+10,659 listings · Page 53 of 54
 
-- **wiz-security-context** — [Website](<https://github.com/aws/tools-for-devops-agent/blob/d8f96e1dcc160300daf0fe8886f2b5662505c434/skills/wiz-security-context/SKILL.md>) · [GitHub](<https://github.com/aws/tools-for-devops-agent>) · **License: Apache-2.0** · **★ 137** (as of 2026-11-08) · **Amazon Web Services · Official source** — wiz-security-context is listed as an agent skill. Its catalogue topics include software engineering.
 - **wizard** — [Website](<https://github.com/aws/graph-explorer/blob/9afc8a536431827c441cf04f20bb273765317755/.agents/skills/wizard/SKILL.md>) · [GitHub](<https://github.com/aws/graph-explorer>) · **License: Apache-2.0** · **★ 490** (as of 2026-11-08) · **Amazon Web Services · Official source** — wizard is listed as an agent skill. Its catalogue topics include software engineering.
 - **wolfqing/QadvisorSkills** — [Website](<https://github.com/wolfqing/qadvisorskills>) · [GitHub](<https://github.com/wolfqing/qadvisorskills>) · **License: MIT** · Stars: not recorded — wolfqing/QadvisorSkills is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
 - **woniu9524/open-web-bridge** — [Website](<https://github.com/woniu9524/open-web-bridge>) · [GitHub](<https://github.com/woniu9524/open-web-bridge>) · **License: MIT** · Stars: not recorded — woniu9524/open-web-bridge is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **yeet** — [Website](<https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/yeet/SKILL.md>) · [GitHub](<https://github.com/openai/skills>) · **License: Apache-2.0** · **★ 28,422** (as of 2026-10-31) · **OpenAI · Official source** — yeet is listed as an agent skill. Its catalogue topics include software engineering.
 - **yeet** — [Website](<https://github.com/JetBrains/skills/blob/3f53782dec7b5424bf6e8efbb90a46ee26f31798/yeet/SKILL.md>) · [GitHub](<https://github.com/JetBrains/skills>) · **License: Apache-2.0** · **★ 390** (as of 2026-11-08) · **JetBrains · Official source** — yeet is listed as an agent skill. Its catalogue topics include software engineering.
 - **yeisonrestrepo/code-conductor** — [Website](<https://github.com/yeisonrestrepo/code-conductor>) · [GitHub](<https://github.com/yeisonrestrepo/code-conductor>) · **License: MIT** · Stars: not recorded — yeisonrestrepo/code-conductor is listed as an agent-skill repository. Its catalogue topics include software engineering, deployment and cloud operations, and agent memory and…
+- **yogvidwankhede/vishwakarma** — [Website](<https://github.com/yogvidwankhede/vishwakarma>) · [GitHub](<https://github.com/yogvidwankhede/vishwakarma>) · **License: Apache-2.0** · Stars: not recorded — yogvidwankhede/vishwakarma is listed as an agent-skill repository. Its catalogue topics include software engineering, design workflows, and MCP tool integration.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-52.md) · [Next →](software-development-e36077-54.md)
