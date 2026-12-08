@@ -23,11 +23,13 @@ Counts below are listings in this repository, including repository-level entries
 | [Convex](https://www.convex.dev/) | 36 |
 | [Databricks](https://www.databricks.com/) | 196 |
 | [Docker](https://www.docker.com/) | 35 |
+| [Elastic](https://www.elastic.co/) | 0 |
 | [ElevenLabs](https://elevenlabs.io/) | 12 |
 | [Expo](https://expo.dev/) | 36 |
 | [Firecrawl](https://www.firecrawl.dev/) | 27 |
 | [GitHub](https://github.com/) | 630 |
 | [Google](https://www.google.com/) | 1,041 |
+| [HashiCorp](https://www.hashicorp.com/) | 0 |
 | [Hugging Face](https://huggingface.co/) | 97 |
 | [IBM](https://www.ibm.com/) | 153 |
 | [Inngest](https://www.inngest.com/) | 15 |
@@ -45,6 +47,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Salesforce](https://www.salesforce.com/) | 102 |
 | [Sanity](https://www.sanity.io/) | 11 |
 | [Sentry](https://sentry.io/) | 332 |
+| [Shopify](https://www.shopify.com/) | 2 |
 | [Snowflake](https://www.snowflake.com/) | 423 |
 | [Stripe](https://stripe.com/) | 11 |
 | [Supabase](https://supabase.com/) | 60 |
