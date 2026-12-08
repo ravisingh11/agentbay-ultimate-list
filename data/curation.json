@@ -8030,6 +8030,45 @@
           "note": "Verified public source and standalone bundle against remote Git blobs; MIT notice preserved. See data/binomial-source-refresh-2026-12-07.json."
         }
       ]
+    },
+    {
+      "id": "community:efc7bf89-e21f-5e05-9525-6300ff7d7c5f",
+      "fields": {
+        "name": "Context Mode",
+        "type": "Tool",
+        "categories": [
+          "Agent development",
+          "Progressive disclosure harnesses"
+        ],
+        "tags": [
+          "MCP",
+          "Coding agents",
+          "Context management",
+          "SQLite"
+        ],
+        "website_url": "https://contextmode.ai",
+        "repository_url": "https://github.com/mksglu/context-mode",
+        "license": "Elastic-2.0",
+        "license_scope": "Source-available local plugin under Elastic License 2.0. The licence restricts hosted or managed offerings and requires preserving licence keys and notices. The separately hosted Gateway has its own terms.",
+        "repository_archived": false
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/d5ff811b8510f0bc0bdc7fe0410ac22a97227d9f/LICENSE",
+          "checked_at": "2026-12-07",
+          "note": "Complete root Elastic License 2.0 defines covered permissions and limitations."
+        },
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/d5ff811b8510f0bc0bdc7fe0410ac22a97227d9f/README.md",
+          "checked_at": "2026-12-07",
+          "note": "Publisher identifies the local plugin, distinguishes the hosted Gateway and documents supported installation, local database and network behavior."
+        },
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/d5ff811b8510f0bc0bdc7fe0410ac22a97227d9f/package.json",
+          "checked_at": "2026-12-07",
+          "note": "Package metadata identifies Mert Koseoglu, Elastic-2.0 and Node.js 24.15 or newer at the reviewed pin."
+        }
+      ]
     }
   ],
   "corrections": [

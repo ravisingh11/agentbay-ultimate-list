@@ -4,7 +4,7 @@
 
 [Projects and tools index](README.md) · [Home](../README.md)
 
-84 listings · Page 1 of 1
+85 listings · Page 1 of 1
 
 - **agency-swarm** — [Website](<https://github.com/vrsen/agency-swarm>) · [GitHub](<https://github.com/vrsen/agency-swarm>) · **License: MIT** · Stars: not recorded — agency-swarm is listed as a framework. Its catalogue topics include agent development, software engineering, and deployment and cloud operations.
 - **Agent Swarm** — [Website](<https://github.com/desplega-ai/agent-swarm>) · [GitHub](<https://github.com/desplega-ai/agent-swarm>) · **License: MIT** · **★ 1,029** (as of 2026-11-08) — Agent Swarm is listed as a framework. Its catalogue topics include agent development, software engineering, and monitoring and operations.
@@ -29,6 +29,7 @@
 - **Cloudflare AI Packages** — [Website](<https://github.com/cloudflare/ai>) · [GitHub](<https://github.com/cloudflare/ai>) · **License: MIT** · **★ 1,215** (as of 2026-11-08) · **Cloudflare · Official source** — Cloudflare AI Packages is listed as a tool. Its catalogue topics include agent development.
 - **Colossal-AI** — [Website](<https://github.com/hpcaitech/colossalai>) · [GitHub](<https://github.com/hpcaitech/colossalai>) · **License: Apache-2.0** · **★ 41,429** (as of 2026-11-08) — Colossal-AI is listed as an agent or tool. Its catalogue topics include agent development, software engineering, and assistant workflows.
 - **ConnectOnion** — [Website](<https://github.com/openonion/connectonion>) · [GitHub](<https://github.com/openonion/connectonion>) · **License: Apache-2.0** · Stars: not recorded — ConnectOnion is listed as a framework. Its catalogue topics include agent development and software engineering.
+- **Context Mode** — [Website](<https://contextmode.ai>) · [GitHub](<https://github.com/mksglu/context-mode>) · **License: Elastic-2.0** · Stars: not recorded — Context Mode is listed as a tool. Its catalogue topics include agent development, agent memory and context, and MCP tool integration.
 - **Cortex Memory** — [Website](<https://github.com/sopaco/cortex-mem>) · [GitHub](<https://github.com/sopaco/cortex-mem>) · **License: MIT** · Stars: not recorded — Cortex Memory is listed as a framework. Its catalogue topics include agent development, deployment and cloud operations, and agent memory and context.
 - **CrewAI** — [Website](<https://github.com/crewaiinc/crewai>) · [GitHub](<https://github.com/crewaiinc/crewai>) · **License: MIT** · **★ 60,636** (as of 2026-11-08) — CrewAI is listed as a framework. Its catalogue topics include agent development, software engineering, and data analysis.
 - **ctop** — [Website](<https://github.com/aakashadesara/ctop>) · [GitHub](<https://github.com/aakashadesara/ctop>) · **License: MIT** · **★ 94** (as of 2026-11-08) — ctop is listed as an agent or tool. Its catalogue topics include agent development, software engineering, and monitoring and operations.

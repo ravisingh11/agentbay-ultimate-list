@@ -15,7 +15,7 @@
   ],
   "source_links": "Public website_url and repository_url fields in catalog.json",
   "limitations": "Metadata-based summaries; no new capability, compatibility, security, or maintenance audit. Not a legal clearance certificate.",
-  "entry_count": 20474,
+  "entry_count": 20475,
   "records": {
     "b509748d-11d9-5b18-a654-ef87a6a67799": {
       "input_sha256": "974364973b2d947146384e683404e18acaef14e76f8e3fef6a1f084a8c17900f",
@@ -41268,6 +41268,17 @@
       "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
       "topics": [
         "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:efc7bf89-e21f-5e05-9525-6300ff7d7c5f": {
+      "input_sha256": "959274a9caa665343daa82ce3ae98413584dc7bb7f3c092cf7b1d51b1d0335d3",
+      "description_sha256": "0ea68d07949d3de491fa71bcd12392a73b5cf8afc7ebdd3bae870f9aecdd8f2b",
+      "use_cases_sha256": "70ac8493d4392c5c5a86d48b3c213e377204f3617390b30ac0dad4375444c2bd",
+      "topics": [
+        "agent development",
+        "agent memory and context",
+        "MCP tool integration"
       ],
       "capability_topic_unresolved": false
     },

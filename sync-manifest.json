@@ -34,8 +34,8 @@
   "source": "https://agentbay.io",
   "maintainer": "AgentBay",
   "update_policy": "Add and update upstream entries, preserve reviewed local changes and absent records; removals require curation.",
-  "entry_count": 20474,
-  "unique_repository_count": 8076,
+  "entry_count": 20475,
+  "unique_repository_count": 8077,
   "catalogue_license": {
     "spdx_id": "MIT",
     "path": "LICENSE",
@@ -43,7 +43,7 @@
   },
   "inputs": {
     "data/curation.json": {
-      "sha256": "6e7ff7ee604e359175a83ff0fcfc0e70edfae72e5b792e8190b49341a927e47c"
+      "sha256": "b95bf5c1380c6a40dc24e5f79f0532c7ae1933161aa8831e5800784c8b6d1cdd"
     },
     "data/preferred-providers.json": {
       "sha256": "3d48316d31eebd0ff838906f7042d02606994ca2af9356eb95585bf245a60e50"
@@ -68,7 +68,7 @@
       "csv": "skills/catalog.csv"
     },
     "projects": {
-      "entry_count": 296,
+      "entry_count": 297,
       "json": "projects/catalog.json",
       "csv": "projects/catalog.csv"
     }
@@ -245,28 +245,28 @@
   ],
   "files": {
     "README.md": {
-      "sha256": "52936238a8c25cb3495cf8b8f6157eeb462b5f6cd88041b33555f5dc010f20e1",
+      "sha256": "0853f6d4feddb17daae4f05daf9911cad48d019212c584dff6f3be88c473e37c",
       "bytes": 10279
     },
     "catalog.csv": {
-      "sha256": "9b0409c459e62f7b2bc3a7b67d14665b13f221ae35ee263fca6e819b764632bb",
-      "bytes": 14339053
+      "sha256": "67c35262d0c2968bd6f00cfbf1bc0f53e6bd0a16e32d3b1a3b6a49c02cf33f81",
+      "bytes": 14339820
     },
     "catalog.json": {
-      "sha256": "ecd69b72a9db71226bfa20ba7160850ea5932665a3899ef3f4335bbc0330b76a",
-      "bytes": 23861428
+      "sha256": "b1909b6600eb8e524f0e09230249d30143dbc197b869c6fca831864e219cc963",
+      "bytes": 23862679
     },
     "docs/providers.md": {
       "sha256": "b1e491c5e01ac9cf8a7e13c63dd177e4cdd1302d0dad31e2415fca4771871f2f",
       "bytes": 2569
     },
     "projects/README.md": {
-      "sha256": "c85666f0a072dfb7c4fecb1d2f6f1502c3b5229c8174b87bd043b83d9913db76",
+      "sha256": "d0904e6bb129a47aa9450250a459c343cae124c13a7d5ddc38a9adf71a7cc37a",
       "bytes": 2064
     },
     "projects/agent-development-1eeae9.md": {
-      "sha256": "d9d888ea2a4a9d157aab67c82ff392d4ea2398aff7328f45875286287032b5a1",
-      "bytes": 28961
+      "sha256": "59679ad2b43187a8cc8e40c3e990534b0b3e44e296f3ae7f97e438473dab72b2",
+      "bytes": 29263
     },
     "projects/audio-and-speech-52451d.md": {
       "sha256": "767e8f3b163b5f9eb0faf0a7c1445d8be3bc62dd859c67df0155d779ae31008e",
@@ -277,12 +277,12 @@
       "bytes": 3728
     },
     "projects/catalog.csv": {
-      "sha256": "26c193327d06f031a7d9668eca88663650b54a428f6a336ca3bbb12ae3dc6868",
-      "bytes": 204478
+      "sha256": "a66feafab7b636346f87541b0de1932b839fba4656863b61591a35ca52d473d5",
+      "bytes": 205245
     },
     "projects/catalog.json": {
-      "sha256": "9b6779f6d513ae28eca99a2208d215e03476077cc6b6a6b3d8db683c7c9c5609",
-      "bytes": 342837
+      "sha256": "69e2308c984111f1ed72fc712909a5e7e563f7dd333d49a675e9e570ef289ce1",
+      "bytes": 344088
     },
     "projects/data-analysis-467119.md": {
       "sha256": "dc0cb04bdd5202ce754aa9ed21be4eb699b60c00f6da88c7fc4e2d617d278965",
@@ -365,8 +365,8 @@
       "bytes": 17874
     },
     "provenance/descriptions.json": {
-      "sha256": "37658462a08439df0048fda82129b0e70e8a2921c7ed86a9c959af2b8a5d69f6",
-      "bytes": 9045028
+      "sha256": "eedeb4d0bd4712fbc4f375bd062d1f9d838ebd80ec65d000179b26b2d0431dc7",
+      "bytes": 9045537
     },
     "skills/README.md": {
       "sha256": "c7927f0b38c8ca7048e67dc99a28c5b4455de918877876f3465ddab914443857",

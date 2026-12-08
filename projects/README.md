@@ -2,13 +2,13 @@
 
 # AgentBay projects and tools
 
-**296 listings.** [Home](../README.md) · [JSON](catalog.json) · [CSV](catalog.csv)
+**297 listings.** [Home](../README.md) · [JSON](catalog.json) · [CSV](catalog.csv)
 
 Each listing appears once under its primary category. Categories, tags and complete records remain in the downloads. Stars are cached repository counts with observation dates. Official source denotes verified publisher ownership. It is not a quality or security review.
 
 | Category | Listings | Browse |
 | --- | ---: | --- |
-| Agent development | 84 | [Page 1](agent-development-1eeae9.md) |
+| Agent development | 85 | [Page 1](agent-development-1eeae9.md) |
 | Audio and speech | 2 | [Page 1](audio-and-speech-52451d.md) |
 | Browser automation | 10 | [Page 1](browser-automation-84a93a.md) |
 | Data analysis | 8 | [Page 1](data-analysis-467119.md) |
