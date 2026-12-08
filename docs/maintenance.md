@@ -356,6 +356,10 @@ A removal can be reconsidered with new public permission evidence in a focused
 curation change. Restoring an older whole catalogue would also restore unrelated
 unverified entries and should not be used as a routine rollback.
 
+[Context Mode restoration review](context-mode-restoration-review.md) documents the
+pinned grant, managed-service restriction and scope of the proposed local Tool
+entry. The previous Skill Repository ID remains excluded from imports.
+
 ## Updating Binomial source revisions
 
 Binomial is attributed only to `ravisingh11/binomial`, with [binomial.network](https://binomial.network/) as its provider site. The public catalogue uses reviewed commit-pinned source links. The website finder follows the repository's default branch through its separately reviewed scanner and deployment process. Publishing new Binomial commits does not by itself update an already deployed index or these curated pins.
