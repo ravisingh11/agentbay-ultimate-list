@@ -15,7 +15,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Amazon Web Services](https://aws.amazon.com/) | 1,518 |
 | [Anthropic](https://www.anthropic.com/) | 555 |
 | [Apple](https://www.apple.com/) | 37 |
-| [Binomial](https://binomial.network/) | 6 |
+| [Binomial](https://binomial.network/) | 34 |
 | [Browserbase](https://www.browserbase.com/) | 14 |
 | [ByteDance](https://www.bytedance.com/) | 180 |
 | [Clerk](https://clerk.com/) | 20 |

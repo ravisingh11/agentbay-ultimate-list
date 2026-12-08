@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-2.md) · [Next →](software-development-e36077-4.md)
 
-10,645 listings · Page 3 of 54
+10,660 listings · Page 3 of 54
 
 - **aibast-easy-mode-copilot** — [Website](<https://github.com/microsoft/aibast-agents-library/blob/e066e62fb21feca847a0046683f4170e542291ac/skills/aibast-easy-mode-copilot/SKILL.md>) · [GitHub](<https://github.com/microsoft/aibast-agents-library>) · **License: MIT** · **★ 8** (as of 2026-10-31) · **Microsoft · Official source** — aibast-easy-mode-copilot is listed as an agent skill. Its catalogue topics include software engineering.
 - **aibast-staging-ring-test** — [Website](<https://github.com/microsoft/aibast-agents-library/blob/e066e62fb21feca847a0046683f4170e542291ac/skills/aibast-staging-ring-test/SKILL.md>) · [GitHub](<https://github.com/microsoft/aibast-agents-library>) · **License: MIT** · **★ 8** (as of 2026-10-31) · **Microsoft · Official source** — aibast-staging-ring-test is listed as an agent skill. Its catalogue topics include software engineering.

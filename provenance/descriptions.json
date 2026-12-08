@@ -15,7 +15,7 @@
   ],
   "source_links": "Public website_url and repository_url fields in catalog.json",
   "limitations": "Metadata-based summaries; no new capability, compatibility, security, or maintenance audit. Not a legal clearance certificate.",
-  "entry_count": 20446,
+  "entry_count": 20474,
   "records": {
     "b509748d-11d9-5b18-a654-ef87a6a67799": {
       "input_sha256": "974364973b2d947146384e683404e18acaef14e76f8e3fef6a1f084a8c17900f",
@@ -26077,6 +26077,33 @@
       ],
       "capability_topic_unresolved": false
     },
+    "community:62bdfcfb-e435-58c5-8250-5f6f8447fdc9": {
+      "input_sha256": "fcd5ea37e1b9c96fd5a4991cb1d9232f0ecc5f78bf7934e2b9afab104ccffb36",
+      "description_sha256": "9b01617c85c1574d2324d3c325e321a48faff90943abede87100aebb07272f8b",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:d90aa1b1-71d2-56c2-b9d9-d284a022a1ca": {
+      "input_sha256": "fc21db390f5fc8d7dc3f5add1062f6f17994edfd597d07b4afe02f73741832a3",
+      "description_sha256": "b542d3a83674d92e67b02c3d4cf1fc0752b22d3011445d8bf8aaef464e6d053d",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc": {
+      "input_sha256": "6babd741da90681f7e749c3ff04a933ace336d864192d90955f0c905538ec9c7",
+      "description_sha256": "2a29985436027ec1acb393e0d7d22884cdfbae430077603b7bbee03677fe5f10",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
     "community:c96b6c88-c1d9-5e89-9310-a177dff09aca": {
       "input_sha256": "63978894ac38c1a9afda9f59d8a65f485f9ff19fb3bdfb042313ee2601f73070",
       "description_sha256": "f5e2ba61c5cebf31358e6721700e3165384b3312d9a651a953bac98421da7116",
@@ -26104,12 +26131,147 @@
       ],
       "capability_topic_unresolved": false
     },
+    "community:7efd9014-a4e8-5ff2-8152-34d699f5d630": {
+      "input_sha256": "2eca18ef61db1c10377efeed5c08b1d1bb99f776ecaf4eca3f25203a878bc18f",
+      "description_sha256": "9c4aa4f4921347cc5988fe3799a0c6477cb75c946f4e8e903b1f5e58a3f7e8a2",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:a447fe77-e386-5047-912b-b73f0288a81e": {
+      "input_sha256": "fc00faa44adb713ecfde5ba612c6493ee439f8201a2669a6830a312ed92fa83e",
+      "description_sha256": "98bd65ae3939cf6723c73108ee52b6894ef6f7c92c90508eb7cc7016a60804f3",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:b4a14130-1a7f-5d71-81fd-40fd2b4b2e43": {
+      "input_sha256": "78b44284d4011569065da0f0ade6ed100a96b813d9feba08de0282451f87cade",
+      "description_sha256": "34d2b3cb2832e838bbc7ec111af6d3a1de1f81a809cce5266f6b70ea9e2a5dd0",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:bc97f2b0-432b-5f1b-a23a-eead0afa40c5": {
+      "input_sha256": "29a9a2326f8927780d99e6f5bcd0f9e532ff137cd1bb7da4e2484f19f72ed3f0",
+      "description_sha256": "5c54fc8b646b77bf2739f266435c9939c7fd773e535ea14c5c8fcf7f9b5e992e",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:c9cb8df8-9331-5d4a-9b97-1b7b06f88b9a": {
+      "input_sha256": "383f09761ae02249265b5438e527cafd0d519b4620ef8b271b8ac22421645b1a",
+      "description_sha256": "e105d12112d45d72d606a1282a9d6db0c40dccf65921214da641d05893511b08",
+      "use_cases_sha256": "25c9ebea3c41ffb9ce9d9e6208e323979644cb822558a8e053f9641a6c6753f8",
+      "topics": [
+        "document and knowledge workflows"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:a061fa24-2d16-565a-b292-cb6086f5b3f5": {
+      "input_sha256": "9eae1932b96239e08c9df10ce1c38fb084271b81e7ab66abdc60a80f55a700ba",
+      "description_sha256": "2a373b7bec08369ca9be5c885163bd0b279c18bddd5427dd3daf96352395c340",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:2dbd1c98-b08e-5d36-b852-5e9de79d4e08": {
+      "input_sha256": "23ead5488d7a32c2ee5acac779a4992b65efa39b97e42bc0421fcb221653030e",
+      "description_sha256": "8ccf263b056d7e9469aad6333daa9fd9755c2027b85061fcc612dd4532ff1585",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
     "community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f": {
       "input_sha256": "4c909bcbc8c899a2387106635c7728fdee95e913891d9d66bb8b8fea3d9ca588",
       "description_sha256": "10196eef5234d594b1e7d277f09b28db9183df6cf07b760d06fac0eb237564bd",
       "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
       "topics": [
         "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:56d381a8-1f21-534b-b71a-1a838b984416": {
+      "input_sha256": "a34c50a96f4f9cca21b636eb4f9277235fe53b8f5a39de542e57bf8ea27a6611",
+      "description_sha256": "477d498ce7b6618f0313025dd7490d92c56166194127784ad42d5b4c76c30b69",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:d8bdcd5f-48bd-54cc-bb5b-6f269e01f832": {
+      "input_sha256": "4be2e43f3655e76ca8b61a84f4414594c52a7856211acb5c4e848e13550335fe",
+      "description_sha256": "b59824cf3c16ce7a8caa8923dfb75ed3b658e2e334f544e0d99cf0af4f937384",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:5f089b7b-0868-5c9f-8b3f-893f24993a36": {
+      "input_sha256": "d1de72a15664f648c13f1196c2bd2ea294ed6711e75cbad843f38d56dc5b42b7",
+      "description_sha256": "d83ff9e38200279146c7651b8cb2e43734e543db06b0a213265af96783278095",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:5bd7d7f9-8651-5565-99f7-e220ec6448a4": {
+      "input_sha256": "8f0254d039ee58e4f2d2024b830cf28c3c84f68e1585dc6e044da8ea98feadc5",
+      "description_sha256": "5785eb5068129977689441f7a1dd129a7cab5fd1f71c52cf170cebc9f9311aef",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:7f9d872d-134a-5ddf-8b7f-58831d6d7c34": {
+      "input_sha256": "707c502411e043f2a7d04ed22efd906bccbf7390bd7f1c7e2d58c995b919b2f8",
+      "description_sha256": "d2e511f058f041a685e0176ac6717b29f5d0ce547a5e13d8d9a2a7e8d8888d86",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:7c936a84-583b-5188-984b-88144cf7470c": {
+      "input_sha256": "d4ccbfe1f3b351cabe86e7122feb9ef63b6258e74f60b882c806b62f9e6132f3",
+      "description_sha256": "f80f82204d9d4e5ccce83c00d629682d4af9e12a4a59b70288ea0115c33eda1c",
+      "use_cases_sha256": "25c9ebea3c41ffb9ce9d9e6208e323979644cb822558a8e053f9641a6c6753f8",
+      "topics": [
+        "document and knowledge workflows"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:60d17032-0c9e-56ac-af16-5df7c5ff674e": {
+      "input_sha256": "96a93d92f2e85f2cd1abba2ecac9c9565503ba4f9e1ca58dad847de5b1e00a34",
+      "description_sha256": "990c7c85efea49d330152f88a833200ed44b5e97273517c0e207ae8f91049933",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:a004ac75-fdbc-50a8-a807-0e487f5d6bc0": {
+      "input_sha256": "713acfdf086c542f5c6fc21be46d12834ffdc7dee18b677a57e9f6bce40cd962",
+      "description_sha256": "9f09b0f71a34bfb49f2e3b9daf4ae340aae235f422b3af6c15b082dc5d2f85ac",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
       ],
       "capability_topic_unresolved": false
     },
@@ -26122,12 +26284,102 @@
       ],
       "capability_topic_unresolved": false
     },
+    "community:e3e6db89-7b04-503b-9a4c-edb52c9bfe3a": {
+      "input_sha256": "83a9a2d5cd287a03adb6e37a480a75ae78b86984fb89d4ea50e7e55ec7045f9a",
+      "description_sha256": "41ae09ec123bc9d0f3011dc2d98aa818c70bc1ce9d76c8b2119bc59153e24deb",
+      "use_cases_sha256": "28308dd3c8be59283c33a45f60d02bd27a00a1c98d2a27572c48b42a0223a97d",
+      "topics": [
+        "monitoring and operations"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:1c09b9d4-896e-5afa-8f80-a169cc91e0e5": {
+      "input_sha256": "2bfcee629f3847d6c4eb718baa8e98449076a7e1ab9c0d116d233c92e26cce35",
+      "description_sha256": "9b2cc9bd7d0f7e3ba5e3ab913987f717fe888c82c4276992369c27f9475ddeec",
+      "use_cases_sha256": "25c9ebea3c41ffb9ce9d9e6208e323979644cb822558a8e053f9641a6c6753f8",
+      "topics": [
+        "document and knowledge workflows"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:e21f5a70-130f-5bd8-93a1-fb8ca214afbd": {
+      "input_sha256": "2bad0a2a1b2787ffd6f16d4af44ccbd08cb184c0d431bbfd0f44da66423520d7",
+      "description_sha256": "eb8f50b780d79dfbb9099e5bdd5b3bda53af6516f02a2b7ecc428bb28f6819d6",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:549a7f24-8ac8-59d9-8f63-988c970aa096": {
+      "input_sha256": "88a2c9c5139763941acb9a0ed925291d7a60f814212ffbe0becb0f76a97aa840",
+      "description_sha256": "c42797924a8f5c9548fb3b7d1bae42e3b06e3f4d7bd1cfd27a5845882e1e2672",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:f4bc2487-7022-598f-8a08-936a92849e6e": {
+      "input_sha256": "979971d9d2cd7dc704531a59b25d9de6f4fe88c6bcba2b8334bf1ce5de01da00",
+      "description_sha256": "7178070c2364ef9e1ed6c3fda83e63269af509c4813b022bdc38b19de571340e",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:9fc2be11-ec3d-5915-9685-e87c41852ce5": {
+      "input_sha256": "358317c13b8c94f6c4249ea3b05c3e6764315de7ebbf13a2c110668166098de1",
+      "description_sha256": "17c5985dd8ec142117628097e32f5b6e1ae1eb50322c72d3c1e28d9fcaf15259",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:97bc1ca1-2479-5858-b25e-75a1b90ac455": {
+      "input_sha256": "5f59685b4aed7e65ef0330d805dedb407d7c9a5e916b840bf89a76068c5cd223",
+      "description_sha256": "90c08196cdf900d0184c626de6d3609703d64d6b4c6465e09c23b41767455d79",
+      "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
+      "topics": [
+        "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
     "community:055b71d5-2e14-5fa0-9892-1bfdae031d5d": {
       "input_sha256": "7b120aaeb1ecbdb2b384a69a42d2e76c1fd11b72da6ec7c9e8f8736ae5bb1b1b",
       "description_sha256": "f6dafe07d3b6227858d1f6456e0a7b6d3d0ef9e2e1e8a7a8dcdb2c6d55aacfc4",
       "use_cases_sha256": "c2ac56b31981964df3ce76570f30eecac2778ca10c126cc59c9aaa791f3932a8",
       "topics": [
         "security and privacy"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:17a79924-f3dd-54e7-a2ab-7c03e90c9c22": {
+      "input_sha256": "02675aed2264e63afbf2ef9614959ff800495cac14aa9acfd347d1aecd468a9f",
+      "description_sha256": "087c9c5a2ae233b2c27417f1788712685eb0a75283424a6d9698ff542bef83b4",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:c25dd8ce-e91f-5875-af08-f87b7e3b847c": {
+      "input_sha256": "b8c743651e589bd5457823e35f69a0a43e4bedafea5bc39caa5311980c5cec94",
+      "description_sha256": "ef431058d80ca3164ddce2fb8cdf3e096c1bfe91c319c53e8812466793acc139",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
+      ],
+      "capability_topic_unresolved": false
+    },
+    "community:62e1a10d-54be-5ce9-9ed7-db6aa602d764": {
+      "input_sha256": "cada3e6eae31976563ab530a119e0b71da52401fee2d9f0245b906346ab32e62",
+      "description_sha256": "63990a90bee11d49ee1f5a19b3e22111608df8e16f7134745663f948814d41e7",
+      "use_cases_sha256": "33a71377c68b911c09489bb5287bfdb9ea35d7541969a23b2629cf078164a738",
+      "topics": [
+        "software engineering"
       ],
       "capability_topic_unresolved": false
     },

@@ -1,0 +1,1202 @@
+{
+  "repository": "ravisingh11/binomial",
+  "repositoryId": 1487345064,
+  "revision": "946b442b18fb4a4e2add156d5c0e5eee6b38108e",
+  "stars": 0,
+  "license": "MIT",
+  "archived": false,
+  "tree": [
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d4aac832875729653a65573b18cf3478324d76d",
+      "size": 345,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/7d4aac832875729653a65573b18cf3478324d76d",
+      "sha256": "e285b0d4bc53c8ef57d7bd53126f4e35b4014d949e7c402f4abad69ad9cea2a6"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67c3cb29babef54cc20ac8ac672476550b442da3",
+      "size": 5644,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/67c3cb29babef54cc20ac8ac672476550b442da3",
+      "sha256": "0ba1dd2800e70722b071abfa0f07ac7ebe0af13832e750913fcccfb23a214a0f"
+    },
+    {
+      "path": "SOURCE_NOTICES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53c700839a10c19330105ea24e3abe2b18efa957",
+      "size": 1675,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/53c700839a10c19330105ea24e3abe2b18efa957",
+      "sha256": "afa8bb8460b598690fdda4270009896c24469f20e3941d5a35576f7f004e5e0f"
+    },
+    {
+      "path": "skills/binomial-api-contract-auditor/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-api-contract-auditor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bb24282e71319d7b66f26f01ac66fbd8808e1fc",
+      "size": 5215,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2bb24282e71319d7b66f26f01ac66fbd8808e1fc",
+      "sha256": "81618f510e363b500522292afb3120408544aee9dd81047d5b02b22c4bb41587"
+    },
+    {
+      "path": "skills/binomial-api-contract-auditor/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b03c59be57feefc3f0c71fad616f08c8fd6a405",
+      "size": 363,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2b03c59be57feefc3f0c71fad616f08c8fd6a405",
+      "sha256": "fdb0b7f07a67ae49565910a9ee5c3a4e83a323cb72b5bc9cb9a2b4640fc40378"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d2a5b8a928953622a1894e94d9e951f08a83350",
+      "size": 2965,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2d2a5b8a928953622a1894e94d9e951f08a83350",
+      "sha256": "77e3d3c763e2fdd7c81e4cded304ad157ae08a012484eb6e7ca4d7666cc1d2c0"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51dd8623fc4a44fe8e99c680f681b92d0ed8bb1f",
+      "size": 297,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/51dd8623fc4a44fe8e99c680f681b92d0ed8bb1f",
+      "sha256": "1e827b58fa1e0c033450f9d6d8f98b18e0fa314beeccd5856ca21d99c355a92f"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/assets/launch-brief-template.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b43b5bebc0934c3b818ffb06c33710ece652612b",
+      "size": 810,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/b43b5bebc0934c3b818ffb06c33710ece652612b",
+      "sha256": "9ac47e4a5f5d64e620d1475b1839cd6a72c3292323730de46a937259b2f5b08e"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/references/launch-workflow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf3d127b46d8affb719a646e630dcbc3c908e67a",
+      "size": 1384,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/bf3d127b46d8affb719a646e630dcbc3c908e67a",
+      "sha256": "aeb22c63b11d6b9bf414372d3de11c92aba35ab005cb90d4b80497a4bfc26a8a"
+    },
+    {
+      "path": "skills/binomial-app-store-launch-studio/references/media-checklist.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e43248a0f8f0735f08e192003985ffa27dcf30c",
+      "size": 1027,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1e43248a0f8f0735f08e192003985ffa27dcf30c",
+      "sha256": "4f57edbfa469033b3e3cf4ea0866eaf21e7d5788e3a7d59855bf4c48de48cd85"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e1dbdd0a550e0a63d8bb04fd90f83980596c296",
+      "size": 3175,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/4e1dbdd0a550e0a63d8bb04fd90f83980596c296",
+      "sha256": "d85d425c86fc211d0bf173a6d976eb351dfec362f4b37452b0f159ff3bc9d225"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce85d63c91ac921d00e4a22552497005a137db6e",
+      "size": 303,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/ce85d63c91ac921d00e4a22552497005a137db6e",
+      "sha256": "f0e43c60023e50011135ae6f4db8dd915ca7dedb09eff50e837ae8e3d9b03eea"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/references/platform-checklists.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80836ea6f4d57e54e529c26835795e0bd2260019",
+      "size": 1702,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/80836ea6f4d57e54e529c26835795e0bd2260019",
+      "sha256": "7274bdb1b2752ab394f7d2f2d9b3d03d90a2ab1f824317ab746b3403ae9fe291"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/references/report-style.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "794499b51fe0e2ca0ede47eb87b52bc5fec9f462",
+      "size": 664,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/794499b51fe0e2ca0ede47eb87b52bc5fec9f462",
+      "sha256": "dc6da07888712000ad7bf49b9f27ec3795a17b233344385d1bdc928221d48cc0"
+    },
+    {
+      "path": "skills/binomial-app-store-readiness-review/scripts/create_review_pack.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "78f8c3b7ac7e3cba824d791a88283b83f3d5363f",
+      "size": 3871,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/78f8c3b7ac7e3cba824d791a88283b83f3d5363f",
+      "sha256": "7703a02f37fe94f5761bfdbdecc2dccfe13d52d994bcd66c6835e387385e64b6"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9595d58c26d69d2661ec04fb020fa2bf309d7abd",
+      "size": 4714,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/9595d58c26d69d2661ec04fb020fa2bf309d7abd",
+      "sha256": "ac802e336eade66ceb778fcc256af9f7a42abe07718f42a0ae09c1205faec72c"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "339cf79e554b56cea9e1b5b5c58cd05578a70d3b",
+      "size": 245,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/339cf79e554b56cea9e1b5b5c58cd05578a70d3b",
+      "sha256": "3b79ace0737fe6a82b8b6fc8b75b2a635af924116eb35af8de1efe64d1985e0b"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/references/reporting.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fdcd7e84db4ca386c3da6fd43036f34c78fb077",
+      "size": 2604,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/7fdcd7e84db4ca386c3da6fd43036f34c78fb077",
+      "sha256": "9e43421e91a1973fc35c88076aea03391967684c4b43b3aa2eb484bb0bb3fc4a"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/references/runtime-evidence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72c93a81808ff17bc34afc1017492187acbaf449",
+      "size": 3422,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/72c93a81808ff17bc34afc1017492187acbaf449",
+      "sha256": "205e0e8a3eb0d1b4c391d9c3d1de2cd174b4fe74d2ae415c6bd1108472c5dcc6"
+    },
+    {
+      "path": "skills/binomial-bug-hunter/references/worked-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efe9d920b396730963185c84cb9846cec8a6519b",
+      "size": 4195,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/efe9d920b396730963185c84cb9846cec8a6519b",
+      "sha256": "e1a1b8a1ccb9fc69199bd94c601e63d94db4d9c0acd2eb4644f33a9c28027246"
+    },
+    {
+      "path": "skills/binomial-code-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-code-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d74fc0b96c7f2bcbe39fb752a08ba390cd5d9813",
+      "size": 7361,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/d74fc0b96c7f2bcbe39fb752a08ba390cd5d9813",
+      "sha256": "3cca599cccd98e8bd77c17049320b57315235b560faad23d37199cbbad7d0335"
+    },
+    {
+      "path": "skills/binomial-code-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae072bdb57aad5dbacae34486213e98e695f19fd",
+      "size": 309,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/ae072bdb57aad5dbacae34486213e98e695f19fd",
+      "sha256": "d22bb9340e8fdb64975a0f4a01c5182e9fa71d6a412416cc26c853f60ec21985"
+    },
+    {
+      "path": "skills/binomial-code-review/references/finding-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d861e717b7185843a698e17f9b2d9bf52261e0d",
+      "size": 2421,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2d861e717b7185843a698e17f9b2d9bf52261e0d",
+      "sha256": "51c2903d57441c7fe17a354a56130c2ccf559b14f85e3ad717fc736b02c89a4f"
+    },
+    {
+      "path": "skills/binomial-code-review/references/runtime-attestation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aec4a419bca7d2b11aee5dfeb934e1892030eda1",
+      "size": 2913,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/aec4a419bca7d2b11aee5dfeb934e1892030eda1",
+      "sha256": "53ee42d0eba5bc93f063b138357b736abae40a372247f01fe7e734ae54909171"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03e77cb1141b2e050edd4c7e69e9881f79a9ca89",
+      "size": 3848,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/03e77cb1141b2e050edd4c7e69e9881f79a9ca89",
+      "sha256": "c7872a2de329d2adaf7d67ce9b2ebc92d6ec0659ee2f53c1c7250f2a498a6822"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cbb9e5716bb69824595afdc036b1c3e8efb7caa",
+      "size": 267,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/6cbb9e5716bb69824595afdc036b1c3e8efb7caa",
+      "sha256": "d36256c9eaa5da8e933885537cc9d6cc0aef60aa2c83e911679f77e9c8783897"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/references/conventional-commits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f3e69b80f617d228d9deedcfe203dbb5a6bed15",
+      "size": 1337,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1f3e69b80f617d228d9deedcfe203dbb5a6bed15",
+      "sha256": "e23fd7723e1032b34f95927a5950927f2eb6c5a76002ea7b23ce283673a69c68"
+    },
+    {
+      "path": "skills/binomial-commit-message-enforcer/references/worked-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db41fd9bdb25626f870a74fbfb3d02885ae0734e",
+      "size": 2682,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/db41fd9bdb25626f870a74fbfb3d02885ae0734e",
+      "sha256": "ee171dc812cb2fa46f0acff2279ae5768df4c27606b0ab2f24ee1ad8a081411c"
+    },
+    {
+      "path": "skills/binomial-config-drift-auditor/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-config-drift-auditor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d26c380deabb93671aeb15371842e66f31f1c073",
+      "size": 2867,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/d26c380deabb93671aeb15371842e66f31f1c073",
+      "sha256": "3eb0dc8651f040442d2a48f1727a93db1d3e49bc31d1ca3ab4b33925561f83f6"
+    },
+    {
+      "path": "skills/binomial-config-drift-auditor/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c7b311ba9a338ad66d28d09db9e26cbd2bb75dc",
+      "size": 331,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/0c7b311ba9a338ad66d28d09db9e26cbd2bb75dc",
+      "sha256": "ccd3d8a844fe6d65f0d26659008381d973929685c83708dbe97a1091283031d9"
+    },
+    {
+      "path": "skills/binomial-data-model-migration-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-data-model-migration-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd5ea1fb8b5d8fae7537cac2e2e4bf3c82d50271",
+      "size": 2800,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/fd5ea1fb8b5d8fae7537cac2e2e4bf3c82d50271",
+      "sha256": "97fbaf5a450e9525a4db4c04dd7154a2634b8b20203ef279c303ec147288abff"
+    },
+    {
+      "path": "skills/binomial-data-model-migration-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b96d7693586a67124810c782c3e5ccce0c7c9b",
+      "size": 339,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/33b96d7693586a67124810c782c3e5ccce0c7c9b",
+      "sha256": "af1e95dcdf3bc5f76567b79535bbb0293601d282bab116ac77be0b2b794ff875"
+    },
+    {
+      "path": "skills/binomial-dependency-remediation/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-dependency-remediation/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b67fb3fc15c54937e498e8ae8d81a56f7809465",
+      "size": 3212,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/0b67fb3fc15c54937e498e8ae8d81a56f7809465",
+      "sha256": "f3c85569d9d94065aa2bfcefef75340e9874ff9d5067e34828b986bf2ef91a84"
+    },
+    {
+      "path": "skills/binomial-dependency-remediation/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c142eb5390ecb608abfdf2fa65a375026a27d20b",
+      "size": 425,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/c142eb5390ecb608abfdf2fa65a375026a27d20b",
+      "sha256": "aca19116fb9aeb81038ed0fa920cbec32d8f3acc69df1236ac571637e9089c71"
+    },
+    {
+      "path": "skills/binomial-dependency-risk-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-dependency-risk-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af7d5e7882a79ee20b2a4231c2f57f44b8851195",
+      "size": 2686,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/af7d5e7882a79ee20b2a4231c2f57f44b8851195",
+      "sha256": "5b7f95ae6ece3b3fc973d5de25619af06252e98254e0d296cb6593078cdcd3d1"
+    },
+    {
+      "path": "skills/binomial-dependency-risk-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d081a8bbdb87a778e76f30186c2523f6d0b94a2",
+      "size": 342,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/3d081a8bbdb87a778e76f30186c2523f6d0b94a2",
+      "sha256": "44f9e6a347ab2918d66b6f4577bf166d6f994705c8a23860f78d7437225a11ee"
+    },
+    {
+      "path": "skills/binomial-docs-sync/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-docs-sync/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cb5f25c690bdae83d6a6794cb727b7f0b7faad3",
+      "size": 3211,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/4cb5f25c690bdae83d6a6794cb727b7f0b7faad3",
+      "sha256": "5b3611d2198503c00aa566fd96b28c3f0864512a9574d74092d66cbbeede7293"
+    },
+    {
+      "path": "skills/binomial-docs-sync/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f75312478569a66588bd0b221f7e36df770bbaf2",
+      "size": 298,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/f75312478569a66588bd0b221f7e36df770bbaf2",
+      "sha256": "da6ddceb6fa9448e1ea8cccb40d6100e4cba305b30e438901ca19c448a1e40fc"
+    },
+    {
+      "path": "skills/binomial-frontend-regression-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-frontend-regression-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abad9b785628eb1bc698b92ddc5171063dce8b05",
+      "size": 2697,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/abad9b785628eb1bc698b92ddc5171063dce8b05",
+      "sha256": "b250218552e503256bb7abe36e54b8719bc90ccb3dd2cf40d8b73136d491aacd"
+    },
+    {
+      "path": "skills/binomial-frontend-regression-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82f2c9d32738f0e0c66645a198fdf50c0f79cb6d",
+      "size": 330,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/82f2c9d32738f0e0c66645a198fdf50c0f79cb6d",
+      "sha256": "072d8c1662887c34b7f02fa4c0ae237607b54bda1d3d9e33d1858f4df617297a"
+    },
+    {
+      "path": "skills/binomial-full-product-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-full-product-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97863969aac9ff51b741e514d730fd2df12fd6c4",
+      "size": 7225,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/97863969aac9ff51b741e514d730fd2df12fd6c4",
+      "sha256": "76376122004ffa21d0e4766b6276e1f1a689c7cb8008d4dded5ca486792d8b84"
+    },
+    {
+      "path": "skills/binomial-full-product-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fc5aa02c321385b93805273f152a6eb359ba730",
+      "size": 373,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/3fc5aa02c321385b93805273f152a6eb359ba730",
+      "sha256": "75d4be32231f2b4f9d08a1dccd3a36ac812c753d2c6e26f063b5abfb1f3778dc"
+    },
+    {
+      "path": "skills/binomial-full-product-review/references/output-format.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aca36b09147c5a95904a95c6f71247d9811302f7",
+      "size": 2588,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/aca36b09147c5a95904a95c6f71247d9811302f7",
+      "sha256": "6982cc229acda224fe938991f45cf059751d52829697cbc8edb38febd6e05874"
+    },
+    {
+      "path": "skills/binomial-full-product-review/references/review-rubric.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08bbd19d39fe6bdec5df177698cbea1521cf088a",
+      "size": 3387,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/08bbd19d39fe6bdec5df177698cbea1521cf088a",
+      "sha256": "27fb50fff379f93bfa184b97a2eecc09c3c356e273d7394426b3c25e5cd5defe"
+    },
+    {
+      "path": "skills/binomial-full-product-review/scripts/scaffold_review.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b213c6dc8753dd94af7c5c78acb799daeaa45d61",
+      "size": 8391,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/b213c6dc8753dd94af7c5c78acb799daeaa45d61",
+      "sha256": "95b28e5164d8b1c6414c40845660b026a5b40ee706e982f2ed8c339fca779001"
+    },
+    {
+      "path": "skills/binomial-full-product-review/tests/test_scaffold.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ecbbb1d0817a95dd57609540bd1839db740f779",
+      "size": 3036,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/5ecbbb1d0817a95dd57609540bd1839db740f779",
+      "sha256": "c2b33496f5529a5e6094c1e0d166869655b20f48dc7e977537b05a036ad6a85b"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f059c895119a0d4ae055e95b6466387d57ec6afb",
+      "size": 2367,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/f059c895119a0d4ae055e95b6466387d57ec6afb",
+      "sha256": "12da64809af7e57deae12a983f32a286b5919a70093780597eade929e60e3164"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf8ff142c70f4d483c097d59bf581fecfb5c7fa1",
+      "size": 255,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/bf8ff142c70f4d483c097d59bf581fecfb5c7fa1",
+      "sha256": "d446905d4139916659788e16eab5c8fb88c03558826be833baf06b15ee9e4b24"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/references/security-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f019808460d5479d4c196d68e295376a277dd1fa",
+      "size": 2323,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/f019808460d5479d4c196d68e295376a277dd1fa",
+      "sha256": "47d8e72e07947a0d1441c46660da4132bb2cbe765e24e6cb48e9e45465be01a1"
+    },
+    {
+      "path": "skills/binomial-github-actions-hardening/references/worked-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "397554aa02928d9bf0cd2a82068b19c7a8e9fe5f",
+      "size": 3242,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/397554aa02928d9bf0cd2a82068b19c7a8e9fe5f",
+      "sha256": "c3b309656ea1f86b5e9eee925598a2e392ddcf8da5ebe5ad18b50bb6c94d93ef"
+    },
+    {
+      "path": "skills/binomial-ios-release-qa/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-ios-release-qa/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca2058edbb04251a0604110dc5a67696bd2b2dbc",
+      "size": 2910,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/ca2058edbb04251a0604110dc5a67696bd2b2dbc",
+      "sha256": "e46a78722263aecbde6cdd5c2fd52b25bdc8fae557f6c05527058113935ed1c9"
+    },
+    {
+      "path": "skills/binomial-ios-release-qa/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49911c61a72d39e7760e11a4d08e5bcaac19f04f",
+      "size": 279,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/49911c61a72d39e7760e11a4d08e5bcaac19f04f",
+      "sha256": "77bde5649e71328b42c1cf362b88c62bb667acdf23f97a3f41a0dfc15b297a65"
+    },
+    {
+      "path": "skills/binomial-ios-testflight-release-cycle/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-ios-testflight-release-cycle/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "293eea4cc0e12c98e77dd654fe2777a7683ceaee",
+      "size": 3011,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/293eea4cc0e12c98e77dd654fe2777a7683ceaee",
+      "sha256": "8390ed967591039184bc4df2325a53b72563573993e76a6c9da0cc13e148c148"
+    },
+    {
+      "path": "skills/binomial-ios-testflight-release-cycle/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b29c24aa67c2ca5e58b59f3b661c8e9482c3e08",
+      "size": 307,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2b29c24aa67c2ca5e58b59f3b661c8e9482c3e08",
+      "sha256": "6413e61aef81b5f25500223cb9a2c3740d7a89a6b8ce41199174583cded12c84"
+    },
+    {
+      "path": "skills/binomial-license-compliance/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-license-compliance/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e34f515310894e58115586df65fc60f98aefa041",
+      "size": 3289,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/e34f515310894e58115586df65fc60f98aefa041",
+      "sha256": "afacab54b4fd6ef3ef990419e0358b417fb0ce46eab0e42cca81aa3553bc8b9e"
+    },
+    {
+      "path": "skills/binomial-license-compliance/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2622d919c3c29781de553f0170063736e29d78df",
+      "size": 312,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2622d919c3c29781de553f0170063736e29d78df",
+      "sha256": "9907d4bbc4356b56815013f96bf6c9189aa44d234ce928d628b45759256d1845"
+    },
+    {
+      "path": "skills/binomial-linked-app-architecture-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-linked-app-architecture-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dcb2e55a8b3da5da87db1df600b91c14be23f9a",
+      "size": 2299,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1dcb2e55a8b3da5da87db1df600b91c14be23f9a",
+      "sha256": "c222dd22f6008ff5030eacbf361b70adad56e2a250a034b4ac3b94e69f287971"
+    },
+    {
+      "path": "skills/binomial-linked-app-architecture-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bff4d1440726a54f7480e99ce63da5d6ff403a3",
+      "size": 311,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/3bff4d1440726a54f7480e99ce63da5d6ff403a3",
+      "sha256": "40a01240be10edd099d8cc824b8c704c1a940edfd659061fb08975f8b5febdae"
+    },
+    {
+      "path": "skills/binomial-linked-app-diagnose/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-linked-app-diagnose/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcf6bde2deb284b6fde7a085512cff312a3353ff",
+      "size": 2397,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/dcf6bde2deb284b6fde7a085512cff312a3353ff",
+      "sha256": "a38ca6374a2363fc47c52ed0e34fd3723a207bb8c713cd3361e740548766998a"
+    },
+    {
+      "path": "skills/binomial-linked-app-diagnose/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b50c4e5c145eff95c2c02a6ec3a4a46806a53cc",
+      "size": 289,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/3b50c4e5c145eff95c2c02a6ec3a4a46806a53cc",
+      "sha256": "77e25dfdb6062ecd44dfd4ba7b7c7c75ecc25539bc24eae8c613a4663624019d"
+    },
+    {
+      "path": "skills/binomial-linked-app-handoff/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-linked-app-handoff/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b906b149988f15569e913815ae276f0677792dd7",
+      "size": 2259,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/b906b149988f15569e913815ae276f0677792dd7",
+      "sha256": "fa2d5bee686b23d5ce3067bbbdfc75a4609aeccd6b2f587c91578f21a2676ea1"
+    },
+    {
+      "path": "skills/binomial-linked-app-handoff/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd82e4619111505bd8677b9ac007cb463bb601ca",
+      "size": 287,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/bd82e4619111505bd8677b9ac007cb463bb601ca",
+      "sha256": "65855c5c5d0b1310775a48f0447e51e4c948295767769c5f5bb1ed350b7ef9bd"
+    },
+    {
+      "path": "skills/binomial-linked-app-implementation-slice/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-linked-app-implementation-slice/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ada4bf12bdee88c0fa0daf5735bccca6f30bc2be",
+      "size": 2532,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/ada4bf12bdee88c0fa0daf5735bccca6f30bc2be",
+      "sha256": "10e6eae8972cf4cb6fd94464199aa54fda022c2f1acb93824cb4d4785f3fa0de"
+    },
+    {
+      "path": "skills/binomial-linked-app-implementation-slice/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89b4fc991d098851716ed7c76d7d86521d7c32fe",
+      "size": 313,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/89b4fc991d098851716ed7c76d7d86521d7c32fe",
+      "sha256": "0c0c9072066d27cee7f3d56a01195c7c6bef34c3c1e6ef04ed7f30b28003567e"
+    },
+    {
+      "path": "skills/binomial-linked-app-tdd/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-linked-app-tdd/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8fb6c0cd7a79a0174fac88a7cbc3fceaae157e2",
+      "size": 2384,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/a8fb6c0cd7a79a0174fac88a7cbc3fceaae157e2",
+      "sha256": "e422fb56b4aab29559d9994f37729f386a8940a346e9c2b7d2d022adf2cc521f"
+    },
+    {
+      "path": "skills/binomial-linked-app-tdd/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad0be2806eae4dc27402cc28d15c2d4baf58f0e0",
+      "size": 279,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/ad0be2806eae4dc27402cc28d15c2d4baf58f0e0",
+      "sha256": "1abf1081f682d7298b272347e428cc00be774e2b46c5ba80dbe285568bbfa847"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b040b9faccffed03e879d3236bb826a5d5236c6",
+      "size": 2590,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/9b040b9faccffed03e879d3236bb826a5d5236c6",
+      "sha256": "cf3b41d3b69429f4c20223b7274e58b8338842cd6129ebf49c23f9046b95bd32"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b6eb99459275376ee839bab5d32657fa4f6ced8",
+      "size": 253,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/9b6eb99459275376ee839bab5d32657fa4f6ced8",
+      "sha256": "8975f6b943e710f50ebd457bda70a67ed9e411aa3070b41f1cdcfe0092517aff"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/references/isolation-matrix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5a9a85380a01d229d28fd0cf1b893a771a30a00",
+      "size": 4572,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/a5a9a85380a01d229d28fd0cf1b893a771a30a00",
+      "sha256": "a99e840411cb90a304e0df512b1b2acd7fda64a66b7415fa9fc8ef146bc39deb"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/references/reporting.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12f07ff5d89b9a2513dbff68ca01829c698a8484",
+      "size": 911,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/12f07ff5d89b9a2513dbff68ca01829c698a8484",
+      "sha256": "557cf5e42ac1985752710a43ee255c4f4317b55be7a9f1fee3506e8297c4646e"
+    },
+    {
+      "path": "skills/binomial-multi-tenant-readiness/references/worked-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "229e81ffc5f4816e50ddb543ff825689be2fb90a",
+      "size": 3815,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/229e81ffc5f4816e50ddb543ff825689be2fb90a",
+      "sha256": "25e62e0663479eaf4d97466e774fe156da24d7bfc84b21cc7bd51cc23e420241"
+    },
+    {
+      "path": "skills/binomial-observability-gap-review/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-observability-gap-review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adba102b5cd9609786aa1fe22af3d28b93cd9554",
+      "size": 2765,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/adba102b5cd9609786aa1fe22af3d28b93cd9554",
+      "sha256": "2a56cb02758d0c30828e74ed0120054f60124b27cb3fe5b96d40b103040547cc"
+    },
+    {
+      "path": "skills/binomial-observability-gap-review/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3934493dc3b506c19bdf5b49603f8888d4f86f4",
+      "size": 332,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/e3934493dc3b506c19bdf5b49603f8888d4f86f4",
+      "sha256": "e9722123d376381d289717d9e6c2d5ca9551ac6fa08ac69fb99d6ec333ffa0ea"
+    },
+    {
+      "path": "skills/binomial-onboarding-doc-builder/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-onboarding-doc-builder/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e2e55a7d15ae805ca28c8934723e6aa29afc00b",
+      "size": 2763,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/2e2e55a7d15ae805ca28c8934723e6aa29afc00b",
+      "sha256": "727de8c2efd53a1ad16d8933017d983b9592475abf79bd3536dee4ebd844fadc"
+    },
+    {
+      "path": "skills/binomial-onboarding-doc-builder/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8d89dda5005b3ee902015572cd260f36262cf3f",
+      "size": 339,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/c8d89dda5005b3ee902015572cd260f36262cf3f",
+      "sha256": "bdeabc32389491ebba14b18cb325fa126cbc9d4ddd77a39a1926647aaa0b8837"
+    },
+    {
+      "path": "skills/binomial-refactor-safety-check/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-refactor-safety-check/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "060165afcfd90c1242df17b97d9cba733fd12406",
+      "size": 2764,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/060165afcfd90c1242df17b97d9cba733fd12406",
+      "sha256": "cea9fdc271a96d6012c775d27a8525919e6e4a6f2769db3ce103ba74c426e70f"
+    },
+    {
+      "path": "skills/binomial-refactor-safety-check/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "309a6d69547f3dee7a3cab511b482e30fe51e25f",
+      "size": 324,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/309a6d69547f3dee7a3cab511b482e30fe51e25f",
+      "sha256": "b52d34b83cd5d8d4687a55a67e6cc6093bd70ddbfda9a3e0511b256e3657844a"
+    },
+    {
+      "path": "skills/binomial-release-readiness/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-release-readiness/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c2fc6f227a6805dd53e5bb56073724e7b09b0d9",
+      "size": 2841,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/5c2fc6f227a6805dd53e5bb56073724e7b09b0d9",
+      "sha256": "c15f8272a7b31da58b4b36836108f3a700f891555ef9d5f57485677aa0eb23ad"
+    },
+    {
+      "path": "skills/binomial-release-readiness/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03933999029ca6be607da951bc89bbeed94eacac",
+      "size": 333,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/03933999029ca6be607da951bc89bbeed94eacac",
+      "sha256": "19c6d74cc36c68e6795bb52b7b9d07e5e3eb9007e352783a20b0992c14eb7402"
+    },
+    {
+      "path": "skills/binomial-repo-admin-hygiene/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-repo-admin-hygiene/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4afe04937127e4ff1ec57fab223e6fab445db28a",
+      "size": 2954,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/4afe04937127e4ff1ec57fab223e6fab445db28a",
+      "sha256": "3f0291ad3a38f80c7925a999547678fed0969bf61d41bb986b29f782171b147e"
+    },
+    {
+      "path": "skills/binomial-repo-admin-hygiene/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80e48d1815e615a8b59ca23ae37852c63a932fd2",
+      "size": 412,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/80e48d1815e615a8b59ca23ae37852c63a932fd2",
+      "sha256": "b1340d7caa1c6134b406722fb0c82ff69ac0076a15663b0d98c633f189d7e1e6"
+    },
+    {
+      "path": "skills/binomial-repo-admin-hygiene/references/standard-labels.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9147b62f85250b2b1f48a5278b5ba20b88510af",
+      "size": 296,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/d9147b62f85250b2b1f48a5278b5ba20b88510af",
+      "sha256": "cca4cd996b114109df2f431bd4a2bfe2af9665011076b41660aefb00da09af76"
+    },
+    {
+      "path": "skills/binomial-repo-bootstrap/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-repo-bootstrap/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c96bd73cc4a6ade4dc5c5753282bf8667a0221e",
+      "size": 3029,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/9c96bd73cc4a6ade4dc5c5753282bf8667a0221e",
+      "sha256": "80b09acb722ac7d2ee28646cb910890bf8ae71de8fb8dd16389c4b67071a5a82"
+    },
+    {
+      "path": "skills/binomial-repo-bootstrap/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b6024971ac51370ebbfbed7a006c8d85af20c80",
+      "size": 400,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/5b6024971ac51370ebbfbed7a006c8d85af20c80",
+      "sha256": "37b55af1776f79a65d5403473cef2bff186d1eca14813b2165391663eef43cf8"
+    },
+    {
+      "path": "skills/binomial-ruleset-governance/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-ruleset-governance/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b2b8aae8d7d27043432ab07effc93d5adf57113",
+      "size": 2889,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/4b2b8aae8d7d27043432ab07effc93d5adf57113",
+      "sha256": "d94dcbbfabe07ef378b569aef80d7d7dd185756111e38a5a2f7ae9f74bd498bf"
+    },
+    {
+      "path": "skills/binomial-ruleset-governance/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a288c1ef156e1ff95ab03217aba12bf89347737",
+      "size": 410,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/3a288c1ef156e1ff95ab03217aba12bf89347737",
+      "sha256": "49d626405f5b6e429537574442acb8db1267a3bb2735e3a1c478a6c224aa4d39"
+    },
+    {
+      "path": "skills/binomial-ruleset-governance/references/ruleset-baseline.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4898593883c7f6d612b849501688f501863c845",
+      "size": 1167,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/c4898593883c7f6d612b849501688f501863c845",
+      "sha256": "807406a6fa504ae231b739cf62d9d1b602d8b3934b6c4f20b61362fb481db29c"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a481caa6cd239d69a602030a761b6f36b57dd7f2",
+      "size": 3140,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/a481caa6cd239d69a602030a761b6f36b57dd7f2",
+      "sha256": "98aebefc17db20e794cb7d13c1917023509e574d335b184e157924f39729d78a"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89e024e71feddae4c5cd0d59d281630664523bc1",
+      "size": 236,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/89e024e71feddae4c5cd0d59d281630664523bc1",
+      "sha256": "0fcbcd519f9e704878a1e93a9381f74c1e03b55466924fb16826c156350b281f"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/references/findings.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cc89b7d2fa8d1a796f42c5a71638531b1d9b0a6",
+      "size": 2193,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/7cc89b7d2fa8d1a796f42c5a71638531b1d9b0a6",
+      "sha256": "014fc9cc9f4e57e0c3ca02140a2c543eeb260ecf5b31ecce9f11fa24c7a51a6d"
+    },
+    {
+      "path": "skills/binomial-security-audit-lite/references/worked-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5615b11a45f99f48d4ac5dd00340646ce982f065",
+      "size": 2587,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/5615b11a45f99f48d4ac5dd00340646ce982f065",
+      "sha256": "49b27475be2f1be30955df34ff4eb3dd0e9a38c0e813dc5e951c9df48bc030c7"
+    },
+    {
+      "path": "skills/binomial-spec-driven-development/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-spec-driven-development/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72a18974965aa964a92cef37d5f71a2e213dd4f8",
+      "size": 3614,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/72a18974965aa964a92cef37d5f71a2e213dd4f8",
+      "sha256": "0415301f8f5ded2d2d5597b68e3af8979c3120447245729dbad76458e5cbd291"
+    },
+    {
+      "path": "skills/binomial-spec-driven-development/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f35c462f75e79e25e9d974586a19805894ff1f2",
+      "size": 440,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/6f35c462f75e79e25e9d974586a19805894ff1f2",
+      "sha256": "3a10083ea1aa6d364bf5913a680eed3a549ec6548d647cfba46068201f17fd1d"
+    },
+    {
+      "path": "skills/binomial-test-gap-finder/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-test-gap-finder/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1db0389c2c1d542f219640b321123fd3819bb06e",
+      "size": 2796,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1db0389c2c1d542f219640b321123fd3819bb06e",
+      "sha256": "15c4d798a6d692d2ea9cbc73fb6c75d5a71e61fd9d5015342074de6630559fc9"
+    },
+    {
+      "path": "skills/binomial-test-gap-finder/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "378eccaf8768c455738ea492f0448b41f5dd113a",
+      "size": 319,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/378eccaf8768c455738ea492f0448b41f5dd113a",
+      "sha256": "98c7f59f9876361ea0d0830b5e76cc9fd3113672da85a7718ff85f87e8077bd7"
+    },
+    {
+      "path": "skills/binomial-testflight-feedback-triage/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "size": 1065,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+      "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+    },
+    {
+      "path": "skills/binomial-testflight-feedback-triage/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e8acb571d7d0fcb54bcaf48b069d9b1fe3a99d7",
+      "size": 2880,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/5e8acb571d7d0fcb54bcaf48b069d9b1fe3a99d7",
+      "sha256": "2a760848ef1d8724b733d4ebfc775c8f21f07072eacb0dfeaa2f0227b159dc38"
+    },
+    {
+      "path": "skills/binomial-testflight-feedback-triage/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8600e137ee4736c80794030f2a7eedbc45f56057",
+      "size": 303,
+      "url": "https://api.github.com/repos/ravisingh11/binomial/git/blobs/8600e137ee4736c80794030f2a7eedbc45f56057",
+      "sha256": "788fd2382d91488f36ce7c5ab8e3e89505bf6ffe0059d82b20fbd859e0db46fd"
+    }
+  ],
+  "checkedAt": "2026-12-07T17:00:18.949210+00:00",
+  "verification": "Public repository metadata and remote Git tree checked; every source blob matched local committed bytes. No publisher skill executed.",
+  "version": "Initial commit",
+  "providerScope": "Exact repository ravisingh11/binomial only"
+}

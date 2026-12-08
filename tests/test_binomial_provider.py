@@ -22,9 +22,24 @@ class BinomialProviderTests(unittest.TestCase):
   self.assertEqual(len(added),1)
   added,_=finder.propose({'skills':[{**row,'repository':'ravisingh11/unrelated'}],'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)
   self.assertEqual(added,[])
- def test_six_unique_curated_skills_keep_pinned_sources_and_mit_notices(self):
-  rows=json.loads((ROOT/'skills/catalog.json').read_text());rows=[r for r in rows if r['repository_url']=='https://github.com/ravisingh11/binomial']
-  self.assertEqual(len(rows),6);self.assertEqual(len({r['website_url']for r in rows}),6)
+ def test_curated_skills_match_reviewed_sources_and_mit_notices(self):
+  review=json.loads((ROOT/'data/binomial-source-refresh-2026-12-07.json').read_text())
+  expected={'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+f['path'] for f in review['tree'] if f['path'].endswith('/SKILL.md')}
+  rows=json.loads((ROOT/'skills/catalog.json').read_text());rows=[r for r in rows if r['repository_url']=='https://github.com/'+review['repository']]
+  self.assertEqual(len(expected),34);self.assertEqual(len(rows),len(expected));self.assertEqual({r['website_url']for r in rows},expected)
+  self.assertEqual(len({r['id']for r in rows}),len(rows))
+  original_ids={
+   'binomial-bug-hunter':'community:c96b6c88-c1d9-5e89-9310-a177dff09aca',
+   'binomial-code-review':'community:53ae1dd6-21f6-5de9-9128-6a371a82ddc4',
+   'binomial-commit-message-enforcer':'community:6a2c6056-cf8b-5893-9c50-e471d0e22720',
+   'binomial-github-actions-hardening':'community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f',
+   'binomial-multi-tenant-readiness':'community:07378af9-b103-5439-a3df-7c163e54d6f5',
+   'binomial-security-audit-lite':'community:055b71d5-2e14-5fa0-9892-1bfdae031d5d',
+  }
+  current_ids={r['name']:r['id'] for r in rows}
+  self.assertEqual({name:current_ids[name] for name in original_ids},original_ids)
+  paths={f['path'] for f in review['tree']}
   for r in rows:
-   self.assertEqual(r['preferred_provider'],'Binomial');self.assertEqual(r['license'],'MIT');self.assertIn('/blob/84781b3c79a7b31637fd80c7e3b6c96323e5f754/',r['website_url']);self.assertFalse(r['recommended'])
+   self.assertIn('skills/'+r['name']+'/LICENSE',paths)
+   self.assertEqual(r['preferred_provider'],'Binomial');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
 if __name__=='__main__':unittest.main()

@@ -357,3 +357,13 @@ third-party asset clearance, service-entitlement check, or execution of the skil
 A removal can be reconsidered with new public permission evidence in a focused
 curation change. Restoring an older whole catalogue would also restore unrelated
 unverified entries and should not be used as a routine rollback.
+
+## Updating Binomial source revisions
+
+Binomial is attributed only to `ravisingh11/binomial`, with [binomial.network](https://binomial.network/) as its provider site. The public catalogue uses reviewed commit-pinned source links. The website finder follows the repository's default branch through its separately reviewed scanner and deployment process. Publishing new Binomial commits does not by itself update an already deployed index or these curated pins.
+
+The [latest source refresh record](../data/binomial-source-refresh-2026-12-07.json) binds all 34 catalogue skills to the recreated repository's initial commit `946b442b18fb4a4e2add156d5c0e5eee6b38108e`. It records the public repository identity, complete source tree and MIT notices. The six existing listing IDs are preserved; 28 new listings cover the remaining skill paths. Earlier source-review and refresh records remain historical evidence for the previous repository.
+
+For another refresh, resolve the public default-branch commit, verify each complete bundle and its license against that revision, and update only the matching curation entries and evidence. Preserve stable IDs and exact-repository attribution. Regenerate and check the catalogue exports. Review new paths and missing paths separately instead of silently adding or removing entries. Refresh and deploy the website finder separately, then verify its published commit and blob for every expected skill.
+
+For current usage and the complete skill table, use the publisher's [README](https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/README.md). Each catalogue source link opens the corresponding instruction file at that same revision.

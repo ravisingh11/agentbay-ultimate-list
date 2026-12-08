@@ -43,7 +43,7 @@ Here is what matters when choosing a skill:
 
 [See how we check sources, review instructions and test examples](docs/skill-vetting.md).
 
-**Explore 20,446 listings: 20,150 skills and 296 projects and tools across 8,076 GitHub repositories.**
+**Explore 20,474 listings: 20,178 skills and 296 projects and tools across 8,076 GitHub repositories.**
 
 Catalogue refreshed **November 8, 2026**. [Refresh details](sync-manifest.json).
 

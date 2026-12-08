@@ -4,8 +4,11 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](documents-and-knowledge-09e32e-3.md) · [Next →](documents-and-knowledge-09e32e-5.md)
 
-1,033 listings · Page 4 of 6
+1,036 listings · Page 4 of 6
 
+- **mimukit/skills** — [Website](<https://github.com/mimukit/skills>) · [GitHub](<https://github.com/mimukit/skills>) · **License: MIT** · Stars: not recorded — mimukit/skills is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows, design workflows, and software engineering.
+- **MiniMax-AI/minimax-docx** — [Website](<https://github.com/minimax-ai/skills>) · [GitHub](<https://github.com/minimax-ai/skills>) · **License: MIT** · Stars: not recorded — MiniMax-AI/minimax-docx is listed as an agent skill. Its catalogue topics include document and knowledge workflows.
+- **MiniMax-AI/minimax-xlsx** — [Website](<https://github.com/minimax-ai/skills>) · [GitHub](<https://github.com/minimax-ai/skills>) · **License: MIT** · Stars: not recorded — MiniMax-AI/minimax-xlsx is listed as an agent skill. Its catalogue topics include document and knowledge workflows.
 - **MiracleWeb3/metal** — [Website](<https://github.com/miracleweb3/metal>) · [GitHub](<https://github.com/miracleweb3/metal>) · **License: MIT** · Stars: not recorded — MiracleWeb3/metal is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows and software engineering.
 - **missionbuilt/loadout** — [Website](<https://github.com/missionbuilt/loadout>) · [GitHub](<https://github.com/missionbuilt/loadout>) · **License: MIT** · Stars: not recorded — missionbuilt/loadout is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows, security and privacy, and marketing and outreach.
 - **misty7kr/doc2md** — [Website](<https://github.com/misty7kr/doc2md>) · [GitHub](<https://github.com/misty7kr/doc2md>) · **License: MIT** · Stars: not recorded — misty7kr/doc2md is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
@@ -203,8 +206,5 @@
 - **SakethKanchi/resume-radar** — [Website](<https://github.com/sakethkanchi/resume-radar>) · [GitHub](<https://github.com/sakethkanchi/resume-radar>) · **License: MIT** · Stars: not recorded — SakethKanchi/resume-radar is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
 - **salespeak-ai/buyer-eval-skill** — [Website](<https://github.com/salespeak-ai/buyer-eval-skill>) · [GitHub](<https://github.com/salespeak-ai/buyer-eval-skill>) · **License: MIT** · Stars: not recorded — salespeak-ai/buyer-eval-skill is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows, security and privacy, and marketing and…
 - **sallzzbr/hefesto-publico** — [Website](<https://github.com/sallzzbr/hefesto-publico>) · [GitHub](<https://github.com/sallzzbr/hefesto-publico>) · **License: MIT** · Stars: not recorded — sallzzbr/hefesto-publico is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows and marketing and outreach.
-- **salvatejero/myclaude-skills** — [Website](<https://github.com/salvatejero/myclaude-skills>) · [GitHub](<https://github.com/salvatejero/myclaude-skills>) · **License: MIT** · Stars: not recorded — salvatejero/myclaude-skills is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
-- **samalyarov/learning-assistant** — [Website](<https://github.com/samalyarov/learning-assistant>) · [GitHub](<https://github.com/samalyarov/learning-assistant>) · **License: MIT** · Stars: not recorded — samalyarov/learning-assistant is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
-- **samber/developer-relations-skills** — [Website](<https://github.com/samber/developer-relations-skills>) · [GitHub](<https://github.com/samber/developer-relations-skills>) · **License: MIT** · Stars: not recorded — samber/developer-relations-skills is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](documents-and-knowledge-09e32e-3.md) · [Next →](documents-and-knowledge-09e32e-5.md)
