@@ -4,11 +4,10 @@
 
 [Skills index](README.md) · [Home](../README.md)
 
-29 listings · Page 1 of 1
+28 listings · Page 1 of 1
 
 - **antfu/skills** — [Website](<https://github.com/antfu/skills>) · [GitHub](<https://github.com/antfu/skills>) · **License: MIT** · **★ 6,051** (as of 2026-11-08) — antfu/skills is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
 - **binomial-frontend-regression-review** — [Website](<https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-frontend-regression-review/SKILL.md>) · [GitHub](<https://github.com/ravisingh11/binomial>) · **License: MIT** · **★ 0** (as of 2026-12-07) · **Binomial · Official source** — binomial-frontend-regression-review is listed as an agent skill. Its catalogue topics include software engineering.
-- **binomial-ios-release-qa** — [Website](<https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-ios-release-qa/SKILL.md>) · [GitHub](<https://github.com/ravisingh11/binomial>) · **License: MIT** · **★ 0** (as of 2026-12-07) · **Binomial · Official source** — binomial-ios-release-qa is listed as an agent skill. Its catalogue topics include software engineering.
 - **binomial-linked-app-tdd** — [Website](<https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-linked-app-tdd/SKILL.md>) · [GitHub](<https://github.com/ravisingh11/binomial>) · **License: MIT** · **★ 0** (as of 2026-12-07) · **Binomial · Official source** — binomial-linked-app-tdd is listed as an agent skill. Its catalogue topics include software engineering.
 - **binomial-test-gap-finder** — [Website](<https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-test-gap-finder/SKILL.md>) · [GitHub](<https://github.com/ravisingh11/binomial>) · **License: MIT** · **★ 0** (as of 2026-12-07) · **Binomial · Official source** — binomial-test-gap-finder is listed as an agent skill. Its catalogue topics include software engineering.
 - **binomial-testflight-feedback-triage** — [Website](<https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/skills/binomial-testflight-feedback-triage/SKILL.md>) · [GitHub](<https://github.com/ravisingh11/binomial>) · **License: MIT** · **★ 0** (as of 2026-12-07) · **Binomial · Official source** — binomial-testflight-feedback-triage is listed as an agent skill. Its catalogue topics include software engineering.

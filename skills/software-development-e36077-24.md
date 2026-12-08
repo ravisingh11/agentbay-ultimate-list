@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-23.md) · [Next →](software-development-e36077-25.md)
 
-10,660 listings · Page 24 of 54
+10,659 listings · Page 24 of 54
 
-- **ground-adapter** — [Website](<https://github.com/microsoft/healthcareai-examples/blob/18eac165a91ada2c8195a622873f04796d1d4241/agentic/medimageinsight/skills/ground-adapter/SKILL.md>) · [GitHub](<https://github.com/microsoft/healthcareai-examples>) · **License: MIT** · **★ 204** (as of 2026-10-31) · **Microsoft · Official source** — ground-adapter is listed as an agent skill. Its catalogue topics include software engineering.
 - **ground-zeroshot** — [Website](<https://github.com/microsoft/healthcareai-examples/blob/18eac165a91ada2c8195a622873f04796d1d4241/agentic/medimageinsight/skills/ground-zeroshot/SKILL.md>) · [GitHub](<https://github.com/microsoft/healthcareai-examples>) · **License: MIT** · **★ 204** (as of 2026-10-31) · **Microsoft · Official source** — ground-zeroshot is listed as an agent skill. Its catalogue topics include software engineering.
 - **group-doc-finalizer** — [Website](<https://github.com/microsoft/cobol-docs-pipeline-sample/blob/0793f1db570b40b8b679f8f49be7ed3334d420f5/.github/skills/group-doc-finalizer/SKILL.md>) · [GitHub](<https://github.com/microsoft/cobol-docs-pipeline-sample>) · **License: MIT** · **★ 1** (as of 2026-10-31) · **Microsoft · Official source** — group-doc-finalizer is listed as an agent skill. Its catalogue topics include software engineering.
 - **grove-glossary** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocogrove/grove-glossary/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — grove-glossary is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **hsb3/dotfiles-agents** — [Website](<https://github.com/hsb3/dotfiles-agents>) · [GitHub](<https://github.com/hsb3/dotfiles-agents>) · **License: MIT** · **★ 0** (as of 2026-11-08) — hsb3/dotfiles-agents is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **hssh8917/cc-skills** — [Website](<https://github.com/hssh8917/cc-skills>) · [GitHub](<https://github.com/hssh8917/cc-skills>) · **License: MIT** · **★ 2** (as of 2026-11-08) — hssh8917/cc-skills is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **HT0710/claudzilla** — [Website](<https://github.com/ht0710/claudzilla>) · [GitHub](<https://github.com/ht0710/claudzilla>) · **License: MIT** · **★ 2** (as of 2026-11-08) — HT0710/claudzilla is listed as an agent-skill repository. Its catalogue topics include software engineering.
+- **html-plan** — [Website](<https://github.com/anthropics/claude-plugins-community/blob/06ec7b6a0a82bdc4bec44bd82d4368c42f20d7c1/html-plan/skills/html-plan/SKILL.md>) · [GitHub](<https://github.com/anthropics/claude-plugins-community>) · **License: Apache-2.0** · **★ 4,836** (as of 2026-11-08) · **Anthropic · Official source** — html-plan is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-23.md) · [Next →](software-development-e36077-25.md)

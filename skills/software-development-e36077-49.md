@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-48.md) · [Next →](software-development-e36077-50.md)
 
-10,660 listings · Page 49 of 54
+10,659 listings · Page 49 of 54
 
-- **tines** — [Website](<https://github.com/mongodb/tines-claude/blob/2f91f01ddbc454fb8eb54768e5a915a854511f1e/skills/tines/SKILL.md>) · [GitHub](<https://github.com/mongodb/tines-claude>) · **License: Apache-2.0** · **★ 2** (as of 2026-10-31) · **MongoDB · Official source** — tines is listed as an agent skill. Its catalogue topics include software engineering.
 - **tiny-model-creator** — [Website](<https://github.com/huggingface/optimum-intel/blob/0100bb36ea09fe8613008ee74cb796dc5e1c379d/.github/skills/tiny-model-creator/SKILL.md>) · [GitHub](<https://github.com/huggingface/optimum-intel>) · **License: Apache-2.0** · **★ 625** (as of 2026-11-08) · **Hugging Face · Official source** — tiny-model-creator is listed as an agent skill. Its catalogue topics include software engineering.
 - **tiny-stepping** — [Website](<https://github.com/github/awesome-copilot/blob/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/tiny-stepping/SKILL.md>) · [GitHub](<https://github.com/github/awesome-copilot>) · **License: MIT** · **★ 40,913** (as of 2026-11-08) · **GitHub · Official source** — tiny-stepping is listed as an agent skill. Its catalogue topics include software engineering.
 - **tissue-expression-profile** — [Website](<https://github.com/GoogleCloudPlatform/LifeSciences/blob/4151403d767785699677b0d1c00c8ae0f502602e/applications/open-agentic-science-engine/skills/tissue-expression-profile/SKILL.md>) · [GitHub](<https://github.com/GoogleCloudPlatform/LifeSciences>) · **License: Apache-2.0** · **★ 57** (as of 2026-11-08) · **Google · Official source** — tissue-expression-profile is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **Turki-Sh/Foreman** — [Website](<https://github.com/turki-sh/foreman>) · [GitHub](<https://github.com/turki-sh/foreman>) · **License: MIT** · Stars: not recorded — Turki-Sh/Foreman is listed as an agent-skill repository. Its catalogue topics include software engineering and deployment and cloud operations.
 - **turntuptechnologies-ai/skills** — [Website](<https://github.com/turntuptechnologies-ai/skills>) · [GitHub](<https://github.com/turntuptechnologies-ai/skills>) · **License: MIT** · Stars: not recorded — turntuptechnologies-ai/skills is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and security and privacy.
 - **tutorial-content-qa** — [Website](<https://github.com/microsoft/learn-ai-native-dev/blob/d88d026d964974e431125933a0168778e2023b69/.github/skills/tutorial-content-qa/SKILL.md>) · [GitHub](<https://github.com/microsoft/learn-ai-native-dev>) · **License: CC-BY-4.0** · **★ 22** (as of 2026-10-31) · **Microsoft · Official source** — tutorial-content-qa is listed as an agent skill. Its catalogue topics include software engineering.
+- **tuzhechen2005/opus-video-skills** — [Website](<https://github.com/tuzhechen2005/opus-video-skills>) · [GitHub](<https://github.com/tuzhechen2005/opus-video-skills>) · **License: MIT** · Stars: not recorded — tuzhechen2005/opus-video-skills is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and audio and…
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-48.md) · [Next →](software-development-e36077-50.md)

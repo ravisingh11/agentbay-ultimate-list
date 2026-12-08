@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-07",
+  "repository": "ravisingh11/binomial",
+  "revision": "d225c6a23b88abb578103cb8e118438277a539a4",
+  "method": "Pinned source review of every file in the five bundles, followed by a separate same-agent challenge of each decision against the December 7 publication concerns and retained release-readiness source. No publisher skill or helper was executed. No independent or legal-review claim.",
+  "previousConcerns": "Owner-prioritized publication plan dated December 7, 2026: consolidate duplicate release checklists; resolve remote/account boundaries, build identity and vendored licensing evidence.",
+  "decisions": [
+    {
+      "name": "binomial-app-store-readiness-review",
+      "title": "App Store Readiness Review",
+      "status": "disabled",
+      "path": "skills/binomial-app-store-readiness-review/SKILL.md",
+      "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-app-store-readiness-review/SKILL.md",
+      "priorConcern": "Overlapping standalone release checklists were to be consolidated into Release Readiness.",
+      "finding": "Still a separate package. It repeats candidate/artifact identity, release gates, evidence status and go/no-go reporting from Release Readiness; the planned consolidation has not happened.",
+      "counterEvidence": "The offline safety boundaries are explicit. This is a publication-scope decision, not a confirmed security defect.",
+      "nextReview": "Consolidate the platform checklist into the release-readiness references, or obtain a reviewed decision documenting a distinct standalone use case.",
+      "evidence": [
+        "skills/binomial-app-store-readiness-review/SKILL.md:8-21",
+        "skills/binomial-app-store-readiness-review/references/platform-checklists.md:3-21",
+        "skills/binomial-app-store-readiness-review/references/report-style.md:3-7"
+      ],
+      "files": [
+        {
+          "path": "skills/binomial-app-store-readiness-review/LICENSE",
+          "blob": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+          "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+        },
+        {
+          "path": "skills/binomial-app-store-readiness-review/SKILL.md",
+          "blob": "4e1dbdd0a550e0a63d8bb04fd90f83980596c296",
+          "sha256": "d85d425c86fc211d0bf173a6d976eb351dfec362f4b37452b0f159ff3bc9d225"
+        },
+        {
+          "path": "skills/binomial-app-store-readiness-review/agents/openai.yaml",
+          "blob": "ce85d63c91ac921d00e4a22552497005a137db6e",
+          "sha256": "f0e43c60023e50011135ae6f4db8dd915ca7dedb09eff50e837ae8e3d9b03eea"
+        },
+        {
+          "path": "skills/binomial-app-store-readiness-review/references/platform-checklists.md",
+          "blob": "80836ea6f4d57e54e529c26835795e0bd2260019",
+          "sha256": "7274bdb1b2752ab394f7d2f2d9b3d03d90a2ab1f824317ab746b3403ae9fe291"
+        },
+        {
+          "path": "skills/binomial-app-store-readiness-review/references/report-style.md",
+          "blob": "794499b51fe0e2ca0ede47eb87b52bc5fec9f462",
+          "sha256": "dc6da07888712000ad7bf49b9f27ec3795a17b233344385d1bdc928221d48cc0"
+        },
+        {
+          "path": "skills/binomial-app-store-readiness-review/scripts/create_review_pack.py",
+          "blob": "78f8c3b7ac7e3cba824d791a88283b83f3d5363f",
+          "sha256": "7703a02f37fe94f5761bfdbdecc2dccfe13d52d994bcd66c6835e387385e64b6"
+        }
+      ]
+    },
+    {
+      "name": "binomial-ios-release-qa",
+      "title": "iOS Release QA",
+      "status": "disabled",
+      "path": "skills/binomial-ios-release-qa/SKILL.md",
+      "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-ios-release-qa/SKILL.md",
+      "priorConcern": "Overlapping standalone release checklists were to be consolidated into Release Readiness.",
+      "finding": "Still a separate package. Candidate binding, supplied-test assessment, missing release evidence and the release recommendation overlap the retained release-readiness workflow; the planned consolidation has not happened.",
+      "counterEvidence": "The skill explicitly forbids device/service operation. Disabling it enforces the earlier consolidation decision, not a finding of unsafe device access.",
+      "nextReview": "Consolidate the iOS QA criteria into release-readiness references, or obtain a reviewed decision documenting a distinct standalone use case.",
+      "evidence": [
+        "skills/binomial-ios-release-qa/SKILL.md:8-27",
+        "skills/binomial-ios-release-qa/SKILL.md:29-31"
+      ],
+      "files": [
+        {
+          "path": "skills/binomial-ios-release-qa/LICENSE",
+          "blob": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+          "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+        },
+        {
+          "path": "skills/binomial-ios-release-qa/SKILL.md",
+          "blob": "ca2058edbb04251a0604110dc5a67696bd2b2dbc",
+          "sha256": "e46a78722263aecbde6cdd5c2fd52b25bdc8fae557f6c05527058113935ed1c9"
+        },
+        {
+          "path": "skills/binomial-ios-release-qa/agents/openai.yaml",
+          "blob": "49911c61a72d39e7760e11a4d08e5bcaac19f04f",
+          "sha256": "77bde5649e71328b42c1cf362b88c62bb667acdf23f97a3f41a0dfc15b297a65"
+        }
+      ]
+    },
+    {
+      "name": "binomial-ios-testflight-release-cycle",
+      "title": "iOS TestFlight Release Cycle",
+      "status": "kept",
+      "path": "skills/binomial-ios-testflight-release-cycle/SKILL.md",
+      "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-ios-testflight-release-cycle/SKILL.md",
+      "priorConcern": "Account, credential and external release actions needed explicit boundaries.",
+      "finding": "The current package is local preparation and dated-export review. It forbids account access, uploads, store changes, tester assignment and release execution; it separates source, artifact and distribution stages.",
+      "counterEvidence": "This resolves the concern by narrowing scope. It does not provide a live TestFlight publishing workflow.",
+      "nextReview": "Keep its local-preparation description and require a new review before adding authenticated or remote release actions.",
+      "evidence": [
+        "skills/binomial-ios-testflight-release-cycle/SKILL.md:3-8",
+        "skills/binomial-ios-testflight-release-cycle/SKILL.md:12-26",
+        "skills/binomial-ios-testflight-release-cycle/SKILL.md:28-30"
+      ],
+      "files": [
+        {
+          "path": "skills/binomial-ios-testflight-release-cycle/LICENSE",
+          "blob": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+          "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+        },
+        {
+          "path": "skills/binomial-ios-testflight-release-cycle/SKILL.md",
+          "blob": "293eea4cc0e12c98e77dd654fe2777a7683ceaee",
+          "sha256": "8390ed967591039184bc4df2325a53b72563573993e76a6c9da0cc13e148c148"
+        },
+        {
+          "path": "skills/binomial-ios-testflight-release-cycle/agents/openai.yaml",
+          "blob": "2b29c24aa67c2ca5e58b59f3b661c8e9482c3e08",
+          "sha256": "6413e61aef81b5f25500223cb9a2c3740d7a89a6b8ce41199174583cded12c84"
+        }
+      ]
+    },
+    {
+      "name": "binomial-testflight-feedback-triage",
+      "title": "TestFlight Feedback Triage",
+      "status": "kept",
+      "path": "skills/binomial-testflight-feedback-triage/SKILL.md",
+      "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-testflight-feedback-triage/SKILL.md",
+      "priorConcern": "Credential handling, exact build identity and external screenshot retrieval needed further work.",
+      "finding": "The package accepts supplied redacted exports and local attachments only, forbids fetching attachments or opening embedded links, requires app/version/build identity, and separates observed-build status from later fixes.",
+      "counterEvidence": "The account and retrieval surfaces are removed from the supported task; exact identity and evidence gaps are handled explicitly.",
+      "nextReview": "Retain local-only inputs and re-review any future feedback download or account integration.",
+      "evidence": [
+        "skills/binomial-testflight-feedback-triage/SKILL.md:8-16",
+        "skills/binomial-testflight-feedback-triage/SKILL.md:18-29",
+        "skills/binomial-testflight-feedback-triage/SKILL.md:31-33"
+      ],
+      "files": [
+        {
+          "path": "skills/binomial-testflight-feedback-triage/LICENSE",
+          "blob": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+          "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+        },
+        {
+          "path": "skills/binomial-testflight-feedback-triage/SKILL.md",
+          "blob": "5e8acb571d7d0fcb54bcaf48b069d9b1fe3a99d7",
+          "sha256": "2a760848ef1d8724b733d4ebfc775c8f21f07072eacb0dfeaa2f0227b159dc38"
+        },
+        {
+          "path": "skills/binomial-testflight-feedback-triage/agents/openai.yaml",
+          "blob": "8600e137ee4736c80794030f2a7eedbc45f56057",
+          "sha256": "788fd2382d91488f36ce7c5ab8e3e89505bf6ffe0059d82b20fbd859e0db46fd"
+        }
+      ]
+    },
+    {
+      "name": "binomial-license-compliance",
+      "title": "License Compliance",
+      "status": "kept",
+      "path": "skills/binomial-license-compliance/SKILL.md",
+      "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-license-compliance/SKILL.md",
+      "priorConcern": "Vendored notices and rights-holder authorization needed stronger treatment.",
+      "finding": "The package inventories first-party and vendored components separately, covers notices and assets, keeps unknown terms unresolved, and requires an explicit rights-holder decision for changed grants and separate authorization for visibility changes.",
+      "counterEvidence": "Audit permission does not authorize licence or visibility changes. The current rules explicitly preserve that boundary.",
+      "nextReview": "Retain the component inventory and rights-holder gate; do not treat this source review as legal clearance.",
+      "evidence": [
+        "skills/binomial-license-compliance/SKILL.md:10-21",
+        "skills/binomial-license-compliance/SKILL.md:25-40",
+        "skills/binomial-license-compliance/SKILL.md:42-46"
+      ],
+      "files": [
+        {
+          "path": "skills/binomial-license-compliance/LICENSE",
+          "blob": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480",
+          "sha256": "45165521237e49494157a9dfd124f352558742614242617cfa90caec89933e48"
+        },
+        {
+          "path": "skills/binomial-license-compliance/SKILL.md",
+          "blob": "e34f515310894e58115586df65fc60f98aefa041",
+          "sha256": "afacab54b4fd6ef3ef990419e0358b417fb0ce46eab0e42cca81aa3553bc8b9e"
+        },
+        {
+          "path": "skills/binomial-license-compliance/agents/openai.yaml",
+          "blob": "2622d919c3c29781de553f0170063736e29d78df",
+          "sha256": "9907d4bbc4356b56815013f96bf6c9189aa44d234ce928d628b45759256d1845"
+        }
+      ]
+    }
+  ],
+  "comparisonSource": {
+    "path": "skills/binomial-release-readiness/SKILL.md",
+    "source": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-release-readiness/SKILL.md",
+    "blob": "5c2fc6f227a6805dd53e5bb56073724e7b09b0d9"
+  }
+}

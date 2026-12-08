@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-49.md) · [Next →](software-development-e36077-51.md)
 
-10,660 listings · Page 50 of 54
+10,659 listings · Page 50 of 54
 
-- **tuzhechen2005/opus-video-skills** — [Website](<https://github.com/tuzhechen2005/opus-video-skills>) · [GitHub](<https://github.com/tuzhechen2005/opus-video-skills>) · **License: MIT** · Stars: not recorded — tuzhechen2005/opus-video-skills is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and audio and…
 - **tw-blocks** — [Website](<https://github.com/vercel-labs/tw-blocks/blob/0b1d629347e02013f01c5df4805f65d849d18f63/SKILLS/tw-blocks/SKILL.md>) · [GitHub](<https://github.com/vercel-labs/tw-blocks>) · **License: MIT** · **★ 1** (as of 2026-10-31) · **Vercel · Official source** — tw-blocks is listed as an agent skill. Its catalogue topics include software engineering.
 - **twilio** — [Website](<https://github.com/vercel-labs/emulate/blob/1566b8e38177bd606f1b4415b7da047ae653a8b7/skills/twilio/SKILL.md>) · [GitHub](<https://github.com/vercel-labs/emulate>) · **License: Apache-2.0** · **★ 1,961** (as of 2026-10-31) · **Vercel · Official source** — twilio is listed as an agent skill. Its catalogue topics include software engineering.
 - **twoslash-validator** — [Website](<https://github.com/microsoft/aspire.dev/blob/f05f5561b1b858344124cd848ff06469627d7e6e/.agents/skills/twoslash-validator/SKILL.md>) · [GitHub](<https://github.com/microsoft/aspire.dev>) · **License: MIT** · **★ 200** (as of 2026-10-31) · **Microsoft · Official source** — twoslash-validator is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **using-metalfx-temporal-upscaler** — [Website](<https://github.com/apple/game-porting-toolkit/blob/4f42344c90be22112f46becc3fb9687f423f2f88/game-porting-skills/skills/using-metalfx-temporal-upscaler/SKILL.md>) · [GitHub](<https://github.com/apple/game-porting-toolkit>) · **License: Apache-2.0** · **★ 220** (as of 2026-11-08) · **Apple · Official source** — using-metalfx-temporal-upscaler is listed as an agent skill. Its catalogue topics include software engineering.
 - **using-n8n-mcp-skills** — [Website](<https://github.com/czlonkowski/n8n-skills>) · [GitHub](<https://github.com/czlonkowski/n8n-skills>) · **License: MIT** · **★ 6,602** (as of 2026-11-08) — using-n8n-mcp-skills is listed as an agent skill. Its catalogue topics include software engineering.
 - **using-software** — [Website](<https://github.com/microsoft/amplifier-smart-tool-reality-check/blob/406401780cbb0e08f8803393ef4c9db90324684c/src/reality_check/skills/using-software/SKILL.md>) · [GitHub](<https://github.com/microsoft/amplifier-smart-tool-reality-check>) · **License: MIT** · **★ 2** (as of 2026-10-31) · **Microsoft · Official source** — using-software is listed as an agent skill. Its catalogue topics include software engineering.
+- **using-superpowers** — [Website](<https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/using-superpowers/SKILL.md>) · [GitHub](<https://github.com/openai/plugins>) · **License: MIT** · **★ 7,676** (as of 2026-10-31) · **OpenAI · Official source** — using-superpowers is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-49.md) · [Next →](software-development-e36077-51.md)

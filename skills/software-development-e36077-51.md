@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-50.md) · [Next →](software-development-e36077-52.md)
 
-10,660 listings · Page 51 of 54
+10,659 listings · Page 51 of 54
 
-- **using-superpowers** — [Website](<https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/superpowers/skills/using-superpowers/SKILL.md>) · [GitHub](<https://github.com/openai/plugins>) · **License: MIT** · **★ 7,676** (as of 2026-10-31) · **OpenAI · Official source** — using-superpowers is listed as an agent skill. Its catalogue topics include software engineering.
 - **using-superpowers** — [Website](<https://github.com/databrickslabs/coding-agents-databricks-apps/blob/cc41347fa94af8cf2c38d17cc3c72086ca67b9b8/.claude/skills/using-superpowers/SKILL.md>) · [GitHub](<https://github.com/databrickslabs/coding-agents-databricks-apps>) · **License: LicenseRef-Databricks-Service-Use** · **★ 43** (as of 2026-11-08) · **Databricks · Official source** — using-superpowers is listed as an agent skill. Its catalogue topics include software engineering.
 - **using-system/oddyssey** — [Website](<https://github.com/using-system/oddyssey>) · [GitHub](<https://github.com/using-system/oddyssey>) · **License: MIT** · Stars: not recorded — using-system/oddyssey is listed as an agent-skill repository. Its catalogue topics include software engineering, monitoring and operations, and MCP tool integration.
 - **using-system/otelyssey** — [Website](<https://github.com/using-system/otelyssey>) · [GitHub](<https://github.com/using-system/otelyssey>) · **License: MIT** · Stars: not recorded — using-system/otelyssey is listed as an agent-skill repository. Its catalogue topics include software engineering, security and privacy, and monitoring and operations.
@@ -206,5 +205,6 @@
 - **vmm-tests** — [Website](<https://github.com/microsoft/openvmm/blob/1d549cdb90914034e13f273a7a92823139d0ebed/.github/skills/vmm-tests/SKILL.md>) · [GitHub](<https://github.com/microsoft/openvmm>) · **License: MIT** · **★ 1,955** (as of 2026-10-31) · **Microsoft · Official source** — vmm-tests is listed as an agent skill. Its catalogue topics include software engineering.
 - **vmobifystudio/app-dev-team** — [Website](<https://github.com/vmobifystudio/app-dev-team>) · [GitHub](<https://github.com/vmobifystudio/app-dev-team>) · **License: MIT** · Stars: not recorded — vmobifystudio/app-dev-team is listed as an agent-skill repository. Its catalogue topics include software engineering and security and privacy.
 - **vmobifystudio/claude-admob-android-skill** — [Website](<https://github.com/vmobifystudio/claude-admob-android-skill>) · [GitHub](<https://github.com/vmobifystudio/claude-admob-android-skill>) · **License: MIT** · Stars: not recorded — vmobifystudio/claude-admob-android-skill is listed as an agent-skill repository. Its catalogue topics include software engineering.
+- **voice-profile** — [Website](<https://github.com/salesforce/salesforce-skills/blob/6b989d6490589647c4c164f7f55c2797cf322f04/salesforce-for-sales/skills/voice-profile/SKILL.md>) · [GitHub](<https://github.com/salesforce/salesforce-skills>) · **License: Apache-2.0** · **★ 19** (as of 2026-10-31) · **Salesforce · Official source** — voice-profile is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-50.md) · [Next →](software-development-e36077-52.md)

@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-51.md) · [Next →](software-development-e36077-53.md)
 
-10,660 listings · Page 52 of 54
+10,659 listings · Page 52 of 54
 
-- **voice-profile** — [Website](<https://github.com/salesforce/salesforce-skills/blob/6b989d6490589647c4c164f7f55c2797cf322f04/salesforce-for-sales/skills/voice-profile/SKILL.md>) · [GitHub](<https://github.com/salesforce/salesforce-skills>) · **License: Apache-2.0** · **★ 19** (as of 2026-10-31) · **Salesforce · Official source** — voice-profile is listed as an agent skill. Its catalogue topics include software engineering.
 - **voidmatcha/e2e-skills** — [Website](<https://github.com/voidmatcha/e2e-skills>) · [GitHub](<https://github.com/voidmatcha/e2e-skills>) · **License: Apache-2.0** · Stars: not recorded — voidmatcha/e2e-skills is listed as an agent-skill repository. Its catalogue topics include software engineering, authentication workflows, and browser workflows.
 - **voidvec/drogon-claude-plugin** — [Website](<https://github.com/voidvec/drogon-claude-plugin>) · [GitHub](<https://github.com/voidvec/drogon-claude-plugin>) · **License: MIT** · Stars: not recorded — voidvec/drogon-claude-plugin is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **volcengine-cli** — [Website](<https://github.com/bytedance/agentkit-samples/blob/75abb6c5cb9b310338db8bafe3ffc7d7ecec2834/skills/volcengine-cli/SKILL.md>) · [GitHub](<https://github.com/bytedance/agentkit-samples>) · **License: Apache-2.0** · **★ 484** (as of 2026-11-08) · **ByteDance · Official source** — volcengine-cli is listed as an agent skill. Its catalogue topics include software engineering.
@@ -206,5 +205,6 @@
 - **wisdom-search** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocowisdom/wisdom-search/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — wisdom-search is listed as an agent skill. Its catalogue topics include software engineering.
 - **wisdom-status** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocowisdom/wisdom-status/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — wisdom-status is listed as an agent skill. Its catalogue topics include software engineering.
 - **wisdom-writer** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocowisdom/wisdom-writer/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — wisdom-writer is listed as an agent skill. Its catalogue topics include software engineering.
+- **wiz-security-context** — [Website](<https://github.com/aws/tools-for-devops-agent/blob/d8f96e1dcc160300daf0fe8886f2b5662505c434/skills/wiz-security-context/SKILL.md>) · [GitHub](<https://github.com/aws/tools-for-devops-agent>) · **License: Apache-2.0** · **★ 137** (as of 2026-11-08) · **Amazon Web Services · Official source** — wiz-security-context is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-51.md) · [Next →](software-development-e36077-53.md)
