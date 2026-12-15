@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-20.md) · [Next →](software-development-e36077-22.md)
 
-10,627 listings · Page 21 of 54
+10,628 listings · Page 21 of 54
 
 - **fix-ci-failures** — [Website](<https://github.com/microsoft/vscode/blob/a54301b1b8fb2e5da6fb61c85a7d5c4eb7ecb2cb/.github/skills/fix-ci-failures/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode>) · **License: MIT** · **★ 194,392** (as of 2026-10-31) · **Microsoft · Official source** — fix-ci-failures is listed as an agent skill. Its catalogue topics include software engineering.
 - **fix-customization-evaluation-diagnostics** — [Website](<https://github.com/microsoft/vscode-chat-customizations-evaluation/blob/5332191f38fb15ea14d978c7019aaebb3fff3641/skills/fix-customization-evaluation-diagnostics/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode-chat-customizations-evaluation>) · **License: MIT** · **★ 142** (as of 2026-10-31) · **Microsoft · Official source** — fix-customization-evaluation-diagnostics is listed as an agent skill. Its catalogue topics include software engineering.

@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-26.md) · [Next →](software-development-e36077-28.md)
 
-10,627 listings · Page 27 of 54
+10,628 listings · Page 27 of 54
 
 - **janek-moon/murex** — [Website](<https://github.com/janek-moon/murex>) · [GitHub](<https://github.com/janek-moon/murex>) · **License: MIT** · **★ 0** (as of 2026-11-08) — janek-moon/murex is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **janghwansangai/secure-vibe-coding** — [Website](<https://github.com/janghwansangai/secure-vibe-coding>) · [GitHub](<https://github.com/janghwansangai/secure-vibe-coding>) · **License: MIT** · **★ 0** (as of 2026-11-08) — janghwansangai/secure-vibe-coding is listed as an agent-skill repository. Its catalogue topics include software engineering, data analysis, and security and privacy.

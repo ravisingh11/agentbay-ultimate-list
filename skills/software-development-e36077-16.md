@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-15.md) · [Next →](software-development-e36077-17.md)
 
-10,627 listings · Page 16 of 54
+10,628 listings · Page 16 of 54
 
 - **deal-screening** — [Website](<https://github.com/anthropics/financial-services/blob/60565064557ca77b12f62aa7877f365d111c129d/plugins/vertical-plugins/private-equity/skills/deal-screening/SKILL.md>) · [GitHub](<https://github.com/anthropics/financial-services>) · **License: Apache-2.0** · **★ 41,125** (as of 2026-11-08) · **Anthropic · Official source** — deal-screening is listed as an agent skill. Its catalogue topics include software engineering.
 - **deal-signals** — [Website](<https://github.com/salesforce/salesforce-skills/blob/6b989d6490589647c4c164f7f55c2797cf322f04/salesforce-for-sales/skills/deal-signals/SKILL.md>) · [GitHub](<https://github.com/salesforce/salesforce-skills>) · **License: Apache-2.0** · **★ 19** (as of 2026-10-31) · **Salesforce · Official source** — deal-signals is listed as an agent skill. Its catalogue topics include software engineering.

@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-10.md) · [Next →](software-development-e36077-12.md)
 
-10,627 listings · Page 11 of 54
+10,628 listings · Page 11 of 54
 
 - **check-pr-failures** — [Website](<https://github.com/google/site-kit-wp/blob/b38aae779c9c94c62659315c2c20fa08042e103b/.agents/skills/check-pr-failures/SKILL.md>) · [GitHub](<https://github.com/google/site-kit-wp>) · **License: Apache-2.0** · **★ 1,405** (as of 2026-11-08) · **Google · Official source** — check-pr-failures is listed as an agent skill. Its catalogue topics include software engineering.
 - **check-screenshots-content** — [Website](<https://github.com/github/copilot-app-for-beginners/blob/dd7cffaae361c51a6def4cc5a4981003e0f7a8e4/.github/skills/check-screenshots-content/SKILL.md>) · [GitHub](<https://github.com/github/copilot-app-for-beginners>) · **License: MIT** · **★ 124** (as of 2026-11-08) · **GitHub · Official source** — check-screenshots-content is listed as an agent skill. Its catalogue topics include software engineering.

@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-16.md) · [Next →](software-development-e36077-18.md)
 
-10,627 listings · Page 17 of 54
+10,628 listings · Page 17 of 54
 
 - **dgx-diagnose** — [Website](<https://github.com/NVIDIA/dgx-spark-playbooks/blob/30883150541743d580c9c347700c6ac99fc396d2/nvidia/station-ai-skills/assets/skills/dgx-diagnose/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/dgx-spark-playbooks>) · **License: Apache-2.0** · **★ 1,480** (as of 2026-11-08) · **NVIDIA · Official source** — dgx-diagnose is listed as an agent skill. Its catalogue topics include software engineering.
 - **dgx-station** — [Website](<https://github.com/NVIDIA/dgx-spark-playbooks/blob/30883150541743d580c9c347700c6ac99fc396d2/nvidia/playbook-dgx-station-ai-skills/assets/skills/dgx-station/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/dgx-spark-playbooks>) · **License: Apache-2.0** · **★ 1,480** (as of 2026-11-08) · **NVIDIA · Official source** — dgx-station is listed as an agent skill. Its catalogue topics include software engineering.

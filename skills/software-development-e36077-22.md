@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-21.md) · [Next →](software-development-e36077-23.md)
 
-10,627 listings · Page 22 of 54
+10,628 listings · Page 22 of 54
 
 - **gadget-eufy-robovac-tuya** — [Website](<https://github.com/facebookincubator/muse-gadget-sdk/blob/1b894f551e64416e2844452ec6056ec56d6a10f1/skills/gadget-eufy-robovac-tuya/SKILL.md>) · [GitHub](<https://github.com/facebookincubator/muse-gadget-sdk>) · **License: Apache-2.0** · **★ 2,641** (as of 2026-11-08) · **Meta · Official source** — gadget-eufy-robovac-tuya is listed as an agent skill. Its catalogue topics include software engineering.
 - **gadget-freebox-player-pop** — [Website](<https://github.com/facebookincubator/muse-gadget-sdk/blob/1b894f551e64416e2844452ec6056ec56d6a10f1/skills/gadget-freebox-player-pop/SKILL.md>) · [GitHub](<https://github.com/facebookincubator/muse-gadget-sdk>) · **License: Apache-2.0** · **★ 2,641** (as of 2026-11-08) · **Meta · Official source** — gadget-freebox-player-pop is listed as an agent skill. Its catalogue topics include software engineering.

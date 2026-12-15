@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-28.md) · [Next →](software-development-e36077-30.md)
 
-10,627 listings · Page 29 of 54
+10,628 listings · Page 29 of 54
 
 - **lint** — [Website](<https://github.com/microsoft/coreai-design-system/blob/9e7876c47c30a6c44ca79915991bd5541d58764c/apps/prototype/.github/skills/lint/SKILL.md>) · [GitHub](<https://github.com/microsoft/coreai-design-system>) · **License: CC-BY-4.0** · **★ 2** (as of 2026-10-31) · **Microsoft · Official source** — lint is listed as an agent skill. Its catalogue topics include software engineering.
 - **lint-check** — [Website](<https://github.com/microsoft/fluentui/blob/1d2e3b10bdfc230051dbcc35d0c56d2ba78001cc/.agents/skills/lint-check/SKILL.md>) · [GitHub](<https://github.com/microsoft/fluentui>) · **License: MIT** · **★ 20,375** (as of 2026-10-31) · **Microsoft · Official source** — lint-check is listed as an agent skill. Its catalogue topics include software engineering.

@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-24.md) · [Next →](software-development-e36077-26.md)
 
-10,627 listings · Page 25 of 54
+10,628 listings · Page 25 of 54
 
 - **Hugging Face Spaces** — [Website](<https://github.com/huggingface/skills/blob/25910b3d0ba31a2ba102f901cdc9e008c278a69c/skills/huggingface-spaces/SKILL.md>) · [GitHub](<https://github.com/huggingface/skills>) · **License: Apache-2.0** · **★ 11,296** (as of 2026-11-08) · **Hugging Face · Official source** — Hugging Face Spaces is listed as an agent skill. Its catalogue topics include software engineering and deployment and cloud operations.
 - **hugging-face-evaluation** — [Website](<https://github.com/huggingface/community-evals/blob/8cdc7044a69dc10a9a75c8ca612323435532ca62/.claude/skills/hugging-face-evaluation/SKILL.md>) · [GitHub](<https://github.com/huggingface/community-evals>) · **License: Apache-2.0** · **★ 14** (as of 2026-11-08) · **Hugging Face · Official source** — hugging-face-evaluation is listed as an agent skill. Its catalogue topics include software engineering.

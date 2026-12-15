@@ -4,8 +4,9 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-48.md) · [Next →](software-development-e36077-50.md)
 
-10,627 listings · Page 49 of 54
+10,628 listings · Page 49 of 54
 
+- **tool-version-upgrade** — [Website](<https://github.com/Azure/azure-dev/blob/d5ed6cd86f45dc7c44da353d6bc4f5a3ef20d873/.github/skills/tool-version-upgrade/SKILL.md>) · [GitHub](<https://github.com/Azure/azure-dev>) · **License: MIT** · **★ 573** (as of 2026-11-08) · **Microsoft · Official source** — tool-version-upgrade is listed as an agent skill. Its catalogue topics include software engineering.
 - **toolprune** — [Website](<https://github.com/microsoft/TokenEconomizer/blob/e428fc91b0f8ffecb5a596d56b14fe2f1485a5f9/plugin/codex-skills/toolprune/SKILL.md>) · [GitHub](<https://github.com/microsoft/TokenEconomizer>) · **License: Apache-2.0** · **★ 2,153** (as of 2026-10-31) · **Microsoft · Official source** — toolprune is listed as an agent skill. Its catalogue topics include software engineering.
 - **toroleapinc/claude-brain** — [Website](<https://github.com/toroleapinc/claude-brain>) · [GitHub](<https://github.com/toroleapinc/claude-brain>) · **License: MIT** · Stars: not recorded — toroleapinc/claude-brain is listed as an agent-skill repository. Its catalogue topics include software engineering and security and privacy.
 - **torq** — [Website](<https://github.com/google/torq/blob/83fd27b0a27b9824216cdf60582ddbfaf6bf62e5/ai/skills/torq/SKILL.md>) · [GitHub](<https://github.com/google/torq>) · **License: Apache-2.0** · **★ 13** (as of 2026-11-08) · **Google · Official source** — torq is listed as an agent skill. Its catalogue topics include software engineering.
@@ -205,6 +206,5 @@
 - **UdotCASH/ucash-skills** — [Website](<https://github.com/udotcash/ucash-skills>) · [GitHub](<https://github.com/udotcash/ucash-skills>) · **License: MIT** · Stars: not recorded — UdotCASH/ucash-skills is listed as an agent-skill repository. Its catalogue topics include software engineering and MCP tool integration.
 - **ue-build** — [Website](<https://github.com/getsentry/sentry-unreal/blob/08a46b4dd9d02ae0a17953a2261bd1d86cd948a1/.claude/skills/ue-build/SKILL.md>) · [GitHub](<https://github.com/getsentry/sentry-unreal>) · **License: MIT** · **★ 176** (as of 2026-11-08) · **Sentry · Official source** — ue-build is listed as an agent skill. Its catalogue topics include software engineering.
 - **ue-code-authoring** — [Website](<https://github.com/JetBrains/rider-skills/blob/eddf751236d0755c3edbe332c9ae48c44d3a8105/skills/ue-code-authoring/SKILL.md>) · [GitHub](<https://github.com/JetBrains/rider-skills>) · **License: Apache-2.0** · **★ 40** (as of 2026-11-08) · **JetBrains · Official source** — ue-code-authoring is listed as an agent skill. Its catalogue topics include software engineering.
-- **ue-component-model** — [Website](<https://github.com/adobe/skills/blob/632b06e8d626837d489b9f8db56a9e15afe1ea55/plugins/aem/edge-delivery-services/skills/ue-component-model/SKILL.md>) · [GitHub](<https://github.com/adobe/skills>) · **License: Apache-2.0** · **★ 321** (as of 2026-11-08) · **Adobe · Official source** — ue-component-model is listed as an agent skill. Its catalogue topics include software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-48.md) · [Next →](software-development-e36077-50.md)

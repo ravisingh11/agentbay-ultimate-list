@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-31.md) · [Next →](software-development-e36077-33.md)
 
-10,627 listings · Page 32 of 54
+10,628 listings · Page 32 of 54
 
 - **mps-quotations** — [Website](<https://github.com/JetBrains/MPS/blob/e2b9a4a9fb58b3ca1b33ddd762231005ce953c15/.agents/skills/mps-quotations/SKILL.md>) · [GitHub](<https://github.com/JetBrains/MPS>) · **License: Apache-2.0** · **★ 1,668** (as of 2026-11-08) · **JetBrains · Official source** — mps-quotations is listed as an agent skill. Its catalogue topics include software engineering.
 - **mps-run-configurations** — [Website](<https://github.com/JetBrains/MPS/blob/e2b9a4a9fb58b3ca1b33ddd762231005ce953c15/.agents/skills/mps-run-configurations/SKILL.md>) · [GitHub](<https://github.com/JetBrains/MPS>) · **License: Apache-2.0** · **★ 1,668** (as of 2026-11-08) · **JetBrains · Official source** — mps-run-configurations is listed as an agent skill. Its catalogue topics include software engineering.

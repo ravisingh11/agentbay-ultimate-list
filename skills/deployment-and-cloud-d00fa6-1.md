@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [Next →](deployment-and-cloud-d00fa6-2.md)
 
-428 listings · Page 1 of 3
+438 listings · Page 1 of 3
 
 - **88plug/drive-remote-terminal** — [Website](<https://github.com/88plug/drive-remote-terminal>) · [GitHub](<https://github.com/88plug/drive-remote-terminal>) · **License: LicenseRef-FSL-1.1-Apache-2.0** · **★ 0** (as of 2026-11-08) — 88plug/drive-remote-terminal is listed as an agent-skill repository. Its catalogue topics include deployment and cloud operations and workflow automation.
 - **AbhiiGatty/cld-flare-maxxing** — [Website](<https://github.com/abhiigatty/cld-flare-maxxing>) · [GitHub](<https://github.com/abhiigatty/cld-flare-maxxing>) · **License: MIT** · **★ 2** (as of 2026-11-08) — AbhiiGatty/cld-flare-maxxing is listed as an agent-skill repository. Its catalogue topics include deployment and cloud operations.

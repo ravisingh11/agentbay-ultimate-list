@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-12.md) · [Next →](software-development-e36077-14.md)
 
-10,627 listings · Page 13 of 54
+10,628 listings · Page 13 of 54
 
 - **computer-use-hybrid** — [Website](<https://github.com/QwenLM/qwen-code-examples/blob/0ece9feb2e6e49bb572df89dace4e04ad7e10d72/extensions/computer-use-hybrid/skills/computer-use-hybrid/SKILL.md>) · [GitHub](<https://github.com/QwenLM/qwen-code-examples>) · **License: MIT** · **★ 144** (as of 2026-11-08) · **Qwen · Official source** — computer-use-hybrid is listed as an agent skill. Its catalogue topics include software engineering.
 - **concentration-risk-assessment** — [Website](<https://github.com/Snowflake-Labs/sfguide-agentic-ai-for-asset-management/blob/93e830b0946bbc5b5126f7a612da6961a47bfede/data/skills/concentration-risk-assessment/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/sfguide-agentic-ai-for-asset-management>) · **License: Apache-2.0** · **★ 14** (as of 2026-11-08) · **Snowflake · Official source** — concentration-risk-assessment is listed as an agent skill. Its catalogue topics include software engineering.

@@ -22,6 +22,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Cloudflare](https://www.cloudflare.com/) | 88 |
 | [Convex](https://www.convex.dev/) | 36 |
 | [Databricks](https://www.databricks.com/) | 196 |
+| [Datadog](https://www.datadoghq.com/) | 5 |
 | [Docker](https://www.docker.com/) | 35 |
 | [Elastic](https://www.elastic.co/) | 0 |
 | [ElevenLabs](https://elevenlabs.io/) | 12 |
@@ -29,18 +30,23 @@ Counts below are listings in this repository, including repository-level entries
 | [Firecrawl](https://www.firecrawl.dev/) | 27 |
 | [GitHub](https://github.com/) | 630 |
 | [Google](https://www.google.com/) | 1,041 |
+| [Grafana Labs](https://grafana.com/) | 5 |
 | [HashiCorp](https://www.hashicorp.com/) | 0 |
 | [Hugging Face](https://huggingface.co/) | 97 |
 | [IBM](https://www.ibm.com/) | 151 |
 | [Inngest](https://www.inngest.com/) | 15 |
 | [JetBrains](https://www.jetbrains.com/) | 213 |
+| [LangChain](https://www.langchain.com/) | 4 |
 | [Meta](https://ai.meta.com/) | 187 |
 | [Microsoft](https://www.microsoft.com/) | 3,461 |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 50 |
 | [MongoDB](https://www.mongodb.com/) | 40 |
 | [Neon](https://neon.com/) | 10 |
+| [Netlify](https://www.netlify.com/) | 5 |
 | [NVIDIA](https://www.nvidia.com/) | 1,446 |
 | [OpenAI](https://openai.com/) | 264 |
+| [Prisma](https://www.prisma.io/) | 12 |
+| [Pulumi](https://www.pulumi.com/) | 6 |
 | [Qwen](https://qwen.ai/) | 51 |
 | [Redis](https://redis.io/) | 79 |
 | [Resend](https://resend.com/) | 7 |

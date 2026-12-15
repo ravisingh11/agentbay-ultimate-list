@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-19.md) · [Next →](software-development-e36077-21.md)
 
-10,627 listings · Page 20 of 54
+10,628 listings · Page 20 of 54
 
 - **expo-module** — [Website](<https://github.com/openai/plugins/blob/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/expo/skills/expo-module/SKILL.md>) · [GitHub](<https://github.com/openai/plugins>) · **License: MIT** · **★ 7,676** (as of 2026-10-31) · **OpenAI · Official source** — expo-module is listed as an agent skill. Its catalogue topics include software engineering.
 - **expo-module** — [Website](<https://github.com/expo/skills/blob/05754e71d02abe0d2d7a2fb5259ccac41f5ea59c/plugins/expo/skills/expo-module/SKILL.md>) · [GitHub](<https://github.com/expo/skills>) · **License: MIT** · **★ 3,914** (as of 2026-10-31) · **Expo · Official source** — expo-module is listed as an agent skill. Its catalogue topics include software engineering.
