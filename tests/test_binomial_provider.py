@@ -5,18 +5,18 @@ def load(name,path):
 catalog=load('binomial_catalog','scripts/catalog.py');finder=load('binomial_finder','scripts/finder_candidates.py')
 class BinomialProviderTests(unittest.TestCase):
  def test_exact_repository_attribution_preserves_other_projects(self):
-  self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial'),'Binomial')
-  self.assertEqual(catalog.preferred_provider('https://github.com/ravisingh11/elevate'),'Binomial')
+  self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial'),'')
+  self.assertEqual(catalog.preferred_provider('https://github.com/ravisingh11/elevate'),'Elevate')
   for repo in ['ravisingh11/agentbay-ultimate-list','ravisingh11/binomial-fork','someone/binomial']:
-   self.assertNotEqual(catalog.preferred_provider('https://github.com/'+repo),'Binomial')
+   self.assertNotEqual(catalog.preferred_provider('https://github.com/'+repo),'Elevate')
   self.assertEqual(catalog.preferred_provider('https://github.com/microsoft/autogen'),'Microsoft')
  def test_registry_rejects_unsafe_empty_and_duplicate_scopes(self):
-  provider=next(p for p in catalog.PREFERRED_PROVIDERS['providers']if p['name']=='Binomial')
+  provider=next(p for p in catalog.PREFERRED_PROVIDERS['providers']if p['name']=='Elevate')
   catalog.validate_policy({'providers':[provider]})
   for repos in [[],['ravisingh11/*'],['RaviSingh11/binomial'],['https://github.com/ravisingh11/binomial'],['ravisingh11/binomial']*2,'ravisingh11/binomial']:
    with self.subTest(repos=repos),self.assertRaises(ValueError):catalog.validate_policy({'providers':[{**provider,'github_repositories':repos}]})
  def test_low_star_source_is_scoped_without_promoting_other_repositories(self):
-  row={'repository':'ravisingh11/binomial','path':'skills/binomial-code-review/SKILL.md','name':'binomial-code-review','commit':'a'*40,'blob':'b'*40}
+  row={'repository':'ravisingh11/elevate','path':'skills/elevate-code-review/SKILL.md','name':'elevate-code-review','commit':'a'*40,'blob':'b'*40}
   meta={'stargazers_count':0,'forks_count':0,'license':{'spdx_id':'MIT'}}
   curation={'additions':[],'corrections':[],'exclusions':[]}
   added,_=finder.propose({'skills':[row],'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)
@@ -44,7 +44,7 @@ class BinomialProviderTests(unittest.TestCase):
   paths={f['path'] for f in review['tree']}
   for r in rows:
    self.assertIn('skills/'+r['name']+'/LICENSE',paths)
-   self.assertEqual(r['preferred_provider'],'Binomial');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
+   self.assertEqual(r['preferred_provider'],'Elevate');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
 if __name__=='__main__':unittest.main()
 
 class BinomialQualityExclusionTests(unittest.TestCase):
