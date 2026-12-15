@@ -32,7 +32,7 @@ CSV arrays are JSON-encoded inside cells. Booleans are `true`/`false`; nulls are
 
 IDs identify listings, not repositories. Two skills in different paths stay separate, and a repository-level listing may coexist with its component listings. Only records with the same normalized repository, website source, name and type are consolidated. Their categories and tags are combined; a retained ID remains stable. Older IDs map to it in [`provenance/aliases.json`](../provenance/aliases.json).
 
-The map is flattened so a consumer can resolve an older ID in one lookup. A reviewed exclusion may retire a retained ID; consult `data/curation.json` for deliberate exclusions. Do not use names as unique keys or assume a repository appears only once.
+The map is flattened so a consumer can resolve an older ID in one lookup. A reviewed exclusion may retire a retained ID; consult `data/curation.json` for deliberate exclusions. Do not use names as unique keys or assume a repository appears only once. Provider display names can change without changing a listing ID or source URL. The repository `ravisingh11/binomial` is attributed to Elevate (previously Binomial); existing source and skill identifiers remain valid.
 
 ## Source and limits
 
