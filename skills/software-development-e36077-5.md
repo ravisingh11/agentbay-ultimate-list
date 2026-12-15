@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-4.md) · [Next →](software-development-e36077-6.md)
 
-10,627 listings · Page 5 of 54
+10,628 listings · Page 5 of 54
 
 - **asm0dey/precedent** — [Website](<https://github.com/asm0dey/precedent>) · [GitHub](<https://github.com/asm0dey/precedent>) · **License: MIT** · **★ 5** (as of 2026-11-08) — asm0dey/precedent is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **aspire** — [Website](<https://github.com/microsoft/aspire.dev/blob/f05f5561b1b858344124cd848ff06469627d7e6e/.agents/skills/aspire/SKILL.md>) · [GitHub](<https://github.com/microsoft/aspire.dev>) · **License: MIT** · **★ 200** (as of 2026-10-31) · **Microsoft · Official source** — aspire is listed as an agent skill. Its catalogue topics include software engineering.

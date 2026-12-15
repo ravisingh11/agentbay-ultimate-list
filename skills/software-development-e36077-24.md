@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-23.md) · [Next →](software-development-e36077-25.md)
 
-10,627 listings · Page 24 of 54
+10,628 listings · Page 24 of 54
 
 - **grpo-finetuning** — [Website](<https://github.com/aws-samples/sample-governed-generative-ai-inference-solution-on-amazon-bedrock/blob/50b7792db06c04ef8394f88d3af866c0ade10952/assets/claude-code-plugins/plugins/ml-training/skills/grpo-finetuning/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-governed-generative-ai-inference-solution-on-amazon-bedrock>) · **License: MIT** · **★ 4** (as of 2026-11-08) · **Amazon Web Services · Official source** — grpo-finetuning is listed as an agent skill. Its catalogue topics include software engineering.
 - **grunion-ai/decklet** — [Website](<https://github.com/grunion-ai/decklet>) · [GitHub](<https://github.com/grunion-ai/decklet>) · **License: MIT** · **★ 5** (as of 2026-11-08) — grunion-ai/decklet is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.

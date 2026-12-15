@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-17.md) · [Next →](software-development-e36077-19.md)
 
-10,627 listings · Page 18 of 54
+10,628 listings · Page 18 of 54
 
 - **drawio** — [Website](<https://github.com/github/awesome-copilot/blob/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/drawio/SKILL.md>) · [GitHub](<https://github.com/github/awesome-copilot>) · **License: MIT** · **★ 40,913** (as of 2026-11-08) · **GitHub · Official source** — drawio is listed as an agent skill. Its catalogue topics include software engineering.
 - **drawio** — [Website](<https://github.com/microsoft/frontier-ai-governance-rvas/blob/653b12ebe42d8d4fb0ce41896196cb51189927a9/.agents/skills/drawio/SKILL.md>) · [GitHub](<https://github.com/microsoft/frontier-ai-governance-rvas>) · **License: MIT** · **★ 1** (as of 2026-10-31) · **Microsoft · Official source** — drawio is listed as an agent skill. Its catalogue topics include software engineering.

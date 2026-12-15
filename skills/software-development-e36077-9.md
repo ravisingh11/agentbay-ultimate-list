@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-8.md) · [Next →](software-development-e36077-10.md)
 
-10,627 listings · Page 9 of 54
+10,628 listings · Page 9 of 54
 
 - **brand-guidelines** — [Website](<https://github.com/getsentry/skills/blob/d12f250460ffd961f549dbebf7eeb0cf4afd4c2e/skills/brand-guidelines/SKILL.md>) · [GitHub](<https://github.com/getsentry/skills>) · **License: Apache-2.0** · **★ 1,132** (as of 2026-11-08) · **Sentry · Official source** — brand-guidelines is listed as an agent skill. Its catalogue topics include software engineering.
 - **brand-review** — [Website](<https://github.com/anthropics/knowledge-work-plugins/blob/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/marketing/skills/brand-review/SKILL.md>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — brand-review is listed as an agent skill. Its catalogue topics include software engineering.

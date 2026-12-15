@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-1.md) · [Next →](agent-development-1eeae9-3.md)
 
-910 listings · Page 2 of 5
+914 listings · Page 2 of 5
 
 - **ai-agent-creator** — [Website](<https://github.com/microsoft/frontier-agentic-cobuild-rvas/blob/67f02228a76341cdabd7f95fcb81e900f36e6a7f/plugins/agentic-cobuild/skills/ai-agent-creator/SKILL.md>) · [GitHub](<https://github.com/microsoft/frontier-agentic-cobuild-rvas>) · **License: MIT** · **★ 7** (as of 2026-10-31) · **Microsoft · Official source** — ai-agent-creator is listed as an agent skill. Its catalogue topics include agent development.
 - **ai-factory-operations-agent-headless** — [Website](<https://github.com/NVIDIA/AI-Factory-Operations-Agent/blob/7cbca708bc536ff334316ad1011aa74455a95962/docs/skills/ai-factory-operations-agent-headless/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/AI-Factory-Operations-Agent>) · **License: Apache-2.0** · **★ 37** (as of 2026-11-08) · **NVIDIA · Official source** — ai-factory-operations-agent-headless is listed as an agent skill. Its catalogue topics include agent development.

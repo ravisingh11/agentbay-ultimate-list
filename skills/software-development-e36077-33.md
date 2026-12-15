@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-32.md) · [Next →](software-development-e36077-34.md)
 
-10,627 listings · Page 33 of 54
+10,628 listings · Page 33 of 54
 
 - **networking-efa** — [Website](<https://github.com/aws-samples/sample-rlinf-on-eks/blob/236ce05c2dc500a0e82cdc3256dd0d2c302bcfa5/.opencode/skills/networking-efa/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-rlinf-on-eks>) · **License: MIT-0** · **★ 2** (as of 2026-11-08) · **Amazon Web Services · Official source** — networking-efa is listed as an agent skill. Its catalogue topics include software engineering.
 - **neuman/nopekit** — [Website](<https://github.com/neuman/nopekit>) · [GitHub](<https://github.com/neuman/nopekit>) · **License: Apache-2.0** · Stars: not recorded — neuman/nopekit is listed as an agent-skill repository. Its catalogue topics include software engineering.

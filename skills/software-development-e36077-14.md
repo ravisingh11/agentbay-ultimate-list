@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-13.md) · [Next →](software-development-e36077-15.md)
 
-10,627 listings · Page 14 of 54
+10,628 listings · Page 14 of 54
 
 - **corgiro** — [Website](<https://github.com/aws-samples/sample-corgiro-aws-ops-skills/blob/c0d5e94aee5421743b84e6716cc3a8fdb2b16ca3/skills/corgiro/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-corgiro-aws-ops-skills>) · **License: MIT-0** · **★ 16** (as of 2026-11-08) · **Amazon Web Services · Official source** — corgiro is listed as an agent skill. Its catalogue topics include software engineering.
 - **cortex-classify-notebook** — [Website](<https://github.com/Snowflake-Labs/sfguides/blob/59beba6247ca2392002e13bfe92208ac34b13908/cortex-classify-notebook/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/sfguides>) · **License: Apache-2.0** · **★ 3** (as of 2026-11-08) · **Snowflake · Official source** — cortex-classify-notebook is listed as an agent skill. Its catalogue topics include software engineering.

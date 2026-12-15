@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-11.md) · [Next →](software-development-e36077-13.md)
 
-10,627 listings · Page 12 of 54
+10,628 listings · Page 12 of 54
 
 - **code-review** — [Website](<https://github.com/JetBrains/youtrackdb/blob/d66aa4970f2eb3b7717214baadfa6f64f31c286b/.claude/skills/code-review/SKILL.md>) · [GitHub](<https://github.com/JetBrains/youtrackdb>) · **License: Apache-2.0** · **★ 443** (as of 2026-11-08) · **JetBrains · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.
 - **code-review** — [Website](<https://github.com/google/tf-remote-vars/blob/ad283c1ebaa3cc8c77bd59e5d665e3532658a253/.github/skills/mattpocock/engineering/code-review/SKILL.md>) · [GitHub](<https://github.com/google/tf-remote-vars>) · **License: Apache-2.0** · **★ 1** (as of 2026-11-08) · **Google · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.

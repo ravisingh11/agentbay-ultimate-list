@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "instruction_execution": false,
+  "providers": [
+    {
+      "provider": "Datadog",
+      "official_documentation": "https://docs.datadoghq.com/actions/datadog_apps/",
+      "repository": "https://github.com/datadog-labs/agent-skills",
+      "repository_id": 1149081110,
+      "owner_id": 259158689,
+      "commit": "cbb25272efcf36744df943f8136ac472a9f93ae9",
+      "checked_at": "2026-12-15T15:31:26.254892+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/datadog-labs/agent-skills/blob/cbb25272efcf36744df943f8136ac472a9f93ae9/LICENSE",
+      "license_sha256": "3d2071869cd6cc8d7f571f848a7688c58d07afa0b09c43263ab84506d85b5c00",
+      "skills": [
+        {
+          "name": "dd-apm",
+          "path": "dd-apm/SKILL.md",
+          "blob": "bffc0bc57708521d53aeb6da8b7bb525fb5db804",
+          "task": "Application performance monitoring",
+          "catalogue_id": "community:f504dea7-3302-5df0-a14a-70b3479d7536"
+        },
+        {
+          "name": "datadog-app",
+          "path": "dd-apps/datadog-app/SKILL.md",
+          "blob": "8a8c667e3f88275255a9001dc1485f53a96d5fe0",
+          "task": "Datadog app development",
+          "catalogue_id": "community:387550e1-b003-563d-864a-47b90f569e73"
+        },
+        {
+          "name": "dd-logs",
+          "path": "dd-logs/SKILL.md",
+          "blob": "55f2ef5080112a5c4f50fa6d9a076a8619c32ca9",
+          "task": "Log analysis",
+          "catalogue_id": "community:c2ee0b66-3ad3-5372-a88d-d1842093f1c1"
+        },
+        {
+          "name": "dd-monitors",
+          "path": "dd-monitors/SKILL.md",
+          "blob": "6c87d9b531f96337a8b9840516deb0d873ba4496",
+          "task": "Alert monitoring",
+          "catalogue_id": "community:4f79c631-3702-5691-9c32-1fe6ae298436"
+        },
+        {
+          "name": "triage-flaky-test",
+          "path": "dd-software-delivery/triage-flaky-test/SKILL.md",
+          "blob": "d4d4277141740515319a9020ecbb6fa7688a2805",
+          "task": "Flaky test triage",
+          "catalogue_id": "community:b80efdc3-68d8-5630-9fe8-5e7d69a5326a"
+        }
+      ]
+    },
+    {
+      "provider": "Grafana Labs",
+      "official_documentation": "https://grafana.com/oss/grafana/",
+      "repository": "https://github.com/grafana/skills",
+      "repository_id": 1184377378,
+      "owner_id": 7195757,
+      "commit": "8fb72a527961f05e708f53d2a0500709e12d7970",
+      "checked_at": "2026-12-15T15:31:26.233997+00:00",
+      "license": "Apache-2.0",
+      "license_scope": "repository",
+      "license_url": "https://github.com/grafana/skills/blob/8fb72a527961f05e708f53d2a0500709e12d7970/LICENSE",
+      "license_sha256": "efb4d91baa7cd9559d3452f79deb2b3d9dc819c83d7058a1f90ac70484a1a23e",
+      "skills": [
+        {
+          "name": "dashboarding",
+          "path": "skills/grafana-core/dashboarding/SKILL.md",
+          "blob": "d1a0acf36e584b6ee0571dc949291cb82a5ad835",
+          "task": "Dashboard design and maintenance",
+          "catalogue_id": "community:2d5f9dd3-577f-5a61-90de-6f3788223b17"
+        },
+        {
+          "name": "promql",
+          "path": "skills/grafana-core/promql/SKILL.md",
+          "blob": "602c986977e2c23f000c2a1fa3555fcb21040f0d",
+          "task": "Prometheus queries",
+          "catalogue_id": "community:34fae3e1-597b-5635-8fe1-663f3d888ce2"
+        },
+        {
+          "name": "prometheus-cardinality-troubleshooter",
+          "path": "skills/grafana-cloud/prometheus-cardinality-troubleshooter/SKILL.md",
+          "blob": "e2cb4e0543f539eeedc8c9d4837c0dcf51a9fce9",
+          "task": "Prometheus cardinality diagnostics",
+          "catalogue_id": "community:78915d19-363d-50ea-8180-f49eba7e8a67"
+        },
+        {
+          "name": "loki",
+          "path": "skills/grafana-lgtm/loki/SKILL.md",
+          "blob": "93c753d84bca98c337ecfbdf05746e4b48526bc9",
+          "task": "Loki log queries and diagnostics",
+          "catalogue_id": "community:45768cb1-02ff-52eb-90fb-fddb9f70bbad"
+        },
+        {
+          "name": "opentelemetry",
+          "path": "skills/grafana-core/opentelemetry/SKILL.md",
+          "blob": "40244f34a7d0bba55fef59a6d0099a43455b7599",
+          "task": "OpenTelemetry instrumentation and collection",
+          "catalogue_id": "community:dadabb46-68f6-5ca5-b24b-19e95bed4aea"
+        }
+      ]
+    },
+    {
+      "provider": "LangChain",
+      "official_documentation": "https://www.langchain.com/blog/langchain-skills",
+      "repository": "https://github.com/langchain-ai/langchain-skills",
+      "repository_id": 1139530107,
+      "owner_id": 126733545,
+      "commit": "f445b94388cb9211aa7269ad6fa6a1ab9b4ece2d",
+      "checked_at": "2026-12-15T15:31:26.170995+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/langchain-ai/langchain-skills/blob/f445b94388cb9211aa7269ad6fa6a1ab9b4ece2d/LICENSE",
+      "license_sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478",
+      "skills": [
+        {
+          "name": "langchain-build-agent",
+          "path": "skills/langchain-build-agent/SKILL.md",
+          "blob": "2f7a2ec391e7e3b26a8baab9e2b7891cea7cb1c0",
+          "task": "Agent implementation",
+          "catalogue_id": "community:163646ca-1095-5086-8cb4-e9221d251524"
+        },
+        {
+          "name": "langchain-agent-tracing",
+          "path": "skills/langchain-agent-tracing/SKILL.md",
+          "blob": "7e4ad20e2f666d02ed45bf1daaf2a5717cc11ddf",
+          "task": "Agent tracing",
+          "catalogue_id": "community:305440ba-834b-5354-bc4c-7e4a18c9c946"
+        },
+        {
+          "name": "langchain-agent-monitoring",
+          "path": "skills/langchain-agent-monitoring/SKILL.md",
+          "blob": "7ddfe2ede908d7e4f4f9ec2cd622c200e69c37d7",
+          "task": "Agent monitoring",
+          "catalogue_id": "community:b4ae2018-7e3f-59e6-a456-fe30d7e22899"
+        },
+        {
+          "name": "langchain-eval-engineering",
+          "path": "skills/langchain-eval-engineering/SKILL.md",
+          "blob": "a7fd0a1107a46e89586a2539f15d8f67bd952fdc",
+          "task": "Agent evaluation",
+          "catalogue_id": "community:f8899a10-f2b3-5cd1-9d4b-9f928cfff1a9"
+        }
+      ]
+    },
+    {
+      "provider": "Netlify",
+      "official_documentation": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/set-up-codex-for-netlify/",
+      "repository": "https://github.com/netlify/context-and-tools",
+      "repository_id": 1104896279,
+      "owner_id": 7892489,
+      "commit": "7b7bae3041df96c61854a20459f6775b1bcc9d63",
+      "checked_at": "2026-12-15T15:32:23.941304+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/netlify/context-and-tools/blob/7b7bae3041df96c61854a20459f6775b1bcc9d63/LICENSE",
+      "license_sha256": "a0a3cabb18cf4b1593f8f7556dbb102b935354241ecc9165198786e7bfd5532e",
+      "skills": [
+        {
+          "name": "netlify-caching",
+          "path": "skills/netlify-caching/SKILL.md",
+          "blob": "5dcbb587582a35a248888165a9bcba6435d4a59c",
+          "task": "CDN caching configuration",
+          "catalogue_id": "community:26192ace-8a37-5be3-ad7f-ed827b7164c0"
+        },
+        {
+          "name": "netlify-config",
+          "path": "skills/netlify-config/SKILL.md",
+          "blob": "1f6b1f1a4d0db86e6b6c5f3ca0f21b7a4fd91eff",
+          "task": "Build and deployment configuration",
+          "catalogue_id": "community:7edd8d06-5a97-5e7b-a485-f002968fe8a0"
+        },
+        {
+          "name": "netlify-deploy",
+          "path": "skills/netlify-deploy/SKILL.md",
+          "blob": "bb9688a39f24768960210b8dba21e634d93c9cf0",
+          "task": "Preview and production deployment workflows",
+          "catalogue_id": "community:d4177e76-9aee-51b5-829e-bacf53c9205b"
+        },
+        {
+          "name": "netlify-edge-functions",
+          "path": "skills/netlify-edge-functions/SKILL.md",
+          "blob": "f74f5c13bf2eeaa878debf930a65aeb53d07c660",
+          "task": "Edge functions",
+          "catalogue_id": "community:56bfcbac-9d87-59c0-ba1e-0f2cee7ae772"
+        },
+        {
+          "name": "netlify-functions",
+          "path": "skills/netlify-functions/SKILL.md",
+          "blob": "25f8e960a23d22bb8542d89e054ed2082589d7ff",
+          "task": "Serverless functions",
+          "catalogue_id": "community:7ffaf574-574b-5d22-a353-18c2086ee564"
+        }
+      ]
+    },
+    {
+      "provider": "Prisma",
+      "official_documentation": "https://docs.prisma.io/docs/ai/tools/skills",
+      "repository": "https://github.com/prisma/skills",
+      "repository_id": 1140468701,
+      "owner_id": 17219288,
+      "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+      "checked_at": "2026-12-15T15:31:26.150440+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/prisma/skills/blob/78e8a4c8458f088b772d1d0177c3a632024d3f3d/LICENSE",
+      "license_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+      "skills": [
+        {
+          "name": "prisma-cli",
+          "path": "prisma-cli/SKILL.md",
+          "blob": "61c13e670f55a400dcdeea2346a541c2c502cccf",
+          "task": "Prisma CLI workflows",
+          "catalogue_id": "a755bad3-df56-55b0-9805-8a73d28899aa"
+        },
+        {
+          "name": "prisma-client-api",
+          "path": "prisma-client-api/SKILL.md",
+          "blob": "98fd531d43253db5068e61208abd62e9de7bd16b",
+          "task": "Database queries and transactions",
+          "catalogue_id": "d54cca8d-44e2-568e-a322-65b93626c320"
+        },
+        {
+          "name": "prisma-orm-setup",
+          "path": "prisma-orm-setup/SKILL.md",
+          "blob": "863f5d291f5970690ce8004f7ac4da1b9944e4f5",
+          "task": "Prisma ORM setup",
+          "catalogue_id": "b9f90b56-71f9-552b-a263-c6f15b79cf5d"
+        },
+        {
+          "name": "prisma-postgres-setup",
+          "path": "prisma-postgres-setup/SKILL.md",
+          "blob": "87323c13136d5be5efb68daab44b4c40317e050e",
+          "task": "Prisma Postgres setup",
+          "catalogue_id": "4e927572-0dcf-56b6-83c4-5b952ba9bf42"
+        },
+        {
+          "name": "prisma-postgres-upgrade",
+          "path": "prisma-postgres-upgrade/SKILL.md",
+          "blob": "de0fde383821814e1908664101025a868a7d860c",
+          "task": "Prisma Postgres upgrade planning",
+          "catalogue_id": "community:799d1d60-966c-5066-8106-cd842eccfd04"
+        },
+        {
+          "name": "prisma-upgrade-v7",
+          "path": "prisma-upgrade-v7/SKILL.md",
+          "blob": "e82440fbc254e55045f3de88e8056ac7d6d556da",
+          "task": "Prisma ORM upgrade planning",
+          "catalogue_id": "2eac303b-785b-50ab-acf9-2338d8ef1425"
+        }
+      ]
+    },
+    {
+      "provider": "Pulumi",
+      "official_documentation": "https://www.pulumi.com/docs/install/",
+      "repository": "https://github.com/pulumi/agent-skills",
+      "repository_id": 1138600788,
+      "owner_id": 21992475,
+      "commit": "973a156dcf5b67e4647ddbeeb52656ab6ab73652",
+      "checked_at": "2026-12-15T15:31:26.173772+00:00",
+      "license": "Apache-2.0",
+      "license_scope": "repository",
+      "license_url": "https://github.com/pulumi/agent-skills/blob/973a156dcf5b67e4647ddbeeb52656ab6ab73652/LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "skills": [
+        {
+          "name": "pulumi-automation-api",
+          "path": "pulumi/skills/pulumi-automation-api/SKILL.md",
+          "blob": "3a5999e8d409a11d8c74704058ca8507d917f61b",
+          "task": "Infrastructure automation",
+          "catalogue_id": "community:c8dff46a-2532-5d01-9f49-fd2941d03da5"
+        },
+        {
+          "name": "pulumi-best-practices",
+          "path": "pulumi/skills/pulumi-best-practices/SKILL.md",
+          "blob": "ed95e709ca311bfc78adb4ed0ed9d0e640a26d4b",
+          "task": "Infrastructure as code review",
+          "catalogue_id": "community:2b4df625-66b1-583b-ac83-8c224c704e53"
+        },
+        {
+          "name": "pulumi-component",
+          "path": "pulumi/skills/pulumi-component/SKILL.md",
+          "blob": "e8e568ea8341d94d235e9d5bda68bc416fae86a0",
+          "task": "Reusable infrastructure components",
+          "catalogue_id": "community:18597a4f-f388-50e9-a121-e7380fc29678"
+        },
+        {
+          "name": "pulumi-debug-failed-operation",
+          "path": "pulumi/skills/pulumi-debug-failed-operation/SKILL.md",
+          "blob": "f30bc2ecf25f3c1ce509ea4b39bdb96cef700590",
+          "task": "Infrastructure deployment diagnosis",
+          "catalogue_id": "community:95667945-ef17-5a9c-a5da-583fbe201cc5"
+        },
+        {
+          "name": "pulumi-terraform-to-pulumi",
+          "path": "migration/skills/pulumi-terraform-to-pulumi/SKILL.md",
+          "blob": "e6202a13ad5a9cd189ced6ece2e12bfc88869ac6",
+          "task": "Terraform migration planning",
+          "catalogue_id": "community:4c66c92b-2359-5079-880d-93f044ec96a9"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "providers": 6,
+    "reviewed_skills": 30,
+    "new_listings": 25,
+    "existing_ids_retained": 5
+  }
+}

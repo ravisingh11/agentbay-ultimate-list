@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-29.md) · [Next →](software-development-e36077-31.md)
 
-10,627 listings · Page 30 of 54
+10,628 listings · Page 30 of 54
 
 - **marketplace-onboarding** — [Website](<https://github.com/Azure/git-ape/blob/0f7e3ef2b327eded343c24143f9dc53b23e419c1/.github/community-skills/marketplace-onboarding/SKILL.md>) · [GitHub](<https://github.com/Azure/git-ape>) · **License: MIT** · **★ 279** (as of 2026-11-08) · **Microsoft · Official source** — marketplace-onboarding is listed as an agent skill. Its catalogue topics include software engineering.
 - **marketplace-scaffold** — [Website](<https://github.com/vercel-labs/sitecore-skills/blob/8d91731a5d7b6cc5caad620aba86ebba4b9668a6/.claude/skills/marketplace-scaffold/SKILL.md>) · [GitHub](<https://github.com/vercel-labs/sitecore-skills>) · **License: MIT** · **★ 5** (as of 2026-10-31) · **Vercel · Official source** — marketplace-scaffold is listed as an agent skill. Its catalogue topics include software engineering.

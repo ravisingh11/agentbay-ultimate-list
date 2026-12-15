@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-33.md) · [Next →](software-development-e36077-35.md)
 
-10,627 listings · Page 34 of 54
+10,628 listings · Page 34 of 54
 
 - **omniverse-realtime-viewer** — [Website](<https://github.com/NVIDIA/skills/blob/25340619336e89bcc40365c28bfe9e790430468e/skills/omniverse-realtime-viewer/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/skills>) · **License: Apache-2.0** · **★ 3,800** (as of 2026-10-31) · **NVIDIA · Official source** — omniverse-realtime-viewer is listed as an agent skill. Its catalogue topics include software engineering.
 - **omniverse-usd-performance-tuning** — [Website](<https://github.com/NVIDIA/skills/blob/25340619336e89bcc40365c28bfe9e790430468e/skills/omniverse-usd-performance-tuning/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/skills>) · **License: Apache-2.0** · **★ 3,800** (as of 2026-10-31) · **NVIDIA · Official source** — omniverse-usd-performance-tuning is listed as an agent skill. Its catalogue topics include software engineering.

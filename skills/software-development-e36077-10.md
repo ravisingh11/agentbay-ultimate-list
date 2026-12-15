@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-9.md) · [Next →](software-development-e36077-11.md)
 
-10,627 listings · Page 10 of 54
+10,628 listings · Page 10 of 54
 
 - **byted-skillhub-download** — [Website](<https://github.com/bytedance/agentkit-samples/blob/75abb6c5cb9b310338db8bafe3ffc7d7ecec2834/skills/byted-skillhub-download/SKILL.md>) · [GitHub](<https://github.com/bytedance/agentkit-samples>) · **License: Apache-2.0** · **★ 484** (as of 2026-11-08) · **ByteDance · Official source** — byted-skillhub-download is listed as an agent skill. Its catalogue topics include software engineering.
 - **byted-skillhub-upload** — [Website](<https://github.com/bytedance/agentkit-samples/blob/75abb6c5cb9b310338db8bafe3ffc7d7ecec2834/skills/byted-skillhub-upload/SKILL.md>) · [GitHub](<https://github.com/bytedance/agentkit-samples>) · **License: Apache-2.0** · **★ 484** (as of 2026-11-08) · **ByteDance · Official source** — byted-skillhub-upload is listed as an agent skill. Its catalogue topics include software engineering.

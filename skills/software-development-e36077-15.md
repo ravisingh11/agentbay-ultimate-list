@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-14.md) · [Next →](software-development-e36077-16.md)
 
-10,627 listings · Page 15 of 54
+10,628 listings · Page 15 of 54
 
 - **creating-oracle-to-postgres-migration-bug-report** — [Website](<https://github.com/github/awesome-copilot/blob/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/creating-oracle-to-postgres-migration-bug-report/SKILL.md>) · [GitHub](<https://github.com/github/awesome-copilot>) · **License: MIT** · **★ 40,913** (as of 2026-11-08) · **GitHub · Official source** — creating-oracle-to-postgres-migration-bug-report is listed as an agent skill. Its catalogue topics include software engineering.
 - **creating-oracle-to-postgres-migration-integration-tests** — [Website](<https://github.com/github/awesome-copilot/blob/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/creating-oracle-to-postgres-migration-integration-tests/SKILL.md>) · [GitHub](<https://github.com/github/awesome-copilot>) · **License: MIT** · **★ 40,913** (as of 2026-11-08) · **GitHub · Official source** — creating-oracle-to-postgres-migration-integration-tests is listed as an agent skill. Its catalogue topics include software engineering.
