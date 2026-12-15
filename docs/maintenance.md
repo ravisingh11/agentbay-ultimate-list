@@ -371,3 +371,14 @@ The [latest source refresh record](../data/binomial-source-refresh-2026-12-07.js
 For another refresh, resolve the public default-branch commit, verify each complete bundle and its license against that revision, and update only the matching curation entries and evidence. Preserve stable IDs and exact-repository attribution. Regenerate and check the catalogue exports. Review new paths and missing paths separately instead of silently adding or removing entries. Refresh and deploy the website finder separately, then verify its published commit and blob for every expected skill.
 
 For current usage and the complete skill table, use the publisher's [README](https://github.com/ravisingh11/binomial/blob/946b442b18fb4a4e2add156d5c0e5eee6b38108e/README.md). Each catalogue source link opens the corresponding instruction file at that same revision.
+
+## Binomial checklist exclusions · December 7, 2026
+
+The [five-skill source review](binomial-skill-review-2026-12-07.md) excludes
+`binomial-app-store-readiness-review` and `binomial-ios-release-qa` while their
+planned consolidation into Release Readiness remains incomplete. Both publisher
+packages still exist. Their stable IDs remain in curation history with explicit
+exclusions, and the disabled list shows the quality decision and reason. Generated
+catalogues and future candidate proposals omit those two packages; the other
+three reviewed local-evidence workflows remain available. This decision changes
+no publisher permissions and makes no runtime-test claim.
