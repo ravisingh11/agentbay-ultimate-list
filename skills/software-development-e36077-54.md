@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-53.md)
 
-10,660 listings · Page 54 of 54
+10,659 listings · Page 54 of 54
 
-- **yogvidwankhede/vishwakarma** — [Website](<https://github.com/yogvidwankhede/vishwakarma>) · [GitHub](<https://github.com/yogvidwankhede/vishwakarma>) · **License: Apache-2.0** · Stars: not recorded — yogvidwankhede/vishwakarma is listed as an agent-skill repository. Its catalogue topics include software engineering, design workflows, and MCP tool integration.
 - **YonasValentin/claude-kimi-relay** — [Website](<https://github.com/yonasvalentin/claude-kimi-relay>) · [GitHub](<https://github.com/yonasvalentin/claude-kimi-relay>) · **License: Apache-2.0** · Stars: not recorded — YonasValentin/claude-kimi-relay is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
 - **yougame-co/yougame-plugin** — [Website](<https://github.com/yougame-co/yougame-plugin>) · [GitHub](<https://github.com/yougame-co/yougame-plugin>) · **License: MIT** · Stars: not recorded — yougame-co/yougame-plugin is listed as an agent-skill repository. Its catalogue topics include software engineering and MCP tool integration.
 - **youndie/docs-bootstrap** — [Website](<https://github.com/youndie/docs-bootstrap>) · [GitHub](<https://github.com/youndie/docs-bootstrap>) · **License: MIT** · Stars: not recorded — youndie/docs-bootstrap is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.

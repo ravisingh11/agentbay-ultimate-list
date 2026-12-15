@@ -6548,7 +6548,7 @@
       "old_blob": "41d71e425eaef10171e52b3991a944b4eeefb060",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. Its file matches the earlier skill byte for byte.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. Its file matches the earlier skill byte for byte.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-constitution/SKILL.md",
@@ -6571,7 +6571,7 @@
       "old_blob": "cb07c757945a25b64da5c8dfaace866c252d0802",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. The current file has changed; inspect it before use.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. The current file has changed; inspect it before use.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-dx/SKILL.md",
@@ -6594,7 +6594,7 @@
       "old_blob": "d8e559c06d16bdb95990ce70753a540d588eaa2d",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. Its file matches the earlier skill byte for byte.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. Its file matches the earlier skill byte for byte.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-toolkit/SKILL.md",
@@ -6682,6 +6682,34 @@
         "checked_at": "2026-11-09T15:51:15.584279+00:00",
         "checked_commit": "410e88e68ef2efca1a4c71ab0dad21e1f8e8d5c5"
       }
+    },
+    {
+      "name": "binomial-app-store-readiness-review",
+      "repository": "ravisingh11/binomial",
+      "path": "skills/binomial-app-store-readiness-review/SKILL.md",
+      "old_commit": "d225c6a23b88abb578103cb8e118438277a539a4",
+      "old_blob": "4e1dbdd0a550e0a63d8bb04fd90f83980596c296",
+      "checked_commit": "d225c6a23b88abb578103cb8e118438277a539a4",
+      "checked_at": "2026-12-08T04:46:56.888179+00:00",
+      "reason": "Still a separate package. It repeats candidate/artifact identity, release gates, evidence status and go/no-go reporting from Release Readiness; the planned consolidation has not happened.",
+      "decision": "quality-disabled",
+      "catalogueId": "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc",
+      "projectSlug": "binomial-app-store-readiness-review",
+      "reviewRecord": "binomial-skill-quality-review-2026-12-07.json"
+    },
+    {
+      "name": "binomial-ios-release-qa",
+      "repository": "ravisingh11/binomial",
+      "path": "skills/binomial-ios-release-qa/SKILL.md",
+      "old_commit": "d225c6a23b88abb578103cb8e118438277a539a4",
+      "old_blob": "ca2058edbb04251a0604110dc5a67696bd2b2dbc",
+      "checked_commit": "d225c6a23b88abb578103cb8e118438277a539a4",
+      "checked_at": "2026-12-08T04:46:56.888426+00:00",
+      "reason": "Still a separate package. Candidate binding, supplied-test assessment, missing release evidence and the release recommendation overlap the retained release-readiness workflow; the planned consolidation has not happened.",
+      "decision": "quality-disabled",
+      "catalogueId": "community:56d381a8-1f21-534b-b71a-1a838b984416",
+      "projectSlug": "binomial-ios-release-qa",
+      "reviewRecord": "binomial-skill-quality-review-2026-12-07.json"
     }
   ]
 }
