@@ -6,6 +6,7 @@ catalog=load('binomial_catalog','scripts/catalog.py');finder=load('binomial_find
 class BinomialProviderTests(unittest.TestCase):
  def test_exact_repository_attribution_preserves_other_projects(self):
   self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial'),'Binomial')
+  self.assertEqual(catalog.preferred_provider('https://github.com/ravisingh11/elevate'),'Binomial')
   for repo in ['ravisingh11/agentbay-ultimate-list','ravisingh11/binomial-fork','someone/binomial']:
    self.assertNotEqual(catalog.preferred_provider('https://github.com/'+repo),'Binomial')
   self.assertEqual(catalog.preferred_provider('https://github.com/microsoft/autogen'),'Microsoft')
@@ -23,20 +24,20 @@ class BinomialProviderTests(unittest.TestCase):
   added,_=finder.propose({'skills':[{**row,'repository':'ravisingh11/unrelated'}],'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)
   self.assertEqual(added,[])
  def test_curated_skills_match_reviewed_sources_and_mit_notices(self):
-  review=json.loads((ROOT/'data/binomial-source-refresh-2026-12-07.json').read_text())
-  expected={'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+f['path'] for f in review['tree'] if f['path'].endswith('/SKILL.md')}
+  review=json.loads((ROOT/'data/elevate-source-migration-2026-12-15.json').read_text())
+  expected={'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+f['path'] for f in review['skills']}
   rows=json.loads((ROOT/'skills/catalog.json').read_text());rows=[r for r in rows if r['repository_url']=='https://github.com/'+review['repository']]
   self.assertEqual(len(expected),34);disabled=json.loads((ROOT/'data/disabled-skills.json').read_text())['skills'];blocked={r['path'] for r in disabled if r.get('decision')=='quality-disabled' and r['repository']==review['repository']}
   expected={url for url in expected if url.split('/blob/'+review['revision']+'/')[1] not in blocked}
   self.assertEqual(len(rows),32);self.assertEqual({r['website_url']for r in rows},expected)
   self.assertEqual(len({r['id']for r in rows}),len(rows))
   original_ids={
-   'binomial-bug-hunter':'community:c96b6c88-c1d9-5e89-9310-a177dff09aca',
-   'binomial-code-review':'community:53ae1dd6-21f6-5de9-9128-6a371a82ddc4',
-   'binomial-commit-message-enforcer':'community:6a2c6056-cf8b-5893-9c50-e471d0e22720',
-   'binomial-github-actions-hardening':'community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f',
-   'binomial-multi-tenant-readiness':'community:07378af9-b103-5439-a3df-7c163e54d6f5',
-   'binomial-security-audit-lite':'community:055b71d5-2e14-5fa0-9892-1bfdae031d5d',
+   'elevate-bug-hunter':'community:c96b6c88-c1d9-5e89-9310-a177dff09aca',
+   'elevate-code-review':'community:53ae1dd6-21f6-5de9-9128-6a371a82ddc4',
+   'elevate-commit-message-enforcer':'community:6a2c6056-cf8b-5893-9c50-e471d0e22720',
+   'elevate-github-actions-hardening':'community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f',
+   'elevate-multi-tenant-readiness':'community:07378af9-b103-5439-a3df-7c163e54d6f5',
+   'elevate-security-audit-lite':'community:055b71d5-2e14-5fa0-9892-1bfdae031d5d',
   }
   current_ids={r['name']:r['id'] for r in rows}
   self.assertEqual({name:current_ids[name] for name in original_ids},original_ids)
@@ -50,7 +51,7 @@ class BinomialQualityExclusionTests(unittest.TestCase):
  def test_quality_exclusions_block_future_finder_proposals(self):
   curation=json.loads((ROOT/'data/curation.json').read_text())
   disabled=[r for r in json.loads((ROOT/'data/disabled-skills.json').read_text())['skills'] if r.get('decision')=='quality-disabled']
-  self.assertEqual(len(disabled),2)
+  self.assertEqual(len(disabled),4)
   rows=[{'repository':r['repository'],'path':r['path'],'name':r['name'],'commit':r['checked_commit'],'blob':r['old_blob']} for r in disabled]
   meta={'stargazers_count':0,'forks_count':0,'license':{'spdx_id':'MIT'}}
   added,_=finder.propose({'skills':rows,'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)

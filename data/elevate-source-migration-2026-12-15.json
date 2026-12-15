@@ -1,0 +1,787 @@
+{
+  "repository": "ravisingh11/elevate",
+  "revision": "89b41b1da584f81bad9a02e58bd2ca384367a31f",
+  "checked_at": "2026-12-15T15:22:11.229451+00:00",
+  "old_repository": "ravisingh11/binomial",
+  "compared_revision": "d225c6a23b88abb578103cb8e118438277a539a4",
+  "comparison": "All 134 package files matched the prior reviewed source after only the requested name and path replacements; MIT notices were unchanged.",
+  "quality_exclusions_preserved": 2,
+  "skills": [
+    {
+      "id": "community:c96b6c88-c1d9-5e89-9310-a177dff09aca",
+      "old_name": "binomial-bug-hunter",
+      "name": "elevate-bug-hunter",
+      "path": "skills/elevate-bug-hunter/SKILL.md",
+      "blob": "e21c837c18c11fcf7e765586be7406d92e049bcc"
+    },
+    {
+      "id": "community:53ae1dd6-21f6-5de9-9128-6a371a82ddc4",
+      "old_name": "binomial-code-review",
+      "name": "elevate-code-review",
+      "path": "skills/elevate-code-review/SKILL.md",
+      "blob": "139d351d8e748ce2a5efe0c77aa9ec099fb23433"
+    },
+    {
+      "id": "community:6a2c6056-cf8b-5893-9c50-e471d0e22720",
+      "old_name": "binomial-commit-message-enforcer",
+      "name": "elevate-commit-message-enforcer",
+      "path": "skills/elevate-commit-message-enforcer/SKILL.md",
+      "blob": "4a5cca5ba61c76e433cdf53791527d589a423807"
+    },
+    {
+      "id": "community:c6a37bb8-b0b4-5b15-837d-ca9d1773942f",
+      "old_name": "binomial-github-actions-hardening",
+      "name": "elevate-github-actions-hardening",
+      "path": "skills/elevate-github-actions-hardening/SKILL.md",
+      "blob": "0a23d8748b36241ed127c212cfe1f9732963fad4"
+    },
+    {
+      "id": "community:07378af9-b103-5439-a3df-7c163e54d6f5",
+      "old_name": "binomial-multi-tenant-readiness",
+      "name": "elevate-multi-tenant-readiness",
+      "path": "skills/elevate-multi-tenant-readiness/SKILL.md",
+      "blob": "6d809d2d0e211279620becdf9570990448c46bb3"
+    },
+    {
+      "id": "community:055b71d5-2e14-5fa0-9892-1bfdae031d5d",
+      "old_name": "binomial-security-audit-lite",
+      "name": "elevate-security-audit-lite",
+      "path": "skills/elevate-security-audit-lite/SKILL.md",
+      "blob": "e29ca2f34783e109e3f2173a5d1ad7ae36ef8bc2"
+    },
+    {
+      "id": "community:62bdfcfb-e435-58c5-8250-5f6f8447fdc9",
+      "old_name": "binomial-api-contract-auditor",
+      "name": "elevate-api-contract-auditor",
+      "path": "skills/elevate-api-contract-auditor/SKILL.md",
+      "blob": "7b19c42c304292e448f76676d3a5c1b7d645f23f"
+    },
+    {
+      "id": "community:d90aa1b1-71d2-56c2-b9d9-d284a022a1ca",
+      "old_name": "binomial-app-store-launch-studio",
+      "name": "elevate-app-store-launch-studio",
+      "path": "skills/elevate-app-store-launch-studio/SKILL.md",
+      "blob": "5a3f5ed947c1a3801e88be370b7a7e3de0ca497c"
+    },
+    {
+      "id": "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc",
+      "old_name": "binomial-app-store-readiness-review",
+      "name": "elevate-app-store-readiness-review",
+      "path": "skills/elevate-app-store-readiness-review/SKILL.md",
+      "blob": "0be0f05d9c5757260ba8ac22abcacfdd0e88d544"
+    },
+    {
+      "id": "community:7efd9014-a4e8-5ff2-8152-34d699f5d630",
+      "old_name": "binomial-config-drift-auditor",
+      "name": "elevate-config-drift-auditor",
+      "path": "skills/elevate-config-drift-auditor/SKILL.md",
+      "blob": "7cf7e19d8655350e84ac49be14a5390cc5142e42"
+    },
+    {
+      "id": "community:a447fe77-e386-5047-912b-b73f0288a81e",
+      "old_name": "binomial-data-model-migration-review",
+      "name": "elevate-data-model-migration-review",
+      "path": "skills/elevate-data-model-migration-review/SKILL.md",
+      "blob": "efe9042f549a42cb34d03957b9e554c33951367e"
+    },
+    {
+      "id": "community:b4a14130-1a7f-5d71-81fd-40fd2b4b2e43",
+      "old_name": "binomial-dependency-remediation",
+      "name": "elevate-dependency-remediation",
+      "path": "skills/elevate-dependency-remediation/SKILL.md",
+      "blob": "f5da9f92ed19ce2c0dd3c7519fb8ad594ea684fa"
+    },
+    {
+      "id": "community:bc97f2b0-432b-5f1b-a23a-eead0afa40c5",
+      "old_name": "binomial-dependency-risk-review",
+      "name": "elevate-dependency-risk-review",
+      "path": "skills/elevate-dependency-risk-review/SKILL.md",
+      "blob": "3f96fc0caeda2605975ce08fcfabf756bd6aa4ea"
+    },
+    {
+      "id": "community:c9cb8df8-9331-5d4a-9b97-1b7b06f88b9a",
+      "old_name": "binomial-docs-sync",
+      "name": "elevate-docs-sync",
+      "path": "skills/elevate-docs-sync/SKILL.md",
+      "blob": "3ff7d95324a0ffd80d105b1622f19e5f90130968"
+    },
+    {
+      "id": "community:a061fa24-2d16-565a-b292-cb6086f5b3f5",
+      "old_name": "binomial-frontend-regression-review",
+      "name": "elevate-frontend-regression-review",
+      "path": "skills/elevate-frontend-regression-review/SKILL.md",
+      "blob": "685cf7f54760710d771abbb5cd51893b6dc4428d"
+    },
+    {
+      "id": "community:2dbd1c98-b08e-5d36-b852-5e9de79d4e08",
+      "old_name": "binomial-full-product-review",
+      "name": "elevate-full-product-review",
+      "path": "skills/elevate-full-product-review/SKILL.md",
+      "blob": "23aa35bb976bf5bb257841ca609d07aa1c4514d2"
+    },
+    {
+      "id": "community:56d381a8-1f21-534b-b71a-1a838b984416",
+      "old_name": "binomial-ios-release-qa",
+      "name": "elevate-ios-release-qa",
+      "path": "skills/elevate-ios-release-qa/SKILL.md",
+      "blob": "7bc53a6d992bdeeb61153799e134c8afdd0f1448"
+    },
+    {
+      "id": "community:d8bdcd5f-48bd-54cc-bb5b-6f269e01f832",
+      "old_name": "binomial-ios-testflight-release-cycle",
+      "name": "elevate-ios-testflight-release-cycle",
+      "path": "skills/elevate-ios-testflight-release-cycle/SKILL.md",
+      "blob": "2c543717e6687cd3888e66b046499e17095b1265"
+    },
+    {
+      "id": "community:5f089b7b-0868-5c9f-8b3f-893f24993a36",
+      "old_name": "binomial-license-compliance",
+      "name": "elevate-license-compliance",
+      "path": "skills/elevate-license-compliance/SKILL.md",
+      "blob": "69686362de1b6f60c3eb09df9dae1f7513985775"
+    },
+    {
+      "id": "community:5bd7d7f9-8651-5565-99f7-e220ec6448a4",
+      "old_name": "binomial-linked-app-architecture-review",
+      "name": "elevate-linked-app-architecture-review",
+      "path": "skills/elevate-linked-app-architecture-review/SKILL.md",
+      "blob": "3264aee0b5162bda1cc2558fc6bf1a02399d0255"
+    },
+    {
+      "id": "community:7f9d872d-134a-5ddf-8b7f-58831d6d7c34",
+      "old_name": "binomial-linked-app-diagnose",
+      "name": "elevate-linked-app-diagnose",
+      "path": "skills/elevate-linked-app-diagnose/SKILL.md",
+      "blob": "dd01ef4eabce707f811d5290b6756d5fdf799e9e"
+    },
+    {
+      "id": "community:7c936a84-583b-5188-984b-88144cf7470c",
+      "old_name": "binomial-linked-app-handoff",
+      "name": "elevate-linked-app-handoff",
+      "path": "skills/elevate-linked-app-handoff/SKILL.md",
+      "blob": "afaf2403ec501c9892f9018258c15c857f35c92e"
+    },
+    {
+      "id": "community:60d17032-0c9e-56ac-af16-5df7c5ff674e",
+      "old_name": "binomial-linked-app-implementation-slice",
+      "name": "elevate-linked-app-implementation-slice",
+      "path": "skills/elevate-linked-app-implementation-slice/SKILL.md",
+      "blob": "1d338eecd66d48f6d0e08bd8bfad231392932bd1"
+    },
+    {
+      "id": "community:a004ac75-fdbc-50a8-a807-0e487f5d6bc0",
+      "old_name": "binomial-linked-app-tdd",
+      "name": "elevate-linked-app-tdd",
+      "path": "skills/elevate-linked-app-tdd/SKILL.md",
+      "blob": "bec49b4bd5035784950c2fc118cfb62ec4eeff87"
+    },
+    {
+      "id": "community:e3e6db89-7b04-503b-9a4c-edb52c9bfe3a",
+      "old_name": "binomial-observability-gap-review",
+      "name": "elevate-observability-gap-review",
+      "path": "skills/elevate-observability-gap-review/SKILL.md",
+      "blob": "ad6eecf596d827a6c96936c92007fe1f2144c849"
+    },
+    {
+      "id": "community:1c09b9d4-896e-5afa-8f80-a169cc91e0e5",
+      "old_name": "binomial-onboarding-doc-builder",
+      "name": "elevate-onboarding-doc-builder",
+      "path": "skills/elevate-onboarding-doc-builder/SKILL.md",
+      "blob": "86b774d8d1b87302d79a1ada2276e26de89793b4"
+    },
+    {
+      "id": "community:e21f5a70-130f-5bd8-93a1-fb8ca214afbd",
+      "old_name": "binomial-refactor-safety-check",
+      "name": "elevate-refactor-safety-check",
+      "path": "skills/elevate-refactor-safety-check/SKILL.md",
+      "blob": "7fd0f60f7fe329a1738dd2509095d854acfc2e99"
+    },
+    {
+      "id": "community:549a7f24-8ac8-59d9-8f63-988c970aa096",
+      "old_name": "binomial-release-readiness",
+      "name": "elevate-release-readiness",
+      "path": "skills/elevate-release-readiness/SKILL.md",
+      "blob": "8ee9f9ff435cc8303ad817f883a4502be744ab49"
+    },
+    {
+      "id": "community:f4bc2487-7022-598f-8a08-936a92849e6e",
+      "old_name": "binomial-repo-admin-hygiene",
+      "name": "elevate-repo-admin-hygiene",
+      "path": "skills/elevate-repo-admin-hygiene/SKILL.md",
+      "blob": "1f36bd9caac526ec0debecdfaa5be3a1b32dec4a"
+    },
+    {
+      "id": "community:9fc2be11-ec3d-5915-9685-e87c41852ce5",
+      "old_name": "binomial-repo-bootstrap",
+      "name": "elevate-repo-bootstrap",
+      "path": "skills/elevate-repo-bootstrap/SKILL.md",
+      "blob": "800d9c6062935fe7dca0778f449b0f87b60c8267"
+    },
+    {
+      "id": "community:97bc1ca1-2479-5858-b25e-75a1b90ac455",
+      "old_name": "binomial-ruleset-governance",
+      "name": "elevate-ruleset-governance",
+      "path": "skills/elevate-ruleset-governance/SKILL.md",
+      "blob": "6481311e8ad47906844eab06d540399f98b05b11"
+    },
+    {
+      "id": "community:17a79924-f3dd-54e7-a2ab-7c03e90c9c22",
+      "old_name": "binomial-spec-driven-development",
+      "name": "elevate-spec-driven-development",
+      "path": "skills/elevate-spec-driven-development/SKILL.md",
+      "blob": "e997ccc6120dcb2ba5d4eeb2b961f1e78f0b9ae7"
+    },
+    {
+      "id": "community:c25dd8ce-e91f-5875-af08-f87b7e3b847c",
+      "old_name": "binomial-test-gap-finder",
+      "name": "elevate-test-gap-finder",
+      "path": "skills/elevate-test-gap-finder/SKILL.md",
+      "blob": "7b2e392b24589bc3c1b0ca00ae10cdb1bdf7a959"
+    },
+    {
+      "id": "community:62e1a10d-54be-5ce9-9ed7-db6aa602d764",
+      "old_name": "binomial-testflight-feedback-triage",
+      "name": "elevate-testflight-feedback-triage",
+      "path": "skills/elevate-testflight-feedback-triage/SKILL.md",
+      "blob": "a3be5da62cf83dd7d41790c3301c985376a29d31"
+    }
+  ],
+  "tree": [
+    {
+      "path": "skills/elevate-api-contract-auditor/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-api-contract-auditor/SKILL.md",
+      "sha": "7b19c42c304292e448f76676d3a5c1b7d645f23f"
+    },
+    {
+      "path": "skills/elevate-api-contract-auditor/agents/openai.yaml",
+      "sha": "b42b24312ba535e6147a6b60a1a2d901ae630fc7"
+    },
+    {
+      "path": "skills/elevate-api-contract-auditor/references/contract-checks.md",
+      "sha": "ea985045a0816c681502587fa1827696d2916804"
+    },
+    {
+      "path": "skills/elevate-api-contract-auditor/references/fixture-consistency.md",
+      "sha": "8eb45b73995e3f29a5432057b925ab28fd6e7986"
+    },
+    {
+      "path": "skills/elevate-api-contract-auditor/references/worked-examples.md",
+      "sha": "d46c7d2a0073da333ff096217aa27e2c1a85764e"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/SKILL.md",
+      "sha": "5a3f5ed947c1a3801e88be370b7a7e3de0ca497c"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/agents/openai.yaml",
+      "sha": "e430f70d633fecc91bce9e268a36dbd255d9358f"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/assets/launch-brief-template.md",
+      "sha": "b43b5bebc0934c3b818ffb06c33710ece652612b"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/references/launch-workflow.md",
+      "sha": "bf3d127b46d8affb719a646e630dcbc3c908e67a"
+    },
+    {
+      "path": "skills/elevate-app-store-launch-studio/references/media-checklist.md",
+      "sha": "1e43248a0f8f0735f08e192003985ffa27dcf30c"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/SKILL.md",
+      "sha": "0be0f05d9c5757260ba8ac22abcacfdd0e88d544"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/agents/openai.yaml",
+      "sha": "7fe687c929d8237eda531138236bc39fd399c9f1"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/references/platform-checklists.md",
+      "sha": "80836ea6f4d57e54e529c26835795e0bd2260019"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/references/report-style.md",
+      "sha": "794499b51fe0e2ca0ede47eb87b52bc5fec9f462"
+    },
+    {
+      "path": "skills/elevate-app-store-readiness-review/scripts/create_review_pack.py",
+      "sha": "78f8c3b7ac7e3cba824d791a88283b83f3d5363f"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/SKILL.md",
+      "sha": "e21c837c18c11fcf7e765586be7406d92e049bcc"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/agents/openai.yaml",
+      "sha": "42bb63bac17948a7b306cd096a61021263ea7b3f"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/references/reporting.md",
+      "sha": "7fdcd7e84db4ca386c3da6fd43036f34c78fb077"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/references/runtime-evidence.md",
+      "sha": "72c93a81808ff17bc34afc1017492187acbaf449"
+    },
+    {
+      "path": "skills/elevate-bug-hunter/references/worked-examples.md",
+      "sha": "efe9d920b396730963185c84cb9846cec8a6519b"
+    },
+    {
+      "path": "skills/elevate-code-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-code-review/SKILL.md",
+      "sha": "139d351d8e748ce2a5efe0c77aa9ec099fb23433"
+    },
+    {
+      "path": "skills/elevate-code-review/agents/openai.yaml",
+      "sha": "bd45295812c9a73cf373f2cbd335c1997a3f2f50"
+    },
+    {
+      "path": "skills/elevate-code-review/references/finding-examples.md",
+      "sha": "2d861e717b7185843a698e17f9b2d9bf52261e0d"
+    },
+    {
+      "path": "skills/elevate-code-review/references/runtime-attestation.md",
+      "sha": "aec4a419bca7d2b11aee5dfeb934e1892030eda1"
+    },
+    {
+      "path": "skills/elevate-commit-message-enforcer/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-commit-message-enforcer/SKILL.md",
+      "sha": "4a5cca5ba61c76e433cdf53791527d589a423807"
+    },
+    {
+      "path": "skills/elevate-commit-message-enforcer/agents/openai.yaml",
+      "sha": "6db29b9ec3b3550ff5603452a083099b8d3f1ff8"
+    },
+    {
+      "path": "skills/elevate-commit-message-enforcer/references/conventional-commits.md",
+      "sha": "1f3e69b80f617d228d9deedcfe203dbb5a6bed15"
+    },
+    {
+      "path": "skills/elevate-commit-message-enforcer/references/worked-examples.md",
+      "sha": "db41fd9bdb25626f870a74fbfb3d02885ae0734e"
+    },
+    {
+      "path": "skills/elevate-config-drift-auditor/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-config-drift-auditor/SKILL.md",
+      "sha": "7cf7e19d8655350e84ac49be14a5390cc5142e42"
+    },
+    {
+      "path": "skills/elevate-config-drift-auditor/agents/openai.yaml",
+      "sha": "be5aef2c5272a8f66756ef469f8186893c863552"
+    },
+    {
+      "path": "skills/elevate-data-model-migration-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-data-model-migration-review/SKILL.md",
+      "sha": "efe9042f549a42cb34d03957b9e554c33951367e"
+    },
+    {
+      "path": "skills/elevate-data-model-migration-review/agents/openai.yaml",
+      "sha": "7eb18da95b3b7497468d97a48f026877c0f7e212"
+    },
+    {
+      "path": "skills/elevate-dependency-remediation/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-dependency-remediation/SKILL.md",
+      "sha": "f5da9f92ed19ce2c0dd3c7519fb8ad594ea684fa"
+    },
+    {
+      "path": "skills/elevate-dependency-remediation/agents/openai.yaml",
+      "sha": "73444488a7875eaeab370eda7bc5900a84bfb900"
+    },
+    {
+      "path": "skills/elevate-dependency-remediation/references/source-and-verification.md",
+      "sha": "657675c76047a9259ac71074df28b7f3fcf33331"
+    },
+    {
+      "path": "skills/elevate-dependency-remediation/references/worked-examples.md",
+      "sha": "c79b04ead884c24124220df2e5c8454ceb50b15a"
+    },
+    {
+      "path": "skills/elevate-dependency-risk-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-dependency-risk-review/SKILL.md",
+      "sha": "3f96fc0caeda2605975ce08fcfabf756bd6aa4ea"
+    },
+    {
+      "path": "skills/elevate-dependency-risk-review/agents/openai.yaml",
+      "sha": "98777f98fcc0f3d55e96085e06781178b93df3d7"
+    },
+    {
+      "path": "skills/elevate-docs-sync/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-docs-sync/SKILL.md",
+      "sha": "3ff7d95324a0ffd80d105b1622f19e5f90130968"
+    },
+    {
+      "path": "skills/elevate-docs-sync/agents/openai.yaml",
+      "sha": "957ab787cb2aa3ee7fd2cb8d23347be1a2ba2c81"
+    },
+    {
+      "path": "skills/elevate-frontend-regression-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-frontend-regression-review/SKILL.md",
+      "sha": "685cf7f54760710d771abbb5cd51893b6dc4428d"
+    },
+    {
+      "path": "skills/elevate-frontend-regression-review/agents/openai.yaml",
+      "sha": "695abf51647ccf381ccbe729ee53a06931f3c603"
+    },
+    {
+      "path": "skills/elevate-full-product-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-full-product-review/SKILL.md",
+      "sha": "23aa35bb976bf5bb257841ca609d07aa1c4514d2"
+    },
+    {
+      "path": "skills/elevate-full-product-review/agents/openai.yaml",
+      "sha": "aea38d5c05905cc16cf3b8671b0f873a7db69262"
+    },
+    {
+      "path": "skills/elevate-full-product-review/references/output-format.md",
+      "sha": "aca36b09147c5a95904a95c6f71247d9811302f7"
+    },
+    {
+      "path": "skills/elevate-full-product-review/references/review-rubric.md",
+      "sha": "08bbd19d39fe6bdec5df177698cbea1521cf088a"
+    },
+    {
+      "path": "skills/elevate-full-product-review/scripts/scaffold_review.py",
+      "sha": "b213c6dc8753dd94af7c5c78acb799daeaa45d61"
+    },
+    {
+      "path": "skills/elevate-full-product-review/tests/test_scaffold.py",
+      "sha": "5ecbbb1d0817a95dd57609540bd1839db740f779"
+    },
+    {
+      "path": "skills/elevate-github-actions-hardening/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-github-actions-hardening/SKILL.md",
+      "sha": "0a23d8748b36241ed127c212cfe1f9732963fad4"
+    },
+    {
+      "path": "skills/elevate-github-actions-hardening/agents/openai.yaml",
+      "sha": "9e5dd9b3fcd4c3109c1c651904cf5d21c0d3744e"
+    },
+    {
+      "path": "skills/elevate-github-actions-hardening/references/security-review.md",
+      "sha": "f019808460d5479d4c196d68e295376a277dd1fa"
+    },
+    {
+      "path": "skills/elevate-github-actions-hardening/references/worked-examples.md",
+      "sha": "397554aa02928d9bf0cd2a82068b19c7a8e9fe5f"
+    },
+    {
+      "path": "skills/elevate-ios-release-qa/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-ios-release-qa/SKILL.md",
+      "sha": "7bc53a6d992bdeeb61153799e134c8afdd0f1448"
+    },
+    {
+      "path": "skills/elevate-ios-release-qa/agents/openai.yaml",
+      "sha": "7674f53f5d68c551785cc1b2dc7b836b7d31e2af"
+    },
+    {
+      "path": "skills/elevate-ios-testflight-release-cycle/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-ios-testflight-release-cycle/SKILL.md",
+      "sha": "2c543717e6687cd3888e66b046499e17095b1265"
+    },
+    {
+      "path": "skills/elevate-ios-testflight-release-cycle/agents/openai.yaml",
+      "sha": "f728d7965844c5b0da121dfe40c645f594ef097c"
+    },
+    {
+      "path": "skills/elevate-license-compliance/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-license-compliance/SKILL.md",
+      "sha": "69686362de1b6f60c3eb09df9dae1f7513985775"
+    },
+    {
+      "path": "skills/elevate-license-compliance/agents/openai.yaml",
+      "sha": "6fecd587e16647e3210d244cd3f90eb7276cad61"
+    },
+    {
+      "path": "skills/elevate-linked-app-architecture-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-linked-app-architecture-review/SKILL.md",
+      "sha": "3264aee0b5162bda1cc2558fc6bf1a02399d0255"
+    },
+    {
+      "path": "skills/elevate-linked-app-architecture-review/agents/openai.yaml",
+      "sha": "d9f4f85c48501c96a76f9a510ca9f56034952208"
+    },
+    {
+      "path": "skills/elevate-linked-app-diagnose/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-linked-app-diagnose/SKILL.md",
+      "sha": "dd01ef4eabce707f811d5290b6756d5fdf799e9e"
+    },
+    {
+      "path": "skills/elevate-linked-app-diagnose/agents/openai.yaml",
+      "sha": "43223c8239b034f88fe76917afcb1ded3ea55c26"
+    },
+    {
+      "path": "skills/elevate-linked-app-handoff/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-linked-app-handoff/SKILL.md",
+      "sha": "afaf2403ec501c9892f9018258c15c857f35c92e"
+    },
+    {
+      "path": "skills/elevate-linked-app-handoff/agents/openai.yaml",
+      "sha": "f8cc36ba49a0d56fb08395aeb7d07dd0fb4a353b"
+    },
+    {
+      "path": "skills/elevate-linked-app-implementation-slice/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-linked-app-implementation-slice/SKILL.md",
+      "sha": "1d338eecd66d48f6d0e08bd8bfad231392932bd1"
+    },
+    {
+      "path": "skills/elevate-linked-app-implementation-slice/agents/openai.yaml",
+      "sha": "297131af8ffb1a54ceedddccec937adcb18fbb64"
+    },
+    {
+      "path": "skills/elevate-linked-app-tdd/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-linked-app-tdd/SKILL.md",
+      "sha": "bec49b4bd5035784950c2fc118cfb62ec4eeff87"
+    },
+    {
+      "path": "skills/elevate-linked-app-tdd/agents/openai.yaml",
+      "sha": "04d141c80634e20bd6c08c6fa7849d4a7b35084e"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/SKILL.md",
+      "sha": "6d809d2d0e211279620becdf9570990448c46bb3"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/agents/openai.yaml",
+      "sha": "4ae542f467c84482e03b2d45abc1249c1259d03e"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/references/isolation-matrix.md",
+      "sha": "a5a9a85380a01d229d28fd0cf1b893a771a30a00"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/references/reporting.md",
+      "sha": "12f07ff5d89b9a2513dbff68ca01829c698a8484"
+    },
+    {
+      "path": "skills/elevate-multi-tenant-readiness/references/worked-examples.md",
+      "sha": "229e81ffc5f4816e50ddb543ff825689be2fb90a"
+    },
+    {
+      "path": "skills/elevate-observability-gap-review/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-observability-gap-review/SKILL.md",
+      "sha": "ad6eecf596d827a6c96936c92007fe1f2144c849"
+    },
+    {
+      "path": "skills/elevate-observability-gap-review/agents/openai.yaml",
+      "sha": "c5f1e3bffebafb5e7215435284b6eecea2e0cdd5"
+    },
+    {
+      "path": "skills/elevate-onboarding-doc-builder/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-onboarding-doc-builder/SKILL.md",
+      "sha": "86b774d8d1b87302d79a1ada2276e26de89793b4"
+    },
+    {
+      "path": "skills/elevate-onboarding-doc-builder/agents/openai.yaml",
+      "sha": "9cf2aeee0be2a307ba6753fa0d265a01f34051d3"
+    },
+    {
+      "path": "skills/elevate-refactor-safety-check/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-refactor-safety-check/SKILL.md",
+      "sha": "7fd0f60f7fe329a1738dd2509095d854acfc2e99"
+    },
+    {
+      "path": "skills/elevate-refactor-safety-check/agents/openai.yaml",
+      "sha": "be7473d9dcc34c1604d3258c951cd8d31d377308"
+    },
+    {
+      "path": "skills/elevate-release-readiness/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-release-readiness/SKILL.md",
+      "sha": "8ee9f9ff435cc8303ad817f883a4502be744ab49"
+    },
+    {
+      "path": "skills/elevate-release-readiness/agents/openai.yaml",
+      "sha": "c9a3f1d4f12c01cf09c81c7e7db2d48a0283fbf3"
+    },
+    {
+      "path": "skills/elevate-repo-admin-hygiene/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-repo-admin-hygiene/SKILL.md",
+      "sha": "1f36bd9caac526ec0debecdfaa5be3a1b32dec4a"
+    },
+    {
+      "path": "skills/elevate-repo-admin-hygiene/agents/openai.yaml",
+      "sha": "17bcc39945fa3776745127ac128925a6e1e51e9e"
+    },
+    {
+      "path": "skills/elevate-repo-admin-hygiene/references/standard-labels.json",
+      "sha": "d9147b62f85250b2b1f48a5278b5ba20b88510af"
+    },
+    {
+      "path": "skills/elevate-repo-bootstrap/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-repo-bootstrap/SKILL.md",
+      "sha": "800d9c6062935fe7dca0778f449b0f87b60c8267"
+    },
+    {
+      "path": "skills/elevate-repo-bootstrap/agents/openai.yaml",
+      "sha": "6c4570b68b8cb12a814fabf38178fcd0b2b0235e"
+    },
+    {
+      "path": "skills/elevate-ruleset-governance/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-ruleset-governance/SKILL.md",
+      "sha": "6481311e8ad47906844eab06d540399f98b05b11"
+    },
+    {
+      "path": "skills/elevate-ruleset-governance/agents/openai.yaml",
+      "sha": "b17853caab1a3f3e0396e8280640c38abb17a101"
+    },
+    {
+      "path": "skills/elevate-ruleset-governance/references/ruleset-baseline.md",
+      "sha": "7c060474c30ba501d03333ef646e23a9b75445c4"
+    },
+    {
+      "path": "skills/elevate-ruleset-governance/references/worked-examples.md",
+      "sha": "41bde239b61a4219c25e9758ea56661e65cf0f4c"
+    },
+    {
+      "path": "skills/elevate-security-audit-lite/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-security-audit-lite/SKILL.md",
+      "sha": "e29ca2f34783e109e3f2173a5d1ad7ae36ef8bc2"
+    },
+    {
+      "path": "skills/elevate-security-audit-lite/agents/openai.yaml",
+      "sha": "72ec0635c441ed1861109ff3fdbbe91d470de2d8"
+    },
+    {
+      "path": "skills/elevate-security-audit-lite/references/findings.md",
+      "sha": "7cc89b7d2fa8d1a796f42c5a71638531b1d9b0a6"
+    },
+    {
+      "path": "skills/elevate-security-audit-lite/references/worked-examples.md",
+      "sha": "5615b11a45f99f48d4ac5dd00340646ce982f065"
+    },
+    {
+      "path": "skills/elevate-spec-driven-development/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-spec-driven-development/SKILL.md",
+      "sha": "e997ccc6120dcb2ba5d4eeb2b961f1e78f0b9ae7"
+    },
+    {
+      "path": "skills/elevate-spec-driven-development/agents/openai.yaml",
+      "sha": "87f81bd92a4c5af98a66fefdb901e40049d8e516"
+    },
+    {
+      "path": "skills/elevate-test-gap-finder/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-test-gap-finder/SKILL.md",
+      "sha": "7b2e392b24589bc3c1b0ca00ae10cdb1bdf7a959"
+    },
+    {
+      "path": "skills/elevate-test-gap-finder/agents/openai.yaml",
+      "sha": "f8bc9040c435a6d298c074d922317bcbcd120ac9"
+    },
+    {
+      "path": "skills/elevate-testflight-feedback-triage/LICENSE",
+      "sha": "1b447b9590cf03f2ab7563c9cb71be45d9fbd480"
+    },
+    {
+      "path": "skills/elevate-testflight-feedback-triage/SKILL.md",
+      "sha": "a3be5da62cf83dd7d41790c3301c985376a29d31"
+    },
+    {
+      "path": "skills/elevate-testflight-feedback-triage/agents/openai.yaml",
+      "sha": "71dd44fc228ac2fce791cb08b658b496a39c22c8"
+    }
+  ]
+}

@@ -97,6 +97,20 @@ class MaintenanceTests(unittest.TestCase):
         self.assertEqual(curated[0]['id'],rid)
         self.assertEqual(curated[0]['github_stars'],10)
 
+    def test_reviewed_repository_move_retains_id_and_is_idempotent(self):
+        rid = 'community:12345678-1234-1234-1234-123456789abc'
+        fields = {key:row()[key] for key in ('name','type','website_url','repository_url','categories','tags')}
+        moved = {'repository_url':'https://github.com/example/moved','website_url':'https://github.com/example/moved/blob/main/SKILL.md'}
+        source = curation(additions=[{'id':rid,'fields':fields,'evidence':evidence()}], corrections=[{'id':rid,'fields':moved,'evidence':evidence()}])
+        actual = catalog.apply_curation([],source)
+        self.assertEqual(actual[0]['id'],rid)
+        self.assertEqual(actual[0]['repository_url'],moved['repository_url'])
+        self.assertEqual(catalog.apply_curation(actual,source),actual)
+        with self.assertRaisesRegex(ValueError,'conflicts with another repository'):
+            catalog.apply_curation(actual,curation(additions=source['additions']))
+        bad = curation(additions=source['additions'],corrections=[{'id':rid,'fields':moved,'evidence':[]}])
+        with self.assertRaises(ValueError): catalog.apply_curation(actual,bad)
+
     def test_generated_fields_cannot_be_overridden(self):
         for field in ('description','recommended','id','preferred_provider'):
             with self.subTest(field=field),self.assertRaises(ValueError):

@@ -498,7 +498,12 @@ def apply_curation(rows, source):
                 if not {'name','type','repository_url','website_url','categories','tags'} <= set(values):
                     raise ValueError('Community addition lacks required fields: '+rid)
                 if rid in result and repo_key(result[rid]['repository_url']).casefold() != repo_key(values['repository_url']).casefold():
-                    raise ValueError('Community ID conflicts with another repository: '+rid)
+                    # A separately evidenced correction can move an existing ID;
+                    # allow the already-corrected result on subsequent renders.
+                    matches = [item for item in source['corrections'] if item.get('id') == rid and isinstance(item.get('fields'), dict) and item['fields'].get('repository_url') and repo_key(item['fields']['repository_url']).casefold() == repo_key(result[rid]['repository_url']).casefold()]
+                    if len(matches) != 1:
+                        raise ValueError('Community ID conflicts with another repository: '+rid)
+                    checked_evidence(matches[0])
                 base = {field: '' for field in FIELDS}
                 base.update({'id': rid, 'categories': [], 'tags': [], 'use_cases': [],
                              'repository_archived': False, 'repository_status_checked_at': None,
