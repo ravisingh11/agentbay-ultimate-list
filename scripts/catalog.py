@@ -487,6 +487,10 @@ def apply_curation(rows, source):
             if set(entry) != {'id', 'fields', 'evidence'} or not isinstance(values, dict) or not values or set(values)-EDITABLE:
                 raise ValueError('Unsupported curation fields for '+rid)
             if kind == 'corrections' and rid not in result:
+                # Retain reviewed corrections after an explicit exclusion. A
+                # later render/import must not require re-enabling that ID.
+                if any(item.get('id') == rid for item in source['exclusions']):
+                    continue
                 raise ValueError('Correction refers to an unknown ID: '+rid)
             if kind == 'additions':
                 if not re.fullmatch(r'community:[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}', rid):
@@ -747,7 +751,7 @@ def build_outputs(rows, aliases, manifest, root=ROOT):
     lines = [GENERATED, '', '# Unavailable source paths', '', '[Skills](README.md)', '',
              'These skills are excluded by a recorded review decision or were unavailable at the inspected source path. Read each reason; an existing upstream skill can still be disabled here.', '']
     for item in disabled:
-        line = ('- **Disabled** · ' if item.get('decision')=='quality-disabled' else '- **Disabled path** · ')+md(item['name'])+' · '+md(item['repository'])+' · `'+md(item['path'])+'` · '+md(item['reason'])
+        line = ('- **Disabled** · ' if item.get('decision') in {'quality-disabled','repository-unavailable'} else '- **Disabled path** · ')+md(item['name'])+' · '+md(item['repository'])+' · `'+md(item['path'])+'` · '+md(item['reason'])
         alternate = item.get('replacement')
         if alternate:
             if not isinstance(alternate, dict):

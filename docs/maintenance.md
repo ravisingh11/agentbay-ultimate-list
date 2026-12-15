@@ -382,3 +382,14 @@ exclusions, and the disabled list shows the quality decision and reason. Generat
 catalogues and future candidate proposals omit those two packages; the other
 three reviewed local-evidence workflows remain available. This decision changes
 no publisher permissions and makes no runtime-test claim.
+
+## Source availability review · December 14, 2026
+
+The [dated source review](../data/source-review-2026-12-14.json) excludes
+individual-skill entries from three archived repositories and sources returning
+HTTP 404, and repairs unchanged instruction paths where the active catalogue
+contains the old source. Exclusions preserve stable IDs and existing licence
+warnings. A source outage does not establish deprecation or grant new permissions.
+Verified moves retain the instruction blob; only their current source URLs change.
+Publisher code was not executed. Curation exclusions keep unavailable entries out
+of future imports and skill downloads until a new source review approves them.

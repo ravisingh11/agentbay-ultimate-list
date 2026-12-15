@@ -20444,34 +20444,6 @@
     "preferred_provider": "Qwen"
   },
   {
-    "id": "ac2e0b4e-1f32-5771-91e2-2648e7bea591",
-    "name": "agent-review",
-    "description": "agent-review is listed as an agent skill. Its catalogue topics include agent development.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/agent-review/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Agent development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Explore agent-building workflows"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=ac2e0b4e-1f32-5771-91e2-2648e7bea591#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
-  },
-  {
     "id": "9aacb746-ee0e-5d1b-88bf-cefa0e51f4b7",
     "name": "agent-runtime",
     "description": "agent-runtime is listed as an agent skill. Its catalogue topics include agent development.",
@@ -29397,7 +29369,7 @@
     "name": "aidlc-portfolio",
     "description": "aidlc-portfolio is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/2731179845f9bd332a22e72fa44cc55345561c99/examples/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md",
+    "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/showcases/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md",
     "repository_url": "https://github.com/awslabs/cli-agent-orchestrator",
     "categories": [
       "Software development"
@@ -48432,34 +48404,6 @@
     "preferred_provider": "Adobe"
   },
   {
-    "id": "b0f3ba69-9bd9-586b-8c1e-e2c1fc60f964",
-    "name": "apply-fixes",
-    "description": "apply-fixes is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/apply-fixes/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=b0f3ba69-9bd9-586b-8c1e-e2c1fc60f964#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "1c608cf2-107c-5a4b-8cc8-9daa1e070dcd",
     "name": "apply-inference-optimizations",
     "description": "apply-inference-optimizations is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -59222,34 +59166,6 @@
     "github_stars_checked_at": "2026-11-08T10:01:15.134Z",
     "recommended": false,
     "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "07c91230-2b5e-5aeb-938a-c80a6a882be4",
-    "name": "auto-merge",
-    "description": "auto-merge is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/auto-merge/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=07c91230-2b5e-5aeb-938a-c80a6a882be4#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "95fe83c6-03a4-53bd-98f7-abdd785af9b5",
@@ -106943,7 +106859,7 @@
     "name": "caveman",
     "description": "caveman is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/.github/skills/experimental/caveman/SKILL.md",
+    "website_url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/caveman/SKILL.md",
     "repository_url": "https://github.com/microsoft/hve-core",
     "categories": [
       "Software development"
@@ -137688,7 +137604,7 @@
     "name": "copilot-otel-metrics",
     "description": "copilot-otel-metrics is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/.github/skills/experimental/copilot-otel-metrics/SKILL.md",
+    "website_url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/copilot-otel-metrics/SKILL.md",
     "repository_url": "https://github.com/microsoft/hve-core",
     "categories": [
       "Software development"
@@ -164732,34 +164648,6 @@
     "preferred_provider": "GitHub"
   },
   {
-    "id": "dd9da8b0-46ba-59a3-b749-c87a3ad8196c",
-    "name": "debrief-orchestrator",
-    "description": "debrief-orchestrator is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/debrief-orchestrator/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=dd9da8b0-46ba-59a3-b749-c87a3ad8196c#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
-  },
-  {
     "id": "1994818d-6bbf-57c3-9de3-17783e50397d",
     "name": "debug",
     "description": "debug is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -173030,34 +172918,6 @@
     "preferred_provider": "Microsoft"
   },
   {
-    "id": "0e0e218e-3332-5901-acea-38f174ae4a3c",
-    "name": "deslop",
-    "description": "deslop is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/deslop/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=0e0e218e-3332-5901-acea-38f174ae4a3c#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "72fdb889-8ed0-5d60-8500-eb15ef08e35c",
     "name": "DespotB/handelsregister-cli",
     "description": "DespotB/handelsregister-cli is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.",
@@ -174393,34 +174253,6 @@
     "github_stars_checked_at": "2026-11-08T10:03:49.376Z",
     "recommended": false,
     "preferred_provider": "Amazon Web Services"
-  },
-  {
-    "id": "41daed96-2ba9-524d-b6bf-1c4e4771e4f2",
-    "name": "develop-plugin",
-    "description": "develop-plugin is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/develop-plugin/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=41daed96-2ba9-524d-b6bf-1c4e4771e4f2#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
   },
   {
     "id": "2398bc56-1576-55f8-b4f6-f4cb87611ad3",
@@ -221088,34 +220920,6 @@
     "preferred_provider": "Microsoft"
   },
   {
-    "id": "7b93b99a-74f3-53e9-b8ae-935b7d601f08",
-    "name": "fix-ci",
-    "description": "fix-ci is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/fix-ci/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=7b93b99a-74f3-53e9-b8ae-935b7d601f08#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "ac4b9c7c-7768-5a34-a2c7-8d8f928f2703",
     "name": "fix-ci-failure",
     "description": "fix-ci-failure is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -225039,34 +224843,6 @@
     "preferred_provider": "Microsoft"
   },
   {
-    "id": "b1127a46-ffb1-57d3-aaf7-78fd1f51b510",
-    "name": "formalize",
-    "description": "formalize is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/formalize/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=b1127a46-ffb1-57d3-aaf7-78fd1f51b510#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
-  },
-  {
     "id": "818fbfde-5813-514a-86e1-2fb6ff1d529c",
     "name": "format-dart-code",
     "description": "format-dart-code is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -228289,34 +228065,6 @@
     "github_stars_checked_at": "2026-10-25T04:55:44.169516+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
-  },
-  {
-    "id": "a7c65050-e9cb-5740-88dd-0dc6608cec3e",
-    "name": "frontend-design",
-    "description": "frontend-design is listed as an agent skill. Its catalogue topics include content workflows.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/frontend-design/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Content creation"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Support content-oriented tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=a7c65050-e9cb-5740-88dd-0dc6608cec3e#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "cd185780-e013-5d4c-acb9-f968e4612d60",
@@ -266168,34 +265916,6 @@
     "preferred_provider": "Vercel"
   },
   {
-    "id": "dc5bc416-ae86-517d-9b98-88a2db7e76d3",
-    "name": "hono",
-    "description": "hono is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/hono/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "LicenseRef-FSL-1.1-Apache-2.0",
-    "license_scope": "Repository default at the reviewed revision: FSL 1.1 permits noncompeting purposes including internal use; preserve notices on redistribution. Apache 2.0 is a future grant after two years, not assumed immediately.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=dc5bc416-ae86-517d-9b98-88a2db7e76d3#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "08ac4423-d553-5a76-9193-e78c2f77241d",
     "name": "Honorboxx/crew",
     "description": "Honorboxx/crew is listed as an agent-skill repository. Its catalogue topics include project planning and software engineering.",
@@ -269369,34 +269089,6 @@
     "github_stars_checked_at": "2026-11-08T10:08:36.254Z",
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "93d58d7f-7479-5e24-adea-562c15557870",
-    "name": "human-review",
-    "description": "human-review is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/human-review/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=93d58d7f-7479-5e24-adea-562c15557870#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
   },
   {
     "id": "2b960510-e514-5ba0-8580-0722510d4fce",
@@ -278739,34 +278431,6 @@
     "github_stars_checked_at": "2026-11-08T10:08:50.784Z",
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "5e989de9-3847-5043-9e37-866a8cd64128",
-    "name": "incident-brief-summarizer",
-    "description": "incident-brief-summarizer is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/IBM/oic-i-agentic-ai-tutorials/blob/8d1842ea0ec2ed5fe13a0d3832c77f34a5780664/incident-response-agent/skills/incident-brief-summarizer/SKILL.md",
-    "repository_url": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "IBM",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:00:53.825Z",
-    "agentbay_url": "https://agentbay.io/?project=5e989de9-3847-5043-9e37-866a8cd64128#catalog",
-    "github_stars": 27,
-    "github_stars_checked_at": "2026-11-08T10:00:53.825Z",
-    "recommended": false,
-    "preferred_provider": "IBM"
   },
   {
     "id": "e73a116e-847a-5b52-be8e-89ca0a616d5f",
@@ -326375,34 +326039,6 @@
     "preferred_provider": "Anthropic"
   },
   {
-    "id": "e16fc226-e550-58d9-9b9b-2838e3e9eac0",
-    "name": "log-parser",
-    "description": "log-parser is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/IBM/oic-i-agentic-ai-tutorials/blob/8d1842ea0ec2ed5fe13a0d3832c77f34a5780664/incident-response-agent/skills/log-parser/SKILL.md",
-    "repository_url": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "IBM",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:00:53.825Z",
-    "agentbay_url": "https://agentbay.io/?project=e16fc226-e550-58d9-9b9b-2838e3e9eac0#catalog",
-    "github_stars": 27,
-    "github_stars_checked_at": "2026-11-08T10:00:53.825Z",
-    "recommended": false,
-    "preferred_provider": "IBM"
-  },
-  {
     "id": "e691a381-ea92-58e7-8cc9-0e426f896f4b",
     "name": "logging-best-practices",
     "description": "logging-best-practices is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -337267,34 +336903,6 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "6bbe961e-7007-57b5-b7cf-e1ad295ad3e2",
-    "name": "mark-pr-ready",
-    "description": "mark-pr-ready is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/mark-pr-ready/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=6bbe961e-7007-57b5-b7cf-e1ad295ad3e2#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "b3d0b0fd-e861-5c17-b637-c9b4637e2e64",
@@ -370561,286 +370169,6 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "1a83317a-9385-501e-8c52-1350a6ab7c86",
-    "name": "nat-agent-configuration",
-    "description": "nat-agent-configuration is listed as an agent skill. Its catalogue topics include agent development.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-agent-configuration/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Agent development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Explore agent-building workflows"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=1a83317a-9385-501e-8c52-1350a6ab7c86#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "e9dbc285-db54-533c-8adf-d016596daa87",
-    "name": "nat-evaluation",
-    "description": "nat-evaluation is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-evaluation/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=e9dbc285-db54-533c-8adf-d016596daa87#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "4c942e75-1886-5f9f-9be4-ab5805dea763",
-    "name": "nat-installation",
-    "description": "nat-installation is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-installation/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=4c942e75-1886-5f9f-9be4-ab5805dea763#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "1533b138-8150-5005-96b1-157c1043e5ee",
-    "name": "nat-mcp-and-serving",
-    "description": "nat-mcp-and-serving is listed as an agent skill. Its catalogue topics include agent development.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-mcp-and-serving/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Agent development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Explore agent-building workflows"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=1533b138-8150-5005-96b1-157c1043e5ee#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "d53f789b-29f1-55a9-aa06-7984b8d7f511",
-    "name": "nat-optimization",
-    "description": "nat-optimization is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-optimization/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=d53f789b-29f1-55a9-aa06-7984b8d7f511#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "2b9c45f0-3760-51b3-976a-ee138adc17dd",
-    "name": "nat-path-checks",
-    "description": "nat-path-checks is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-path-checks/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=2b9c45f0-3760-51b3-976a-ee138adc17dd#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "7ee2af16-0340-5228-8ad7-dc1f3ce19a90",
-    "name": "nat-telemetry",
-    "description": "nat-telemetry is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-telemetry/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=7ee2af16-0340-5228-8ad7-dc1f3ce19a90#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "201c56bc-6819-51d2-a5a9-e5358da5e1fb",
-    "name": "nat-tools-and-functions",
-    "description": "nat-tools-and-functions is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-tools-and-functions/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=201c56bc-6819-51d2-a5a9-e5358da5e1fb#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "d22d0da0-eb3d-5afb-8d16-037b44d67698",
-    "name": "nat-user-rules",
-    "description": "nat-user-rules is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-user-rules/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=d22d0da0-eb3d-5afb-8d16-037b44d67698#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "81e0b7af-13ed-501a-b1d5-486fdc78aa1d",
-    "name": "nat-workflow-creation",
-    "description": "nat-workflow-creation is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-workflow-creation/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=81e0b7af-13ed-501a-b1d5-486fdc78aa1d#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
   },
   {
     "id": "cf9aba33-8139-5431-ad29-3f4832766e28",
@@ -421703,34 +421031,6 @@
     "preferred_provider": "Microsoft"
   },
   {
-    "id": "007ccfa6-0bd1-5268-b2f1-c21efb03aa9c",
-    "name": "pr",
-    "description": "pr is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/pr/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=007ccfa6-0bd1-5268-b2f1-c21efb03aa9c#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "20a5929c-f185-55fa-8bf6-7ad08968e363",
     "name": "pr",
     "description": "pr is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -433806,7 +433106,7 @@
     "name": "python-review-checklist",
     "description": "python-review-checklist is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/2731179845f9bd332a22e72fa44cc55345561c99/examples/skills/python-review-checklist/SKILL.md",
+    "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/basics/skills/python-review-checklist/SKILL.md",
     "repository_url": "https://github.com/awslabs/cli-agent-orchestrator",
     "categories": [
       "Software development"
@@ -451534,34 +450834,6 @@
     "preferred_provider": "Microsoft"
   },
   {
-    "id": "3c268949-9b3d-565e-9bef-85cc3cfb4846",
-    "name": "repo-setup",
-    "description": "repo-setup is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/repo-setup/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=3c268949-9b3d-565e-9bef-85cc3cfb4846#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "4ac7ad34-8203-5c21-a1cf-a07c4e377777",
     "name": "repo-standardizer",
     "description": "repo-standardizer is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -453811,34 +453083,6 @@
     "preferred_provider": "Google"
   },
   {
-    "id": "cc3a29a3-5470-59e1-b442-d4cb121cacea",
-    "name": "resolve-issue",
-    "description": "resolve-issue is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/resolve-issue/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=cc3a29a3-5470-59e1-b442-d4cb121cacea#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
     "id": "d0602358-1a72-583a-9c58-2e80dd8f94cd",
     "name": "resolve-issue",
     "description": "resolve-issue is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -454203,34 +453447,6 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "26ecf284-ab7a-5181-99f7-d69800c4a834",
-    "name": "respond-to-comment",
-    "description": "respond-to-comment is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/respond-to-comment/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=26ecf284-ab7a-5181-99f7-d69800c4a834#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "8bd224eb-7ddf-56a0-9d8d-d7107a015b20",
@@ -455602,34 +454818,6 @@
     "agentbay_url": "https://agentbay.io/?project=3e5e428d-40e4-5734-a989-ae8b3b13ed15#catalog",
     "github_stars": 1823,
     "github_stars_checked_at": "2026-11-08T10:07:32.514Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
-  },
-  {
-    "id": "42c3e2be-306c-553b-a9d8-82a95237fd23",
-    "name": "review",
-    "description": "review is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/review/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=42c3e2be-306c-553b-a9d8-82a95237fd23#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
     "recommended": false,
     "preferred_provider": "Sentry"
   },
@@ -457108,34 +456296,6 @@
     "github_stars_checked_at": "2026-11-08T10:01:05.060Z",
     "recommended": false,
     "preferred_provider": "NVIDIA"
-  },
-  {
-    "id": "41eab178-d467-5008-9ad3-334502f90226",
-    "name": "review-pr",
-    "description": "review-pr is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/review-pr/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=41eab178-d467-5008-9ad3-334502f90226#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "47055eb7-ccff-5b12-954a-6a9d6a12f238",
@@ -461323,34 +460483,6 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "e24bef43-29bb-59e6-8c07-e544b32a8af8",
-    "name": "roadmap",
-    "description": "roadmap is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/roadmap/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=e24bef43-29bb-59e6-8c07-e544b32a8af8#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
   },
   {
     "id": "37c7efb8-cc4b-5df3-a708-a547e7b26aa7",
@@ -489873,34 +489005,6 @@
     "preferred_provider": "Amazon Web Services"
   },
   {
-    "id": "b656e6ec-dadb-5580-bda2-a24a1607182a",
-    "name": "setup",
-    "description": "setup is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/setup/SKILL.md",
-    "repository_url": "https://github.com/facebookresearch/autoform-bot",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Meta",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "repository",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:06:51.606Z",
-    "agentbay_url": "https://agentbay.io/?project=b656e6ec-dadb-5580-bda2-a24a1607182a#catalog",
-    "github_stars": 136,
-    "github_stars_checked_at": "2026-11-08T10:06:51.606Z",
-    "recommended": false,
-    "preferred_provider": "Meta"
-  },
-  {
     "id": "c7610b88-457a-5ac8-8cff-5b34b8d154b7",
     "name": "setup",
     "description": "setup is listed as an agent skill. Its catalogue topics include security and privacy and deployment and cloud operations.",
@@ -491905,34 +491009,6 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
-  },
-  {
-    "id": "6be1a0e8-7b4e-56f2-8c72-98f31f7cd22c",
-    "name": "shadcn",
-    "description": "shadcn is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/shadcn/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "LicenseRef-FSL-1.1-Apache-2.0",
-    "license_scope": "Repository default at the reviewed revision: FSL 1.1 permits noncompeting purposes including internal use; preserve notices on redistribution. Apache 2.0 is a future grant after two years, not assumed immediately.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=6be1a0e8-7b4e-56f2-8c72-98f31f7cd22c#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "6c8a3c4b-f5ab-5b59-bfbd-a0abdb0f2ab2",
@@ -501227,34 +500303,6 @@
     "preferred_provider": "Anthropic"
   },
   {
-    "id": "6a416a6a-2c31-5ba2-8c0d-f9db3b2450dd",
-    "name": "skill-evolution",
-    "description": "skill-evolution is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/skill-evolution/SKILL.md",
-    "repository_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "NVIDIA",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "Apache-2.0",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:01:08.409Z",
-    "agentbay_url": "https://agentbay.io/?project=6a416a6a-2c31-5ba2-8c0d-f9db3b2450dd#catalog",
-    "github_stars": 2693,
-    "github_stars_checked_at": "2026-11-08T10:01:08.409Z",
-    "recommended": false,
-    "preferred_provider": "NVIDIA"
-  },
-  {
     "id": "27df9750-6121-5641-a5b5-04b94e5b870a",
     "name": "skill-federation/skill-federation",
     "description": "skill-federation/skill-federation is listed as an agent-skill repository. Its catalogue topics include information research, security and privacy, and search optimization.",
@@ -501955,34 +501003,6 @@
     "github_stars_checked_at": "2026-11-08T10:07:49.531Z",
     "recommended": false,
     "preferred_provider": "Google"
-  },
-  {
-    "id": "12cf490a-f420-5f95-b6cd-9fe2aac7d49f",
-    "name": "skill-with-hooks",
-    "description": "skill-with-hooks is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/microsoft/amplifier-module-tool-skills/blob/8a097b3766c1bb81d60350774f768a6fe59e106f/examples/skill-with-hooks/SKILL.md",
-    "repository_url": "https://github.com/microsoft/amplifier-module-tool-skills",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Microsoft",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-10-31T03:21:08.978600+00:00",
-    "agentbay_url": "https://agentbay.io/?project=12cf490a-f420-5f95-b6cd-9fe2aac7d49f#catalog",
-    "github_stars": 8,
-    "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
-    "recommended": false,
-    "preferred_provider": "Microsoft"
   },
   {
     "id": "3c5689ae-102d-5f65-889f-dd5b821a7a2e",
@@ -569707,34 +568727,6 @@
     "github_stars_checked_at": "2026-11-08T10:00:45.407Z",
     "recommended": false,
     "preferred_provider": "Google"
-  },
-  {
-    "id": "5380e13b-9236-5836-81d9-1d7937fd282f",
-    "name": "vercel-react-best-practices",
-    "description": "vercel-react-best-practices is listed as an agent skill. Its catalogue topics include software engineering.",
-    "type": "Skill",
-    "website_url": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/vercel-react-best-practices/SKILL.md",
-    "repository_url": "https://github.com/getsentry/outpost",
-    "categories": [
-      "Software development"
-    ],
-    "tags": [
-      "Sentry",
-      "SKILL.md"
-    ],
-    "use_cases": [
-      "Assist with implementation and code-maintenance tasks"
-    ],
-    "license": "MIT",
-    "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
-    "listing_scope": "direct_list",
-    "repository_archived": false,
-    "repository_status_checked_at": "2026-11-08T10:07:30.113Z",
-    "agentbay_url": "https://agentbay.io/?project=5380e13b-9236-5836-81d9-1d7937fd282f#catalog",
-    "github_stars": 5,
-    "github_stars_checked_at": "2026-11-08T10:07:30.113Z",
-    "recommended": false,
-    "preferred_provider": "Sentry"
   },
   {
     "id": "6748b619-a489-5bb4-894f-5661fec8f087",

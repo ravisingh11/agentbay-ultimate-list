@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](content-creation-c8909b-1.md)
 
-262 listings · Page 2 of 2
+261 listings · Page 2 of 2
 
-- **pptx** — [Website](<https://github.com/aws-samples/sample-aws-idp-pipeline/blob/32f40e792ca1994c3a4a1ec53e60ab73e4a62520/packages/agents/idp-agent/.skills/pptx/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-aws-idp-pipeline>) · **License: LicenseRef-Amazon-Software-License** · **★ 39** (as of 2026-11-08) · **Amazon Web Services · Official source** — pptx is listed as an agent skill. Its catalogue topics include content workflows.
 - **pptx** — [Website](<https://github.com/aws-samples/sample-strands-agents-agentskills/blob/c5564fcd2e7c249ec57b32027ffbea49e9abeb7b/skills/pptx/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-strands-agents-agentskills>) · **License: LicenseRef-Anthropic-Skills-Service-Only** · **★ 91** (as of 2026-11-08) · **Amazon Web Services · Official source** — pptx is listed as an agent skill. Its catalogue topics include content workflows.
 - **pptx-author** — [Website](<https://github.com/anthropics/financial-services/blob/60565064557ca77b12f62aa7877f365d111c129d/plugins/agent-plugins/market-researcher/skills/pptx-author/SKILL.md>) · [GitHub](<https://github.com/anthropics/financial-services>) · **License: Apache-2.0** · **★ 41,125** (as of 2026-11-08) · **Anthropic · Official source** — pptx-author is listed as an agent skill. Its catalogue topics include content workflows.
 - **pptx-export** — [Website](<https://github.com/Azure/odinforazurelocal/blob/b268b3d38620623f6f2b75c17d7eb04e1794fb0e/.github/skills/pptx-export/SKILL.md>) · [GitHub](<https://github.com/Azure/odinforazurelocal>) · **License: MIT** · **★ 20** (as of 2026-11-08) · **Microsoft · Official source** — pptx-export is listed as an agent skill. Its catalogue topics include content workflows.

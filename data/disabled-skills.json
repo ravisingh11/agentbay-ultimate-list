@@ -6548,7 +6548,7 @@
       "old_blob": "41d71e425eaef10171e52b3991a944b4eeefb060",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. Its file matches the earlier skill byte for byte.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. Its file matches the earlier skill byte for byte.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-constitution/SKILL.md",
@@ -6571,7 +6571,7 @@
       "old_blob": "cb07c757945a25b64da5c8dfaace866c252d0802",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. The current file has changed; inspect it before use.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. The current file has changed; inspect it before use.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-dx/SKILL.md",
@@ -6594,7 +6594,7 @@
       "old_blob": "d8e559c06d16bdb95990ce70753a540d588eaa2d",
       "review": {
         "status": "candidate",
-        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay\u2019s current source criteria. Its file matches the earlier skill byte for byte.",
+        "note": "The publisher moved this plugin to an independent repository that is not enrolled under AgentBay’s current source criteria. Its file matches the earlier skill byte for byte.",
         "source": {
           "repository": "grebmann1/zcc-plugin-salesforce",
           "path": "skills/salesforce-toolkit/SKILL.md",
@@ -6710,6 +6710,366 @@
       "catalogueId": "community:56d381a8-1f21-534b-b71a-1a838b984416",
       "projectSlug": "binomial-ios-release-qa",
       "reviewRecord": "binomial-skill-quality-review-2026-12-07.json"
+    },
+    {
+      "name": "agent-review",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/agent-review/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "apply-fixes",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/apply-fixes/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "auto-merge",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/auto-merge/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "debrief-orchestrator",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/debrief-orchestrator/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "deslop",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/deslop/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "develop-plugin",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/develop-plugin/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "fix-ci",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/fix-ci/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "formalize",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/formalize/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "frontend-design",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/frontend-design/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "hono",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/hono/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "human-review",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/human-review/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "incident-brief-summarizer",
+      "repository": "IBM/oic-i-agentic-ai-tutorials",
+      "path": "incident-response-agent/skills/incident-brief-summarizer/SKILL.md",
+      "old_commit": "8d1842ea0ec2ed5fe13a0d3832c77f34a5780664",
+      "checked_commit": "8d1842ea0ec2ed5fe13a0d3832c77f34a5780664",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "log-parser",
+      "repository": "IBM/oic-i-agentic-ai-tutorials",
+      "path": "incident-response-agent/skills/log-parser/SKILL.md",
+      "old_commit": "8d1842ea0ec2ed5fe13a0d3832c77f34a5780664",
+      "checked_commit": "8d1842ea0ec2ed5fe13a0d3832c77f34a5780664",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "mark-pr-ready",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/mark-pr-ready/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-agent-configuration",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-agent-configuration/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-evaluation",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-evaluation/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-installation",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-installation/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-mcp-and-serving",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-mcp-and-serving/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-optimization",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-optimization/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-path-checks",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-path-checks/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-telemetry",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-telemetry/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-tools-and-functions",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-tools-and-functions/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-user-rules",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-user-rules/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "nat-workflow-creation",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/nat-workflow-creation/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "pr",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/pr/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "repo-setup",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/repo-setup/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "resolve-issue",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/resolve-issue/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "respond-to-comment",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/respond-to-comment/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "review",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/review/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "review-pr",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/review-pr/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "roadmap",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/roadmap/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "setup",
+      "repository": "facebookresearch/autoform-bot",
+      "path": "skills/setup/SKILL.md",
+      "old_commit": "301bc6de82b9a8d438676d56ea6b17f4b3800a0b",
+      "checked_commit": "380e8b76b8fe25d221ec5f99cba626705c1cc175",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "shadcn",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/shadcn/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "skill-evolution",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "path": "skills/skill-evolution/SKILL.md",
+      "old_commit": "8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961",
+      "checked_commit": "c4baaec16e4fafeead9ca2b37cb4cb552ebdba05",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "skill-with-hooks",
+      "repository": "microsoft/amplifier-module-tool-skills",
+      "path": "examples/skill-with-hooks/SKILL.md",
+      "old_commit": "8a097b3766c1bb81d60350774f768a6fe59e106f",
+      "checked_commit": "8a097b3766c1bb81d60350774f768a6fe59e106f",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "repository": "getsentry/outpost",
+      "path": ".agents/skills/vercel-react-best-practices/SKILL.md",
+      "old_commit": "ffda259661a6453c7cf4bc460a6247445bbb20c0",
+      "checked_commit": "45c6b80fb90c7413081bdde51cad68d1aa095450",
+      "checked_at": "2026-12-15T03:05:43.530057+00:00",
+      "decision": "repository-unavailable",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
     }
   ]
 }
