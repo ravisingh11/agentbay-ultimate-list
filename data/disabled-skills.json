@@ -7070,6 +7070,34 @@
       "checked_at": "2026-12-15T03:05:43.530057+00:00",
       "decision": "repository-unavailable",
       "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "name": "elevate-app-store-readiness-review",
+      "repository": "ravisingh11/elevate",
+      "path": "skills/elevate-app-store-readiness-review/SKILL.md",
+      "old_commit": "89b41b1da584f81bad9a02e58bd2ca384367a31f",
+      "old_blob": "0be0f05d9c5757260ba8ac22abcacfdd0e88d544",
+      "checked_commit": "89b41b1da584f81bad9a02e58bd2ca384367a31f",
+      "checked_at": "2026-12-15T15:22:11.229451+00:00",
+      "reason": "Still a separate package. It repeats candidate/artifact identity, release gates, evidence status and go/no-go reporting from Release Readiness; the planned consolidation has not happened.",
+      "decision": "quality-disabled",
+      "catalogueId": "community:b0df5eeb-b96c-5946-9eaf-d273bd0c0ffc",
+      "projectSlug": "elevate-app-store-readiness-review",
+      "reviewRecord": "binomial-skill-quality-review-2026-12-07.json"
+    },
+    {
+      "name": "elevate-ios-release-qa",
+      "repository": "ravisingh11/elevate",
+      "path": "skills/elevate-ios-release-qa/SKILL.md",
+      "old_commit": "89b41b1da584f81bad9a02e58bd2ca384367a31f",
+      "old_blob": "7bc53a6d992bdeeb61153799e134c8afdd0f1448",
+      "checked_commit": "89b41b1da584f81bad9a02e58bd2ca384367a31f",
+      "checked_at": "2026-12-15T15:22:11.229451+00:00",
+      "reason": "Still a separate package. Candidate binding, supplied-test assessment, missing release evidence and the release recommendation overlap the retained release-readiness workflow; the planned consolidation has not happened.",
+      "decision": "quality-disabled",
+      "catalogueId": "community:56d381a8-1f21-534b-b71a-1a838b984416",
+      "projectSlug": "elevate-ios-release-qa",
+      "reviewRecord": "binomial-skill-quality-review-2026-12-07.json"
     }
   ]
 }
