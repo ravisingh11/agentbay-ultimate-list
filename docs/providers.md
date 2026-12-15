@@ -31,22 +31,22 @@ Counts below are listings in this repository, including repository-level entries
 | [Google](https://www.google.com/) | 1,041 |
 | [HashiCorp](https://www.hashicorp.com/) | 0 |
 | [Hugging Face](https://huggingface.co/) | 97 |
-| [IBM](https://www.ibm.com/) | 153 |
+| [IBM](https://www.ibm.com/) | 151 |
 | [Inngest](https://www.inngest.com/) | 15 |
 | [JetBrains](https://www.jetbrains.com/) | 213 |
-| [Meta](https://ai.meta.com/) | 194 |
-| [Microsoft](https://www.microsoft.com/) | 3,462 |
+| [Meta](https://ai.meta.com/) | 187 |
+| [Microsoft](https://www.microsoft.com/) | 3,461 |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 50 |
 | [MongoDB](https://www.mongodb.com/) | 40 |
 | [Neon](https://neon.com/) | 10 |
-| [NVIDIA](https://www.nvidia.com/) | 1,457 |
+| [NVIDIA](https://www.nvidia.com/) | 1,446 |
 | [OpenAI](https://openai.com/) | 264 |
 | [Qwen](https://qwen.ai/) | 51 |
 | [Redis](https://redis.io/) | 79 |
 | [Resend](https://resend.com/) | 7 |
 | [Salesforce](https://www.salesforce.com/) | 102 |
 | [Sanity](https://www.sanity.io/) | 11 |
-| [Sentry](https://sentry.io/) | 332 |
+| [Sentry](https://sentry.io/) | 317 |
 | [Shopify](https://www.shopify.com/) | 2 |
 | [Snowflake](https://www.snowflake.com/) | 423 |
 | [Stripe](https://stripe.com/) | 11 |

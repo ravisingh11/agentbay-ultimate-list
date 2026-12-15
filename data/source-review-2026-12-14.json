@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-14",
+  "runtime_tested": false,
+  "records": [
+    {
+      "id": "ac2e0b4e-1f32-5771-91e2-2648e7bea591",
+      "name": "agent-review",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/agent-review/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "662c1975-8e54-5e13-81a4-144d7252a0e4",
+      "name": "aidlc-portfolio",
+      "repository": "https://github.com/awslabs/cli-agent-orchestrator",
+      "previous_source": "https://github.com/awslabs/cli-agent-orchestrator/blob/2731179845f9bd332a22e72fa44cc55345561c99/examples/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md",
+      "source": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/showcases/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md",
+      "decision": "source_repaired",
+      "blob": "78a11cf4fc55bf85f83d33051af4b704b4bc82b4"
+    },
+    {
+      "id": "b0f3ba69-9bd9-586b-8c1e-e2c1fc60f964",
+      "name": "apply-fixes",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/apply-fixes/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "07c91230-2b5e-5aeb-938a-c80a6a882be4",
+      "name": "auto-merge",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/auto-merge/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "5d78da4a-edfb-5439-afe5-2ba229c3f450",
+      "name": "caveman",
+      "repository": "https://github.com/microsoft/hve-core",
+      "previous_source": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/.github/skills/experimental/caveman/SKILL.md",
+      "source": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/caveman/SKILL.md",
+      "decision": "source_repaired",
+      "blob": "6a264a5018b120b003775c1bf165f610e62f77b1"
+    },
+    {
+      "id": "bf79c08d-4738-51a3-b8b5-cb8e5abb3a7f",
+      "name": "copilot-otel-metrics",
+      "repository": "https://github.com/microsoft/hve-core",
+      "previous_source": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/.github/skills/experimental/copilot-otel-metrics/SKILL.md",
+      "source": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/copilot-otel-metrics/SKILL.md",
+      "decision": "source_repaired",
+      "blob": "b2d402279d6845d0ca72d0b72d3255bfb66e46c7"
+    },
+    {
+      "id": "dd9da8b0-46ba-59a3-b749-c87a3ad8196c",
+      "name": "debrief-orchestrator",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/debrief-orchestrator/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "0e0e218e-3332-5901-acea-38f174ae4a3c",
+      "name": "deslop",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/deslop/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "41daed96-2ba9-524d-b6bf-1c4e4771e4f2",
+      "name": "develop-plugin",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/develop-plugin/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "7b93b99a-74f3-53e9-b8ae-935b7d601f08",
+      "name": "fix-ci",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/fix-ci/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "b1127a46-ffb1-57d3-aaf7-78fd1f51b510",
+      "name": "formalize",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/formalize/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "a7c65050-e9cb-5740-88dd-0dc6608cec3e",
+      "name": "frontend-design",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/frontend-design/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "dc5bc416-ae86-517d-9b98-88a2db7e76d3",
+      "name": "hono",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/hono/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "93d58d7f-7479-5e24-adea-562c15557870",
+      "name": "human-review",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/human-review/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "5e989de9-3847-5043-9e37-866a8cd64128",
+      "name": "incident-brief-summarizer",
+      "repository": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
+      "source": "https://github.com/IBM/oic-i-agentic-ai-tutorials/blob/8d1842ea0ec2ed5fe13a0d3832c77f34a5780664/incident-response-agent/skills/incident-brief-summarizer/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "e16fc226-e550-58d9-9b9b-2838e3e9eac0",
+      "name": "log-parser",
+      "repository": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
+      "source": "https://github.com/IBM/oic-i-agentic-ai-tutorials/blob/8d1842ea0ec2ed5fe13a0d3832c77f34a5780664/incident-response-agent/skills/log-parser/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "6bbe961e-7007-57b5-b7cf-e1ad295ad3e2",
+      "name": "mark-pr-ready",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/mark-pr-ready/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "1a83317a-9385-501e-8c52-1350a6ab7c86",
+      "name": "nat-agent-configuration",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-agent-configuration/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "e9dbc285-db54-533c-8adf-d016596daa87",
+      "name": "nat-evaluation",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-evaluation/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "4c942e75-1886-5f9f-9be4-ab5805dea763",
+      "name": "nat-installation",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-installation/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "1533b138-8150-5005-96b1-157c1043e5ee",
+      "name": "nat-mcp-and-serving",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-mcp-and-serving/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "d53f789b-29f1-55a9-aa06-7984b8d7f511",
+      "name": "nat-optimization",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-optimization/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "2b9c45f0-3760-51b3-976a-ee138adc17dd",
+      "name": "nat-path-checks",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-path-checks/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "7ee2af16-0340-5228-8ad7-dc1f3ce19a90",
+      "name": "nat-telemetry",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-telemetry/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "201c56bc-6819-51d2-a5a9-e5358da5e1fb",
+      "name": "nat-tools-and-functions",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-tools-and-functions/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "d22d0da0-eb3d-5afb-8d16-037b44d67698",
+      "name": "nat-user-rules",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-user-rules/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "81e0b7af-13ed-501a-b1d5-486fdc78aa1d",
+      "name": "nat-workflow-creation",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/nat-workflow-creation/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "007ccfa6-0bd1-5268-b2f1-c21efb03aa9c",
+      "name": "pr",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/pr/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "381da914-1c43-5ace-9b0d-ee782abf9146",
+      "name": "python-review-checklist",
+      "repository": "https://github.com/awslabs/cli-agent-orchestrator",
+      "previous_source": "https://github.com/awslabs/cli-agent-orchestrator/blob/2731179845f9bd332a22e72fa44cc55345561c99/examples/skills/python-review-checklist/SKILL.md",
+      "source": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/basics/skills/python-review-checklist/SKILL.md",
+      "decision": "source_repaired",
+      "blob": "0d3f5a6ccf3f954f2827a44464189f4fd67246f4"
+    },
+    {
+      "id": "3c268949-9b3d-565e-9bef-85cc3cfb4846",
+      "name": "repo-setup",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/repo-setup/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "cc3a29a3-5470-59e1-b442-d4cb121cacea",
+      "name": "resolve-issue",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/resolve-issue/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "26ecf284-ab7a-5181-99f7-d69800c4a834",
+      "name": "respond-to-comment",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/respond-to-comment/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "42c3e2be-306c-553b-a9d8-82a95237fd23",
+      "name": "review",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/review/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "41eab178-d467-5008-9ad3-334502f90226",
+      "name": "review-pr",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/review-pr/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "e24bef43-29bb-59e6-8c07-e544b32a8af8",
+      "name": "roadmap",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/roadmap/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "b656e6ec-dadb-5580-bda2-a24a1607182a",
+      "name": "setup",
+      "repository": "https://github.com/facebookresearch/autoform-bot",
+      "source": "https://github.com/facebookresearch/autoform-bot/blob/301bc6de82b9a8d438676d56ea6b17f4b3800a0b/skills/setup/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "6be1a0e8-7b4e-56f2-8c72-98f31f7cd22c",
+      "name": "shadcn",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/shadcn/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "6a416a6a-2c31-5ba2-8c0d-f9db3b2450dd",
+      "name": "skill-evolution",
+      "repository": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+      "source": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/8c2bdc81d8c996f9a1f0aa1c4a99cf388f8c1961/skills/skill-evolution/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "12cf490a-f420-5f95-b6cd-9fe2aac7d49f",
+      "name": "skill-with-hooks",
+      "repository": "https://github.com/microsoft/amplifier-module-tool-skills",
+      "source": "https://github.com/microsoft/amplifier-module-tool-skills/blob/8a097b3766c1bb81d60350774f768a6fe59e106f/examples/skill-with-hooks/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    },
+    {
+      "id": "5380e13b-9236-5836-81d9-1d7937fd282f",
+      "name": "vercel-react-best-practices",
+      "repository": "https://github.com/getsentry/outpost",
+      "source": "https://github.com/getsentry/outpost/blob/ffda259661a6453c7cf4bc460a6247445bbb20c0/.agents/skills/vercel-react-best-practices/SKILL.md",
+      "decision": "excluded",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion."
+    }
+  ]
+}

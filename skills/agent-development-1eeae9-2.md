@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-1.md) · [Next →](agent-development-1eeae9-3.md)
 
-913 listings · Page 2 of 5
+910 listings · Page 2 of 5
 
-- **ai-agent-context** — [Website](<https://github.com/awslabs/ai-skills/blob/ae9c42cbc429a35f90f75b6b71da5bca256eaefd/skills/agents/ai-agent-context/SKILL.md>) · [GitHub](<https://github.com/awslabs/ai-skills>) · **License: MIT-0** · **★ 3** (as of 2026-11-08) · **Amazon Web Services · Official source** — ai-agent-context is listed as an agent skill. Its catalogue topics include agent development.
 - **ai-agent-creator** — [Website](<https://github.com/microsoft/frontier-agentic-cobuild-rvas/blob/67f02228a76341cdabd7f95fcb81e900f36e6a7f/plugins/agentic-cobuild/skills/ai-agent-creator/SKILL.md>) · [GitHub](<https://github.com/microsoft/frontier-agentic-cobuild-rvas>) · **License: MIT** · **★ 7** (as of 2026-10-31) · **Microsoft · Official source** — ai-agent-creator is listed as an agent skill. Its catalogue topics include agent development.
 - **ai-factory-operations-agent-headless** — [Website](<https://github.com/NVIDIA/AI-Factory-Operations-Agent/blob/7cbca708bc536ff334316ad1011aa74455a95962/docs/skills/ai-factory-operations-agent-headless/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/AI-Factory-Operations-Agent>) · **License: Apache-2.0** · **★ 37** (as of 2026-11-08) · **NVIDIA · Official source** — ai-factory-operations-agent-headless is listed as an agent skill. Its catalogue topics include agent development.
 - **ai-glasses-webapp-webmcp** — [Website](<https://github.com/meta/meta-wearables-webapp/blob/2efe20bf6e4d84c4f7f4d650f7201460a2173d65/plugins/meta-wearables-webapp/skills/ai-glasses-webapp-webmcp/SKILL.md>) · [GitHub](<https://github.com/meta/meta-wearables-webapp>) · **License: BSD-3-Clause** · **★ 221** (as of 2026-10-31) · **Meta · Official source** — ai-glasses-webapp-webmcp is listed as an agent skill. Its catalogue topics include agent development.
@@ -206,5 +205,6 @@
 - **echennells/sparkbtcbot** — [Website](<https://github.com/echennells/sparkbtcbot>) · [GitHub](<https://github.com/echennells/sparkbtcbot>) · **License: MIT** · **★ 5** (as of 2026-11-08) — echennells/sparkbtcbot is listed as an agent-skill repository. Its catalogue topics include agent development, security and privacy, and monitoring and operations.
 - **edusouza/edusouza-plugins** — [Website](<https://github.com/edusouza/edusouza-plugins>) · [GitHub](<https://github.com/edusouza/edusouza-plugins>) · **License: MIT** · **★ 0** (as of 2026-11-08) — edusouza/edusouza-plugins is listed as an agent-skill repository. Its catalogue topics include agent development, monitoring and operations, and deployment and cloud operations.
 - **EERamos/drive-shared-projects** — [Website](<https://github.com/eeramos/drive-shared-projects>) · [GitHub](<https://github.com/eeramos/drive-shared-projects>) · **License: MIT** · **★ 0** (as of 2026-11-08) — EERamos/drive-shared-projects is listed as an agent-skill repository. Its catalogue topics include agent development.
+- **EESIZ/APM** — [Website](<https://github.com/eesiz/apm>) · [GitHub](<https://github.com/eesiz/apm>) · **License: MIT** · **★ 0** (as of 2026-11-08) — EESIZ/APM is listed as an agent-skill repository. Its catalogue topics include agent development and software engineering.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-1.md) · [Next →](agent-development-1eeae9-3.md)

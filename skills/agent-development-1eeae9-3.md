@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-2.md) · [Next →](agent-development-1eeae9-4.md)
 
-913 listings · Page 3 of 5
+910 listings · Page 3 of 5
 
-- **EESIZ/APM** — [Website](<https://github.com/eesiz/apm>) · [GitHub](<https://github.com/eesiz/apm>) · **License: MIT** · **★ 0** (as of 2026-11-08) — EESIZ/APM is listed as an agent-skill repository. Its catalogue topics include agent development and software engineering.
 - **efficient-dispatch** — [Website](<https://github.com/necmttn/ax>) · [GitHub](<https://github.com/necmttn/ax>) · **License: AGPL-3.0-only** · Stars: not recorded — efficient-dispatch is listed as an agent skill. Its catalogue topics include agent development.
 - **eks-mcp-server** — [Website](<https://github.com/aws-samples/sample-apex-skills/blob/a7f63459849c01af6df38bcf5d7ab696833f17be/skills/eks-mcp-server/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-apex-skills>) · **License: MIT-0** · **★ 93** (as of 2026-11-08) · **Amazon Web Services · Official source** — eks-mcp-server is listed as an agent skill. Its catalogue topics include agent development.
 - **emircbngl/claude-skills** — [Website](<https://github.com/emircbngl/claude-skills>) · [GitHub](<https://github.com/emircbngl/claude-skills>) · **License: MIT** · **★ 0** (as of 2026-11-08) — emircbngl/claude-skills is listed as an agent-skill repository. Its catalogue topics include agent development, document and knowledge workflows, and marketing and outreach.
@@ -206,5 +205,6 @@
 - **mcp-sdk-tier-audit** — [Website](<https://github.com/modelcontextprotocol/conformance/blob/c37eec888e1c6ff140af79987a40008548b7cc5f/.claude/skills/mcp-sdk-tier-audit/SKILL.md>) · [GitHub](<https://github.com/modelcontextprotocol/conformance>) · **License: Apache-2.0** · **★ 139** (as of 2026-10-31) · **Model Context Protocol · Official source** — mcp-sdk-tier-audit is listed as an agent skill. Its catalogue topics include agent development and MCP tool integration.
 - **mcp-security-audit** — [Website](<https://github.com/github/awesome-copilot/blob/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/mcp-security-audit/SKILL.md>) · [GitHub](<https://github.com/github/awesome-copilot>) · **License: MIT** · **★ 40,913** (as of 2026-11-08) · **GitHub · Official source** — mcp-security-audit is listed as an agent skill. Its catalogue topics include agent development.
 - **mcp-server-yaml-creator** — [Website](<https://github.com/docker/claude-plugins/blob/278e8ebe3d46e17b771323ea6a6f281bded10e08/plugins/beta-mcp-skills/skills/mcp-server-yaml-creator/SKILL.md>) · [GitHub](<https://github.com/docker/claude-plugins>) · **License: MIT** · **★ 18** (as of 2026-11-08) · **Docker · Official source** — mcp-server-yaml-creator is listed as an agent skill. Its catalogue topics include agent development.
+- **mcp-tool-invoker** — [Website](<https://github.com/aws-samples/sample-fsi-reference-architecture-jp/blob/39da8386b5b007cd4a9680c0194e15950f0b5dae/skills/mcp-tool-invoker/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-fsi-reference-architecture-jp>) · **License: MIT-0** · **★ 16** (as of 2026-11-08) · **Amazon Web Services · Official source** — mcp-tool-invoker is listed as an agent skill. Its catalogue topics include agent development.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-2.md) · [Next →](agent-development-1eeae9-4.md)

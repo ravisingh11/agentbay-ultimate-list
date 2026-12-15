@@ -28819,7 +28819,8 @@
     {
       "id": "5d78da4a-edfb-5439-afe5-2ba229c3f450",
       "fields": {
-        "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution."
+        "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
+        "website_url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/caveman/SKILL.md"
       },
       "evidence": [
         {
@@ -28831,6 +28832,11 @@
           "url": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/LICENSE",
           "checked_at": "2026-11-22",
           "note": "Read hash-verified public Git blob 7bd95a91b6c6fb9db499b17d1380351180b94aa8. Licence/scope decision is recorded in data/catalogue-license-review-2026-11-22.json."
+        },
+        {
+          "url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/caveman/SKILL.md",
+          "checked_at": "2026-12-14",
+          "note": "Instruction Git blob is unchanged at the current publisher path; applicable repository terms reviewed. Earlier licence restrictions remain."
         }
       ]
     },
@@ -33329,7 +33335,8 @@
     {
       "id": "bf79c08d-4738-51a3-b8b5-cb8e5abb3a7f",
       "fields": {
-        "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution."
+        "license_scope": "Specific instruction/source terms; preserve the linked licence conditions, notices and attribution.",
+        "website_url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/copilot-otel-metrics/SKILL.md"
       },
       "evidence": [
         {
@@ -33341,6 +33348,11 @@
           "url": "https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/LICENSE",
           "checked_at": "2026-11-22",
           "note": "Read hash-verified public Git blob 7bd95a91b6c6fb9db499b17d1380351180b94aa8. Licence/scope decision is recorded in data/catalogue-license-review-2026-11-22.json."
+        },
+        {
+          "url": "https://github.com/microsoft/hve-core/blob/388c482e0e7eb8c4a24e667d3f56e2e7103d3d62/.github/plugins/experimentation/skills/experimental/copilot-otel-metrics/SKILL.md",
+          "checked_at": "2026-12-14",
+          "note": "Instruction Git blob is unchanged at the current publisher path; applicable repository terms reviewed. Earlier licence restrictions remain."
         }
       ]
     },
@@ -104710,6 +104722,32 @@
           "note": "Read hash-verified public Git blob 2f244ac814036ecd9ba9f69782e89ce6b1dca9eb. Licence/scope decision is recorded in data/catalogue-license-review-2026-11-22.json."
         }
       ]
+    },
+    {
+      "id": "662c1975-8e54-5e13-81a4-144d7252a0e4",
+      "fields": {
+        "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/showcases/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/showcases/aidlc-portfolio/skills/aidlc-portfolio/SKILL.md",
+          "checked_at": "2026-12-14",
+          "note": "Instruction Git blob is unchanged at the current publisher path; applicable repository terms reviewed. Earlier licence restrictions remain."
+        }
+      ]
+    },
+    {
+      "id": "381da914-1c43-5ace-9b0d-ee782abf9146",
+      "fields": {
+        "website_url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/basics/skills/python-review-checklist/SKILL.md"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/awslabs/cli-agent-orchestrator/blob/4cb06f8be374ca1216141ee09361deaa50af33d6/examples/basics/skills/python-review-checklist/SKILL.md",
+          "checked_at": "2026-12-14",
+          "note": "Instruction Git blob is unchanged at the current publisher path; applicable repository terms reviewed. Earlier licence restrictions remain."
+        }
+      ]
     }
   ],
   "exclusions": [
@@ -141392,6 +141430,402 @@
           "url": "https://github.com/ravisingh11/binomial/blob/d225c6a23b88abb578103cb8e118438277a539a4/skills/binomial-release-readiness/SKILL.md",
           "checked_at": "2026-12-07",
           "note": "Retained release-readiness workflow; consolidation of platform-specific checklists is still required, not claimed complete."
+        }
+      ]
+    },
+    {
+      "id": "ac2e0b4e-1f32-5771-91e2-2648e7bea591",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "b0f3ba69-9bd9-586b-8c1e-e2c1fc60f964",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "07c91230-2b5e-5aeb-938a-c80a6a882be4",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "dd9da8b0-46ba-59a3-b749-c87a3ad8196c",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "0e0e218e-3332-5901-acea-38f174ae4a3c",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "41daed96-2ba9-524d-b6bf-1c4e4771e4f2",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "7b93b99a-74f3-53e9-b8ae-935b7d601f08",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "b1127a46-ffb1-57d3-aaf7-78fd1f51b510",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "a7c65050-e9cb-5740-88dd-0dc6608cec3e",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "dc5bc416-ae86-517d-9b98-88a2db7e76d3",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "93d58d7f-7479-5e24-adea-562c15557870",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "5e989de9-3847-5043-9e37-866a8cd64128",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "e16fc226-e550-58d9-9b9b-2838e3e9eac0",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/IBM/oic-i-agentic-ai-tutorials",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "6bbe961e-7007-57b5-b7cf-e1ad295ad3e2",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "1a83317a-9385-501e-8c52-1350a6ab7c86",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "e9dbc285-db54-533c-8adf-d016596daa87",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "4c942e75-1886-5f9f-9be4-ab5805dea763",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "1533b138-8150-5005-96b1-157c1043e5ee",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "d53f789b-29f1-55a9-aa06-7984b8d7f511",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "2b9c45f0-3760-51b3-976a-ee138adc17dd",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "7ee2af16-0340-5228-8ad7-dc1f3ce19a90",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "201c56bc-6819-51d2-a5a9-e5358da5e1fb",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "d22d0da0-eb3d-5afb-8d16-037b44d67698",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "81e0b7af-13ed-501a-b1d5-486fdc78aa1d",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "007ccfa6-0bd1-5268-b2f1-c21efb03aa9c",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "3c268949-9b3d-565e-9bef-85cc3cfb4846",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "cc3a29a3-5470-59e1-b442-d4cb121cacea",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "26ecf284-ab7a-5181-99f7-d69800c4a834",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "42c3e2be-306c-553b-a9d8-82a95237fd23",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "41eab178-d467-5008-9ad3-334502f90226",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "e24bef43-29bb-59e6-8c07-e544b32a8af8",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "b656e6ec-dadb-5580-bda2-a24a1607182a",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/facebookresearch/autoform-bot",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "6be1a0e8-7b4e-56f2-8c72-98f31f7cd22c",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "6a416a6a-2c31-5ba2-8c0d-f9db3b2450dd",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "12cf490a-f420-5f95-b6cd-9fe2aac7d49f",
+      "reason": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/amplifier-module-tool-skills",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository returned HTTP 404. No deletion or deprecation is inferred. Verified independently of the earlier watch; existing warning and source history retained."
+        }
+      ]
+    },
+    {
+      "id": "5380e13b-9236-5836-81d9-1d7937fd282f",
+      "reason": "Publisher repository is archived. Excluded from active individual-skill installation pending source review; this does not assert permanent deletion.",
+      "evidence": [
+        {
+          "url": "https://github.com/getsentry/outpost",
+          "checked_at": "2026-12-14",
+          "note": "Publisher repository is archived. Verified independently of the earlier watch; existing warning and source history retained."
         }
       ]
     }

@@ -4,11 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](agent-development-1eeae9-4.md)
 
-913 listings · Page 5 of 5
+910 listings · Page 5 of 5
 
-- **Smiley73/tagteam** — [Website](<https://github.com/smiley73/tagteam>) · [GitHub](<https://github.com/smiley73/tagteam>) · **License: MIT** · Stars: not recorded — Smiley73/tagteam is listed as an agent-skill repository. Its catalogue topics include agent development, software engineering, and workflow automation.
-- **smixs/skill-conductor** — [Website](<https://github.com/smixs/skill-conductor>) · [GitHub](<https://github.com/smixs/skill-conductor>) · **License: MIT** · Stars: not recorded — smixs/skill-conductor is listed as an agent-skill repository. Its catalogue topics include agent development.
-- **smshahbaj/crucible** — [Website](<https://github.com/smshahbaj/crucible>) · [GitHub](<https://github.com/smshahbaj/crucible>) · **License: MIT** · Stars: not recorded — smshahbaj/crucible is listed as an agent-skill repository. Its catalogue topics include agent development and data analysis.
 - **snowflake-mcp-setup** — [Website](<https://github.com/snowflakedb/snowflake-cursor-plugin/blob/6416df549ce59501e10828b967667e1cdfcccce8/skills/snowflake-mcp-setup/SKILL.md>) · [GitHub](<https://github.com/snowflakedb/snowflake-cursor-plugin>) · **License: Apache-2.0** · **★ 11** (as of 2026-10-31) · **Snowflake · Official source** — snowflake-mcp-setup is listed as an agent skill. Its catalogue topics include agent development.
 - **soden46/syarif-laravel-ai-skills** — [Website](<https://github.com/soden46/syarif-laravel-ai-skills>) · [GitHub](<https://github.com/soden46/syarif-laravel-ai-skills>) · **License: MIT** · Stars: not recorded — soden46/syarif-laravel-ai-skills is listed as an agent-skill repository. Its catalogue topics include agent development, software engineering, and document and knowledge workflows.
 - **Softtor/nestjs-hexagonal** — [Website](<https://github.com/softtor/nestjs-hexagonal>) · [GitHub](<https://github.com/softtor/nestjs-hexagonal>) · **License: MIT** · Stars: not recorded — Softtor/nestjs-hexagonal is listed as an agent-skill repository. Its catalogue topics include agent development, document and knowledge workflows, and monitoring and operations.
