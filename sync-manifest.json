@@ -46,7 +46,7 @@
       "sha256": "aeac81a5a51df5adee5c9d0517d11610e26557fec2be15be7c79c12c3a0c4d9c"
     },
     "data/preferred-providers.json": {
-      "sha256": "3d48316d31eebd0ff838906f7042d02606994ca2af9356eb95585bf245a60e50"
+      "sha256": "bab64a3d07511a73b6fd144031b8173bc816ac4226e9cb2e2d4ea3f575322723"
     },
     "data/disabled-skills.json": {
       "sha256": "10d04d0873ce1d6dece16d4c5aa3222335f10b024061f98cd965342cb6d514ef"
@@ -249,16 +249,16 @@
       "bytes": 10279
     },
     "catalog.csv": {
-      "sha256": "a70f2e2d5a4ac61ac480ab1da7d7c5c9b050da77dcaef0f66f0b2d4a6a679093",
-      "bytes": 14313639
+      "sha256": "b154a287c809c060885933cb4e6963479c61e0477e561e8bb9a09baf5d2a89fc",
+      "bytes": 14313607
     },
     "catalog.json": {
-      "sha256": "b851ccf3c67b96775e47892daf8184b4a74c8b3d7791dc2960a257d14fafe233",
-      "bytes": 23819132
+      "sha256": "2831a041c8f5ad7055b1dcd6beb2aa5367c448c2cb2e94076c7497d38da05dd0",
+      "bytes": 23819100
     },
     "docs/providers.md": {
-      "sha256": "7fcbc97e7f97550bea004f9fef486c270e9a9ec61750fe5c45a3bf5c6c4e0489",
-      "bytes": 2569
+      "sha256": "87eebadf1145b3d420d2dbc3eeb7105a07417d647059e5be5925abfe66b1c247",
+      "bytes": 2568
     },
     "projects/README.md": {
       "sha256": "d0904e6bb129a47aa9450250a459c343cae124c13a7d5ddc38a9adf71a7cc37a",
@@ -417,12 +417,12 @@
       "bytes": 7400
     },
     "skills/catalog.csv": {
-      "sha256": "45726e24b0faae7c34a8e222356bb5784febcc7b8f22e4ea00b2d2fdcacf3390",
-      "bytes": 14108638
+      "sha256": "37d787c7157e4c8e08bc2cf2112985011b419db6318f4206afd5f88a3d5191c9",
+      "bytes": 14108606
     },
     "skills/catalog.json": {
-      "sha256": "1504fe87d67839dab0b7d994077a33c7ab7ff930479194979fb9300076b56b92",
-      "bytes": 23475047
+      "sha256": "3eee1538889f3119a3b2594731b14e61994280277835861dd5f913f18da82fb8",
+      "bytes": 23475015
     },
     "skills/content-creation-b3b99b.md": {
       "sha256": "64fb3d8cf87fd679cc4e581a21d64ffe074f50be2854b5fca4d822099b105e5d",
@@ -493,8 +493,8 @@
       "bytes": 189546
     },
     "skills/documents-and-knowledge-09e32e-1.md": {
-      "sha256": "c74a9b64a7065f96ec541a2cf47f47d7fe36128596f75d1d1fb1adc3e3cdbcb4",
-      "bytes": 75276
+      "sha256": "86b6096649b12847369532284883e77e44dc04d1dc55b607434a90c918776ac6",
+      "bytes": 75273
     },
     "skills/documents-and-knowledge-09e32e-2.md": {
       "sha256": "6e6e3472af9a6f524644e8d11e34f40a8cb63f2df29f18c47a4edeab5306c271",
@@ -561,8 +561,8 @@
       "bytes": 6491
     },
     "skills/monitoring-and-operations-6596e7.md": {
-      "sha256": "de71120ac8f73e3ed391e006cc6c64ea8e72dbbc2a3a1b2e1143f21e5798875b",
-      "bytes": 42551
+      "sha256": "d955e51fc88012c4dd6cc199220d28c1199eff0e84b6cb71fd6b733f681cfc9a",
+      "bytes": 42550
     },
     "skills/n8n-automation-515747.md": {
       "sha256": "1dc89055566fa8d3862ac168c2bdae7612e9cb80ba9b15cf8b13971f843b182c",
@@ -637,8 +637,8 @@
       "bytes": 9253
     },
     "skills/security-and-privacy-65f61c-1.md": {
-      "sha256": "bed296fcfd32c221750d383316ae49b2d4ae3113c7450f0fbd4b09577a17a217",
-      "bytes": 73110
+      "sha256": "a5f6ee27f8372228f2fa4e538cb41c1aae66b7d952a88d0a3ef1b400cb81336c",
+      "bytes": 73103
     },
     "skills/security-and-privacy-65f61c-2.md": {
       "sha256": "d709068a1d60386086ce3d4b8eb42528c33fce5194eb06c69b9b8a6f42805eea",
@@ -861,16 +861,16 @@
       "bytes": 91365
     },
     "skills/software-development-e36077-8.md": {
-      "sha256": "380604eb2b1ac9a99c51afbc0eb2871e13bbb1a3dbff56a1da945707aebb038c",
-      "bytes": 85940
+      "sha256": "5b4b1da8f61339250067fd0f76b32717e85e8e7a279c8d5c543bdae0f61b6e23",
+      "bytes": 85923
     },
     "skills/software-development-e36077-9.md": {
       "sha256": "54522d54203ac6cd3abf545e8a08e225f8356b700a14467a3d7855016937d954",
       "bytes": 87175
     },
     "skills/software-testing-a19c6d.md": {
-      "sha256": "306d2646b3aa6b6937011e10e248baad4ab1214cc72b35415454885c4f372434",
-      "bytes": 10476
+      "sha256": "dd2aeec5ec9c5a70dfdbac35c9a0cc7329d80e9b89088c2583b741987393db69",
+      "bytes": 10472
     },
     "skills/specialized-domains-c5db52.md": {
       "sha256": "2f78968c2f6acc68d8ac3217bcf9604381e2ce2c39073d3afe45ef61ab285a84",

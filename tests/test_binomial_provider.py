@@ -5,12 +5,12 @@ def load(name,path):
 catalog=load('binomial_catalog','scripts/catalog.py');finder=load('binomial_finder','scripts/finder_candidates.py')
 class BinomialProviderTests(unittest.TestCase):
  def test_exact_repository_attribution_preserves_other_projects(self):
-  self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial'),'Binomial')
+  self.assertEqual(catalog.preferred_provider('https://github.com/RaviSingh11/Binomial'),'Elevate')
   for repo in ['ravisingh11/agentbay-ultimate-list','ravisingh11/binomial-fork','someone/binomial']:
-   self.assertNotEqual(catalog.preferred_provider('https://github.com/'+repo),'Binomial')
+   self.assertNotEqual(catalog.preferred_provider('https://github.com/'+repo),'Elevate')
   self.assertEqual(catalog.preferred_provider('https://github.com/microsoft/autogen'),'Microsoft')
  def test_registry_rejects_unsafe_empty_and_duplicate_scopes(self):
-  provider=next(p for p in catalog.PREFERRED_PROVIDERS['providers']if p['name']=='Binomial')
+  provider=next(p for p in catalog.PREFERRED_PROVIDERS['providers']if p['name']=='Elevate')
   catalog.validate_policy({'providers':[provider]})
   for repos in [[],['ravisingh11/*'],['RaviSingh11/binomial'],['https://github.com/ravisingh11/binomial'],['ravisingh11/binomial']*2,'ravisingh11/binomial']:
    with self.subTest(repos=repos),self.assertRaises(ValueError):catalog.validate_policy({'providers':[{**provider,'github_repositories':repos}]})
@@ -43,7 +43,7 @@ class BinomialProviderTests(unittest.TestCase):
   paths={f['path'] for f in review['tree']}
   for r in rows:
    self.assertIn('skills/'+r['name']+'/LICENSE',paths)
-   self.assertEqual(r['preferred_provider'],'Binomial');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
+   self.assertEqual(r['preferred_provider'],'Elevate');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
 if __name__=='__main__':unittest.main()
 
 class BinomialQualityExclusionTests(unittest.TestCase):
