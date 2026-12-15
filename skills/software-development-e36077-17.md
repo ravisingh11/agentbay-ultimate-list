@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-16.md) · [Next →](software-development-e36077-18.md)
 
-10,627 listings · Page 17 of 54
+10,628 listings · Page 17 of 54
 
 - **diagnose-slow-query** — [Website](<https://github.com/microsoft/microsoft-sql/blob/eeb1c6867c2d128763516a1aad41671c593cc189/plugins/microsoft-sql-vscode/skills/diagnose-slow-query/SKILL.md>) · [GitHub](<https://github.com/microsoft/microsoft-sql>) · **License: MIT** · **★ 35** (as of 2026-10-31) · **Microsoft · Official source** — diagnose-slow-query is listed as an agent skill. Its catalogue topics include software engineering.
 - **diagnose-why-work-stopped** — [Website](<https://github.com/microsoft/amplifier-app-paperclip/blob/d1d0e5a045f856af95eb693add053cc329774806/skills/diagnose-why-work-stopped/SKILL.md>) · [GitHub](<https://github.com/microsoft/amplifier-app-paperclip>) · **License: MIT** · **★ 1** (as of 2026-10-31) · **Microsoft · Official source** — diagnose-why-work-stopped is listed as an agent skill. Its catalogue topics include software engineering.

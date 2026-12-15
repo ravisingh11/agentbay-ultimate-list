@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-35.md) · [Next →](software-development-e36077-37.md)
 
-10,627 listings · Page 36 of 54
+10,628 listings · Page 36 of 54
 
 - **platform-detection** — [Website](<https://github.com/microsoft/testfx/blob/4cf242d0e6726176ed292c4ae470fa6af5fc2fc7/.agents/skills/platform-detection/SKILL.md>) · [GitHub](<https://github.com/microsoft/testfx>) · **License: MIT** · **★ 1,056** (as of 2026-10-31) · **Microsoft · Official source** — platform-detection is listed as an agent skill. Its catalogue topics include software engineering.
 - **platform-specs** — [Website](<https://github.com/GoogleCloudPlatform/cloud-solutions/blob/cd8b273205f394317b3d0cdcdb4d4df730c4e888/projects/ai/gen-media/marketing-agent/ge_marketing_agent/lj_marketing_agent/lj_marketing_agent/skills/platform-specs/SKILL.md>) · [GitHub](<https://github.com/GoogleCloudPlatform/cloud-solutions>) · **License: Apache-2.0** · **★ 139** (as of 2026-11-08) · **Google · Official source** — platform-specs is listed as an agent skill. Its catalogue topics include software engineering.

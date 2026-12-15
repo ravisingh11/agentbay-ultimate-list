@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-30.md) · [Next →](software-development-e36077-32.md)
 
-10,627 listings · Page 31 of 54
+10,628 listings · Page 31 of 54
 
 - **migrating-azure-functions-startup** — [Website](<https://github.com/microsoft/upgrade-agent-plugins/blob/a19991e3e03a0aeac0513dc31ecf1e49580f29ac/plugins/upgrade-agent/upgrade/dotnet/skills/lazy/cloud/migrating-azure-functions-startup/SKILL.md>) · [GitHub](<https://github.com/microsoft/upgrade-agent-plugins>) · **License: LicenseRef-Microsoft-Copilot-Modernization-Preview** · **★ 44** (as of 2026-10-31) · **Microsoft · Official source** — migrating-azure-functions-startup is listed as an agent skill. Its catalogue topics include software engineering.
 - **migrating-azure-functions-to-v2** — [Website](<https://github.com/microsoft/upgrade-agent-plugins/blob/a19991e3e03a0aeac0513dc31ecf1e49580f29ac/plugins/upgrade-agent/upgrade/dotnet/skills/lazy/cloud/migrating-azure-functions-to-v2/SKILL.md>) · [GitHub](<https://github.com/microsoft/upgrade-agent-plugins>) · **License: LicenseRef-Microsoft-Copilot-Modernization-Preview** · **★ 44** (as of 2026-10-31) · **Microsoft · Official source** — migrating-azure-functions-to-v2 is listed as an agent skill. Its catalogue topics include software engineering.

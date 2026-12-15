@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-22.md) · [Next →](software-development-e36077-24.md)
 
-10,627 listings · Page 23 of 54
+10,628 listings · Page 23 of 54
 
 - **git-merge** — [Website](<https://github.com/aws-samples/sample-aidlc-toolset-with-subagents-and-custom-skills/blob/a719ed702843047e95e5ed8e395b805f84bf01a1/.kiro/skills/git-merge/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-aidlc-toolset-with-subagents-and-custom-skills>) · **License: MIT-0** · **★ 3** (as of 2026-11-08) · **Amazon Web Services · Official source** — git-merge is listed as an agent skill. Its catalogue topics include software engineering.
 - **git-merge** — [Website](<https://github.com/microsoft/hve-core/blob/d95e61ac6f7b1572a656c5b3ebc251545fa0ef5a/.github/skills/hve-core/git-merge/SKILL.md>) · [GitHub](<https://github.com/microsoft/hve-core>) · **License: MIT** · **★ 1,587** (as of 2026-10-31) · **Microsoft · Official source** — git-merge is listed as an agent skill. Its catalogue topics include software engineering.

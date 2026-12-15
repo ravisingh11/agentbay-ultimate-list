@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-34.md) · [Next →](software-development-e36077-36.md)
 
-10,627 listings · Page 35 of 54
+10,628 listings · Page 35 of 54
 
 - **pagerduty-incident-update** — [Website](<https://github.com/microsoft/sre-agent/blob/f3dccc6bae8c932ff4f21e6d4117e14285da4db3/labs/zava-learning/sre-config/agent-config/skills/pagerduty-incident-update/SKILL.md>) · [GitHub](<https://github.com/microsoft/sre-agent>) · **License: MIT** · **★ 183** (as of 2026-10-31) · **Microsoft · Official source** — pagerduty-incident-update is listed as an agent skill. Its catalogue topics include software engineering.
 - **pagewellai/pagewell** — [Website](<https://github.com/pagewellai/pagewell>) · [GitHub](<https://github.com/pagewellai/pagewell>) · **License: Apache-2.0** · Stars: not recorded — pagewellai/pagewell is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.

@@ -94,6 +94,14 @@
       "homepage_url": "https://www.databricks.com/"
     },
     {
+      "name": "Datadog",
+      "github_owners": [],
+      "github_repositories": [
+        "datadog-labs/agent-skills"
+      ],
+      "homepage_url": "https://www.datadoghq.com/"
+    },
+    {
       "name": "Docker",
       "github_owners": [
         "docker"
@@ -151,6 +159,14 @@
       "homepage_url": "https://www.google.com/"
     },
     {
+      "name": "Grafana Labs",
+      "github_owners": [],
+      "github_repositories": [
+        "grafana/skills"
+      ],
+      "homepage_url": "https://grafana.com/"
+    },
+    {
       "name": "HashiCorp",
       "github_owners": [
         "hashicorp"
@@ -186,6 +202,14 @@
         "jetbrains-research"
       ],
       "homepage_url": "https://www.jetbrains.com/"
+    },
+    {
+      "name": "LangChain",
+      "github_owners": [],
+      "github_repositories": [
+        "langchain-ai/langchain-skills"
+      ],
+      "homepage_url": "https://www.langchain.com/"
     },
     {
       "name": "Meta",
@@ -229,6 +253,14 @@
       "homepage_url": "https://neon.com/"
     },
     {
+      "name": "Netlify",
+      "github_owners": [],
+      "github_repositories": [
+        "netlify/context-and-tools"
+      ],
+      "homepage_url": "https://www.netlify.com/"
+    },
+    {
       "name": "NVIDIA",
       "github_owners": [
         "nvidia",
@@ -243,6 +275,22 @@
         "openai"
       ],
       "homepage_url": "https://openai.com/"
+    },
+    {
+      "name": "Prisma",
+      "github_owners": [],
+      "github_repositories": [
+        "prisma/skills"
+      ],
+      "homepage_url": "https://www.prisma.io/"
+    },
+    {
+      "name": "Pulumi",
+      "github_owners": [],
+      "github_repositories": [
+        "pulumi/agent-skills"
+      ],
+      "homepage_url": "https://www.pulumi.com/"
     },
     {
       "name": "Qwen",

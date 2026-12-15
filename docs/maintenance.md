@@ -393,3 +393,14 @@ warnings. A source outage does not establish deprecation or grant new permission
 Verified moves retain the instruction blob; only their current source URLs change.
 Publisher code was not executed. Curation exclusions keep unavailable entries out
 of future imports and skill downloads until a new source review approves them.
+
+## December 15 preferred-provider additions
+
+The [source review](../data/provider-expansion-review-2026-12-15.json) records
+30 skills from Datadog, Grafana Labs, LangChain, Netlify, Prisma and Pulumi.
+The registry grants official attribution to each reviewed repository. The
+catalogue adds 25 individual listings and pins five existing Prisma listings
+to their verified instruction files while preserving their IDs. The review
+records publisher documentation, exact Git revisions and blobs, and the
+license files at those revisions. The publisher instructions were inspected
+as source. Website enrollment uses the approved registry and its own release.

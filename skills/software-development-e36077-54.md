@@ -4,8 +4,9 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-53.md)
 
-10,627 listings · Page 54 of 54
+10,628 listings · Page 54 of 54
 
+- **zcc-inbox** — [Website](<https://github.com/salesforce/zana/blob/f4d2bc45c7c882d8fc968f00b5f301418a1f7ed7/apps/server/src/plugins/builtin-skills/zcc-inbox/SKILL.md>) · [GitHub](<https://github.com/salesforce/zana>) · **License: MIT** · **★ 42** (as of 2026-10-31) · **Salesforce · Official source** — zcc-inbox is listed as an agent skill. Its catalogue topics include software engineering.
 - **zcc-plugin-authoring** — [Website](<https://github.com/salesforce/zana/blob/f4d2bc45c7c882d8fc968f00b5f301418a1f7ed7/apps/server/src/plugins/builtin-skills/zcc-plugin-authoring/SKILL.md>) · [GitHub](<https://github.com/salesforce/zana>) · **License: MIT** · **★ 42** (as of 2026-10-31) · **Salesforce · Official source** — zcc-plugin-authoring is listed as an agent skill. Its catalogue topics include software engineering.
 - **zcc-preview** — [Website](<https://github.com/salesforce/zana/blob/f4d2bc45c7c882d8fc968f00b5f301418a1f7ed7/apps/server/src/plugins/builtin-skills/zcc-preview/SKILL.md>) · [GitHub](<https://github.com/salesforce/zana>) · **License: MIT** · **★ 42** (as of 2026-10-31) · **Salesforce · Official source** — zcc-preview is listed as an agent skill. Its catalogue topics include software engineering.
 - **zcc-terminal** — [Website](<https://github.com/salesforce/zana/blob/f4d2bc45c7c882d8fc968f00b5f301418a1f7ed7/apps/server/src/plugins/builtin-skills/zcc-terminal/SKILL.md>) · [GitHub](<https://github.com/salesforce/zana>) · **License: MIT** · **★ 42** (as of 2026-10-31) · **Salesforce · Official source** — zcc-terminal is listed as an agent skill. Its catalogue topics include software engineering.

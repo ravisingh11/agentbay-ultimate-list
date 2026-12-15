@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md)
 
-28 listings · Page 1 of 1
+29 listings · Page 1 of 1
 
 - **antfu/skills** — [Website](<https://github.com/antfu/skills>) · [GitHub](<https://github.com/antfu/skills>) · **License: MIT** · **★ 6,051** (as of 2026-11-08) — antfu/skills is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
 - **brycewang-stanford/AER-Skills** — [Website](<https://github.com/brycewang-stanford/aer-skills>) · [GitHub](<https://github.com/brycewang-stanford/aer-skills>) · **License: MIT** · **★ 62** (as of 2026-11-08) — brycewang-stanford/AER-Skills is listed as an agent-skill repository. Its catalogue topics include software engineering.
@@ -30,6 +30,7 @@
 - **testmu-ai/codeception-skill** — [Website](<https://github.com/lambdatest/agent-skills/tree/main/codeception-skill>) · [GitHub](<https://github.com/lambdatest/agent-skills>) · **License: MIT** · **★ 391** (as of 2026-11-08) — testmu-ai/codeception-skill is listed as an agent skill. Its catalogue topics include software engineering.
 - **testmu-ai/phpunit-skill** — [Website](<https://github.com/lambdatest/agent-skills/tree/main/phpunit-skill>) · [GitHub](<https://github.com/lambdatest/agent-skills>) · **License: MIT** · **★ 391** (as of 2026-11-08) — testmu-ai/phpunit-skill is listed as an agent skill. Its catalogue topics include software engineering.
 - **tjdwls101010/Ultra-Fetch** — [Website](<https://github.com/tjdwls101010/ultra-fetch>) · [GitHub](<https://github.com/tjdwls101010/ultra-fetch>) · **License: MIT** · Stars: not recorded — tjdwls101010/Ultra-Fetch is listed as an agent-skill repository. Its catalogue topics include software engineering and document and knowledge workflows.
+- **triage-flaky-test** — [Website](<https://github.com/datadog-labs/agent-skills/blob/cbb25272efcf36744df943f8136ac472a9f93ae9/dd-software-delivery/triage-flaky-test/SKILL.md>) · [GitHub](<https://github.com/datadog-labs/agent-skills>) · **License: MIT** · **★ 189** (as of 2026-12-15) · **Datadog · Official source** — triage-flaky-test is listed as an agent skill. Its catalogue topics include software engineering.
 - **vivekkrishna/agentic-validation-skills** — [Website](<https://github.com/vivekkrishna/agentic-validation-skills>) · [GitHub](<https://github.com/vivekkrishna/agentic-validation-skills>) · **License: Apache-2.0** · Stars: not recorded — vivekkrishna/agentic-validation-skills is listed as an agent-skill repository. Its catalogue topics include software engineering, monitoring and operations, and workflow…
 - **writing-unit-tests** — [Website](<https://github.com/riekelt/principal-engineer>) · [GitHub](<https://github.com/riekelt/principal-engineer>) · **License: MIT** · Stars: not recorded — writing-unit-tests is listed as an agent skill. Its catalogue topics include software engineering.
 - **wrocpp/claude-marketplace** — [Website](<https://github.com/wrocpp/claude-marketplace>) · [GitHub](<https://github.com/wrocpp/claude-marketplace>) · **License: MIT** · Stars: not recorded — wrocpp/claude-marketplace is listed as an agent-skill repository. Its catalogue topics include software engineering.

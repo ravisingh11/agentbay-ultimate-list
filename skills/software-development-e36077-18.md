@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-17.md) · [Next →](software-development-e36077-19.md)
 
-10,627 listings · Page 18 of 54
+10,628 listings · Page 18 of 54
 
 - **dsc-resource-authoring** — [Website](<https://github.com/microsoft/WindowsDeveloperConfig/blob/fb564611cfe461c6ec83ddd33f9844f11570a321/.github/skills/dsc-resource-authoring/SKILL.md>) · [GitHub](<https://github.com/microsoft/WindowsDeveloperConfig>) · **License: MIT** · **★ 3,249** (as of 2026-10-31) · **Microsoft · Official source** — dsc-resource-authoring is listed as an agent skill. Its catalogue topics include software engineering.
 - **dsight-query** — [Website](<https://github.com/NVIDIA/srt-slurm/blob/5696a54e740a6a1313056b3779a993c99a5c0e5e/.agents/skills/dsight-query/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/srt-slurm>) · **License: LicenseRef-Publisher-Modified-Apache-2.0-39d21a1196** · **★ 95** (as of 2026-11-08) · **NVIDIA · Official source** — dsight-query is listed as an agent skill. Its catalogue topics include software engineering.

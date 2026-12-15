@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-11.md) · [Next →](software-development-e36077-13.md)
 
-10,627 listings · Page 12 of 54
+10,628 listings · Page 12 of 54
 
 - **code-review** — [Website](<https://github.com/microsoft/ox-tools/blob/a011f01e12018f35a3b005471f9f3a08107a7705/.github/skills/code-review/SKILL.md>) · [GitHub](<https://github.com/microsoft/ox-tools>) · **License: MIT** · **★ 24** (as of 2026-10-31) · **Microsoft · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.
 - **code-review** — [Website](<https://github.com/Azure/azure-sdk-for-cpp/blob/183a568af2b08756019adfd1aa8785e9463b1161/.github/skills/code-review/SKILL.md>) · [GitHub](<https://github.com/Azure/azure-sdk-for-cpp>) · **License: MIT** · **★ 207** (as of 2026-11-08) · **Microsoft · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.

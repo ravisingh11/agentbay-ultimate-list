@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-27.md) · [Next →](software-development-e36077-29.md)
 
-10,627 listings · Page 28 of 54
+10,628 listings · Page 28 of 54
 
 - **KKenny0/buddybar** — [Website](<https://github.com/kkenny0/buddybar>) · [GitHub](<https://github.com/kkenny0/buddybar>) · **License: MIT** · **★ 4** (as of 2026-11-08) — KKenny0/buddybar is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **klatch** — [Website](<https://github.com/Snowflake-Labs/cocoplus/blob/bcd40f716c216f73034da43fc141417242ae495a/.cortex/skills/cocoklatch/klatch/SKILL.md>) · [GitHub](<https://github.com/Snowflake-Labs/cocoplus>) · **License: MIT** · **★ 728** (as of 2026-11-08) · **Snowflake · Official source** — klatch is listed as an agent skill. Its catalogue topics include software engineering.

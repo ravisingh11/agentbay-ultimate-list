@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-18.md) · [Next →](software-development-e36077-20.md)
 
-10,627 listings · Page 19 of 54
+10,628 listings · Page 19 of 54
 
 - **endformdev/skills** — [Website](<https://github.com/endformdev/skills>) · [GitHub](<https://github.com/endformdev/skills>) · **License: MIT** · **★ 2** (as of 2026-11-08) — endformdev/skills is listed as an agent-skill repository. Its catalogue topics include software engineering and security and privacy.
 - **endgame** — [Website](<https://github.com/microsoft/copilot-for-eclipse/blob/5b7956415ed65ae2e92951fe61e94c9a376b147a/.github/skills/endgame/SKILL.md>) · [GitHub](<https://github.com/microsoft/copilot-for-eclipse>) · **License: MIT** · **★ 129** (as of 2026-10-31) · **Microsoft · Official source** — endgame is listed as an agent skill. Its catalogue topics include software engineering.

@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-15.md) · [Next →](software-development-e36077-17.md)
 
-10,627 listings · Page 16 of 54
+10,628 listings · Page 16 of 54
 
 - **debug** — [Website](<https://github.com/anthropics/knowledge-work-plugins>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — debug is listed as an agent skill. Its catalogue topics include software engineering.
 - **debug-access-token** — [Website](<https://github.com/meta/agentic-tools/blob/865dfb2e236dc3ea27cb8bd19ae64af752fdfd27/plugins/devtools/skills/debug-access-token/SKILL.md>) · [GitHub](<https://github.com/meta/agentic-tools>) · **License: MIT** · **★ 18** (as of 2026-10-31) · **Meta · Official source** — debug-access-token is listed as an agent skill. Its catalogue topics include software engineering.

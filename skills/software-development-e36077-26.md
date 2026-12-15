@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-25.md) · [Next →](software-development-e36077-27.md)
 
-10,627 listings · Page 26 of 54
+10,628 listings · Page 26 of 54
 
 - **inference-gateway-routing** — [Website](<https://github.com/aws-samples/sample-oh-my-aidlcops/blob/e91b8867ebb83cbf9712fc53d0b509de3a9ba596/plugins/ai-infra/skills/inference-gateway-routing/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-oh-my-aidlcops>) · **License: MIT-0** · **★ 22** (as of 2026-11-08) · **Amazon Web Services · Official source** — inference-gateway-routing is listed as an agent skill. Its catalogue topics include software engineering.
 - **inference-values** — [Website](<https://github.com/awslabs/ai-on-eks-charts/blob/1dab6dec6c997ee3952eec4d203b8a60e85956cb/.kiro/skills/inference-values/SKILL.md>) · [GitHub](<https://github.com/awslabs/ai-on-eks-charts>) · **License: Apache-2.0** · **★ 16** (as of 2026-11-08) · **Amazon Web Services · Official source** — inference-values is listed as an agent skill. Its catalogue topics include software engineering.
