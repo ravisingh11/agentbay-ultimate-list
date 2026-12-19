@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-8.md) · [Next →](software-development-e36077-10.md)
 
-10,628 listings · Page 9 of 54
+10,638 listings · Page 9 of 54
 
 - **breakthrough-edu/breakthrough-whatsapp-triage** — [Website](<https://github.com/breakthrough-edu/breakthrough-whatsapp-triage>) · [GitHub](<https://github.com/breakthrough-edu/breakthrough-whatsapp-triage>) · **License: MIT** · **★ 1** (as of 2026-11-08) — breakthrough-edu/breakthrough-whatsapp-triage is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **breathing-room** — [Website](<https://github.com/microsoft/cat-agent-skills/blob/3678d23ad8fb8d098c428302a98044ac9514d5a1/submissions/breathing-room/SKILL.md>) · [GitHub](<https://github.com/microsoft/cat-agent-skills>) · **License: MIT** · **★ 94** (as of 2026-10-31) · **Microsoft · Official source** — breathing-room is listed as an agent skill. Its catalogue topics include software engineering.

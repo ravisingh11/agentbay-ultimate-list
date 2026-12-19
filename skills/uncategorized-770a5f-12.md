@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-11.md) · [Next →](uncategorized-770a5f-13.md)
 
-2,845 listings · Page 12 of 15
+2,844 listings · Page 12 of 15
 
-- **RZX00/niu-lai-skills** — [Website](<https://github.com/rzx00/niu-lai-skills>) · [GitHub](<https://github.com/rzx00/niu-lai-skills>) · **License: MIT** · Stars: not recorded — RZX00/niu-lai-skills is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **s3onghyun/otelcol-doctor** — [Website](<https://github.com/s3onghyun/otelcol-doctor>) · [GitHub](<https://github.com/s3onghyun/otelcol-doctor>) · **License: Apache-2.0** · Stars: not recorded — s3onghyun/otelcol-doctor is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **Sae-l/tutor** — [Website](<https://github.com/sae-l/tutor>) · [GitHub](<https://github.com/sae-l/tutor>) · **License: MIT** · Stars: not recorded — Sae-l/tutor is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **Safe Exec** — [Website](<https://github.com/OTTTTTO/safe-exec>) · [GitHub](<https://github.com/OTTTTTO/safe-exec>) · **License: MIT** · **★ 3** (as of 2026-11-08) — Safe Exec is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
@@ -206,5 +205,6 @@
 - **swaylq/sunge-skill** — [Website](<https://github.com/swaylq/sunge-skill>) · [GitHub](<https://github.com/swaylq/sunge-skill>) · **License: LicenseRef-Publisher-Modified-MIT-4de9d5b186** · Stars: not recorded — swaylq/sunge-skill is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **sweatshop-ai/cc-agent-names** — [Website](<https://github.com/sweatshop-ai/cc-agent-names>) · [GitHub](<https://github.com/sweatshop-ai/cc-agent-names>) · **License: MIT** · Stars: not recorded — sweatshop-ai/cc-agent-names is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **Swift Concurrency Expert** — [Website](<https://github.com/steipete/agent-scripts/blob/main/skills/swift-concurrency-expert/SKILL.md>) · [GitHub](<https://github.com/steipete/agent-scripts>) · **License: MIT** · Stars: not recorded — Swift Concurrency Expert is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
+- **swift-concurrency** — [Website](<https://github.com/avdlee/swift-concurrency-agent-skill>) · [GitHub](<https://github.com/avdlee/swift-concurrency-agent-skill>) · **License: MIT** · **★ 1,709** (as of 2026-11-08) — swift-concurrency is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-11.md) · [Next →](uncategorized-770a5f-13.md)

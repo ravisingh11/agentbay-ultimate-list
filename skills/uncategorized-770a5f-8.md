@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-7.md) · [Next →](uncategorized-770a5f-9.md)
 
-2,845 listings · Page 8 of 15
+2,844 listings · Page 8 of 15
 
 - **kermt-continue-pretrain** — [Website](<https://github.com/NVIDIA/skills/blob/main/skills/bionemo-kermt-continue-pretrain/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/skills>) · **License: Apache-2.0** · **★ 3,800** (as of 2026-10-31) · **NVIDIA · Official source** — kermt-continue-pretrain is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **kermt-embed** — [Website](<https://github.com/NVIDIA/skills/blob/main/skills/bionemo-kermt-embed/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/skills>) · **License: Apache-2.0** · **★ 3,800** (as of 2026-10-31) · **NVIDIA · Official source** — kermt-embed is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

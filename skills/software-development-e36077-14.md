@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-13.md) · [Next →](software-development-e36077-15.md)
 
-10,628 listings · Page 14 of 54
+10,638 listings · Page 14 of 54
 
 - **cosmosdb-mongodb** — [Website](<https://github.com/microsoft/scope/blob/05d9435005711a96c63be162044854870e77c242/.agents/skills/cosmosdb-mongodb/SKILL.md>) · [GitHub](<https://github.com/microsoft/scope>) · **License: MIT** · **★ 72** (as of 2026-10-31) · **Microsoft · Official source** — cosmosdb-mongodb is listed as an agent skill. Its catalogue topics include software engineering.
 - **cosmosdb-nosql-query-editor** — [Website](<https://github.com/microsoft/vscode-cosmosdb/blob/22e3f2cccbfcc6622cacbf1873b9c620acba085e/skills/cosmosdb-nosql-query-editor/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode-cosmosdb>) · **License: MIT** · **★ 200** (as of 2026-10-31) · **Microsoft · Official source** — cosmosdb-nosql-query-editor is listed as an agent skill. Its catalogue topics include software engineering.

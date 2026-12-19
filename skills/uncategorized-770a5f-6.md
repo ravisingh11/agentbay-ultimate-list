@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-5.md) · [Next →](uncategorized-770a5f-7.md)
 
-2,845 listings · Page 6 of 15
+2,844 listings · Page 6 of 15
 
 - **glitchwerks/claude-plugins** — [Website](<https://github.com/glitchwerks/claude-plugins>) · [GitHub](<https://github.com/glitchwerks/claude-plugins>) · **License: MIT** · **★ 0** (as of 2026-11-08) — glitchwerks/claude-plugins is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **glitchwerks/claude-prospector** — [Website](<https://github.com/glitchwerks/claude-prospector>) · [GitHub](<https://github.com/glitchwerks/claude-prospector>) · **License: MIT** · **★ 3** (as of 2026-11-08) — glitchwerks/claude-prospector is listed as an agent-skill repository. Its catalogue topics include software engineering.
