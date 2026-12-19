@@ -8944,6 +8944,1059 @@
           "note": "Apache-2.0 license at the reviewed revision."
         }
       ]
+    },
+    {
+      "id": "community:2db1abf3-fc60-54f8-992d-d1684cd0284b",
+      "fields": {
+        "name": "deno",
+        "type": "Skill",
+        "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno/SKILL.md",
+        "repository_url": "https://github.com/denoland/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Deno",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 103,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Runs and maintains Deno projects with dependency management, runtime permissions, formatting, linting and tests."
+        },
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://deno.com/agents.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Deno documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:6a32e454-bd0d-57e2-a653-e9f38a8c8ced",
+      "fields": {
+        "name": "deno-deploy",
+        "type": "Skill",
+        "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-deploy/SKILL.md",
+        "repository_url": "https://github.com/denoland/skills",
+        "categories": [
+          "Deployment and cloud"
+        ],
+        "tags": [
+          "Deno",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 103,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-deploy/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Prepares and deploys Deno projects with environment settings and verifies the running service."
+        },
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://deno.com/agents.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Deno documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:a5ea6c1a-570b-5000-8a6d-743a4a488b37",
+      "fields": {
+        "name": "deno-frontend",
+        "type": "Skill",
+        "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-frontend/SKILL.md",
+        "repository_url": "https://github.com/denoland/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Deno",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 103,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-frontend/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Chooses an existing frontend framework or Fresh and implements UI routes and islands under Deno."
+        },
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://deno.com/agents.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Deno documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:7df335e4-3828-5442-ba20-8b120526da06",
+      "fields": {
+        "name": "deno-sandbox",
+        "type": "Skill",
+        "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-sandbox/SKILL.md",
+        "repository_url": "https://github.com/denoland/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Deno",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 103,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-sandbox/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Builds isolated application execution with the Deno Sandbox SDK, including environment and network limits."
+        },
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://deno.com/agents.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Deno documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:321e46aa-a0bc-5f56-b820-af41db68b321",
+      "fields": {
+        "name": "migrate-to-deno",
+        "type": "Skill",
+        "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/migrate-to-deno/SKILL.md",
+        "repository_url": "https://github.com/denoland/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Deno",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 103,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/migrate-to-deno/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Plans and carries out an incremental migration from an existing JavaScript runtime or package manager."
+        },
+        {
+          "url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://deno.com/agents.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Deno documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:e35c962a-b474-5f47-aacf-bb4558e26028",
+      "fields": {
+        "name": "falco",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/falco/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/falco/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Lints and tests Fastly VCL with request simulation and local assertion suites."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:664b28f2-de83-5d65-8a2c-d2057b65a369",
+      "fields": {
+        "name": "fastlike",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastlike/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastlike/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Runs Fastly Compute WASM locally to validate host APIs and debug edge behavior."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:972c2a7a-7c98-5b2f-b7f7-4806a282b060",
+      "fields": {
+        "name": "fastly",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Deployment and cloud"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Configures Fastly services, backend routing, caching and Compute, and diagnoses deployed service behavior."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:931cd011-d718-553d-80b3-fae538a512de",
+      "fields": {
+        "name": "fastly-cli",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-cli/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Deployment and cloud"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-cli/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Manages versioned CDN configuration and deploys Compute services using the Fastly CLI."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:bc282611-0ce6-55ee-bed4-722623540f56",
+      "fields": {
+        "name": "fastly-fiddle",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-fiddle/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-fiddle/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Builds assertion-based Fastly VCL integration tests on the edge and documents the public-upload boundary."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:94c9083f-27f0-52b0-8727-65d006b684ea",
+      "fields": {
+        "name": "fastly-ngwaf",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-ngwaf/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Security and compliance"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-ngwaf/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Audits an authorized Fastly WAF workspace for missing or disabled documented protections."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:4115f7c6-3f71-5ee4-80ea-7489c4408e53",
+      "fields": {
+        "name": "fastly-reference-architectures",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-reference-architectures/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Deployment and cloud"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-reference-architectures/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Selects relevant Fastly architecture examples when designing an edge service."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:40e7b033-9541-597a-aaf3-40d783808ea0",
+      "fields": {
+        "name": "fastly-stats",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-stats/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Monitoring and operations"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-stats/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Selects and interprets Fastly service metrics for cache, traffic, error and latency investigations."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:19d2dcd5-5ce0-5ff7-afb3-e7d09e049388",
+      "fields": {
+        "name": "viceroy",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/viceroy/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/viceroy/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Runs Fastly Compute applications locally to test runtime and backend configuration."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:9db37ef5-2133-5b4e-a6fa-e8bd8879cdad",
+      "fields": {
+        "name": "xvcl",
+        "type": "Skill",
+        "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/xvcl/SKILL.md",
+        "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+        "categories": [
+          "Deployment and cloud"
+        ],
+        "tags": [
+          "Fastly",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 42,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/xvcl/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Builds reusable Fastly VCL configurations with the XVCL transpiler and validates compiled output."
+        },
+        {
+          "url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://www.fastly.com/documentation/reference/agent-setup/",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Fastly documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:f3618a75-90e6-566b-9de1-ac8a404f3c0a",
+      "fields": {
+        "name": "hono",
+        "type": "Skill",
+        "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono/SKILL.md",
+        "repository_url": "https://github.com/honojs/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Hono",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 25,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Implements Hono routes, middleware and validation and verifies requests with the CLI and app test API."
+        },
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://hono.dev/docs/agents",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Hono documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:245b61e2-cadf-5b9e-bdfd-c6a3f1e28512",
+      "fields": {
+        "name": "hono-jsx",
+        "type": "Skill",
+        "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-jsx/SKILL.md",
+        "repository_url": "https://github.com/honojs/skills",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Hono",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 25,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-jsx/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Builds Hono server-rendered pages and browser components, including forms, styling and streaming."
+        },
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://hono.dev/docs/agents",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Hono documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:5216314c-2629-51f1-8bb0-e3741b17d047",
+      "fields": {
+        "name": "hono-void",
+        "type": "Skill",
+        "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-void/SKILL.md",
+        "repository_url": "https://github.com/honojs/skills",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Hono",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 25,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-void/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Checks Void pages, actions and API routes with the Hono CLI and browser."
+        },
+        {
+          "url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://hono.dev/docs/agents",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Hono documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:0b5ae1af-c836-5539-b59f-5e93e31e4379",
+      "fields": {
+        "name": "monitor-ci",
+        "type": "Skill",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/monitor-ci/SKILL.md",
+        "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+        "categories": [
+          "Monitoring and operations"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/monitor-ci/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Watches the associated Nx Cloud CI run, reports outcomes and handles suggested fixes within the configured approval mode."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:0e404b96-6da1-54ec-b2e6-6012e7404bbf",
+      "fields": {
+        "name": "nx-cloud-api",
+        "type": "Skill",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-api/SKILL.md",
+        "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+        "categories": [
+          "Monitoring and operations"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-api/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Queries the read-only Nx Cloud API for workspace and CI data with bounded results."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:e09e68ad-b859-5df1-888f-13c964e003f7",
+      "fields": {
+        "name": "nx-cloud-cache-investigator",
+        "type": "Skill",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-cache-investigator/SKILL.md",
+        "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+        "categories": [
+          "Development and testing"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-cache-investigator/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Investigates an Nx cache replay or cache miss using task configuration and limited API evidence."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:14d0b26d-4274-5fd1-9bbf-094dd3936b3a",
+      "fields": {
+        "name": "nx-cloud-ci-failure-review",
+        "type": "Skill",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-ci-failure-review/SKILL.md",
+        "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+        "categories": [
+          "Monitoring and operations"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-ci-failure-review/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Groups recurring Nx Cloud CI failures from bounded evidence and recommends the next diagnostic step."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:ebf84ac5-453b-580a-a96d-8d2844086292",
+      "fields": {
+        "name": "nx-generate",
+        "type": "Skill",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-generate/SKILL.md",
+        "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-generate/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Identifies and validates an Nx generator, then scaffolds the requested project or library."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:0795a44a-603c-5f66-8965-bcaf679df4e7",
+      "fields": {
+        "name": "svelte-code-writer",
+        "type": "Skill",
+        "website_url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-code-writer/SKILL.md",
+        "repository_url": "https://github.com/sveltejs/ai-tools",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Svelte",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 353,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-code-writer/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Looks up the matching Svelte API and analyzes or corrects component code with the Svelte CLI."
+        },
+        {
+          "url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://svelte.dev/docs/ai/claude-plugin",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Svelte documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:eb84603c-c9e2-5b9e-8bdc-e176b9fb52c6",
+      "fields": {
+        "name": "svelte-core-bestpractices",
+        "type": "Skill",
+        "website_url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-core-bestpractices/SKILL.md",
+        "repository_url": "https://github.com/sveltejs/ai-tools",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Svelte",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 353,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-core-bestpractices/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Implements and reviews Svelte components using documented reactivity, events, styling and async patterns."
+        },
+        {
+          "url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://svelte.dev/docs/ai/claude-plugin",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Svelte documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:de3e84f3-55d9-539a-a7ec-323fe3c55174",
+      "fields": {
+        "name": "workos",
+        "type": "Skill",
+        "website_url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos/SKILL.md",
+        "repository_url": "https://github.com/workos/skills",
+        "categories": [
+          "Authentication"
+        ],
+        "tags": [
+          "WorkOS",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 49,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Chooses product and SDK guidance for building, debugging and migrating WorkOS authentication and enterprise identity."
+        },
+        {
+          "url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://workos.com/blog/widget-skills",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "WorkOS documents the official installation source."
+        }
+      ]
+    },
+    {
+      "id": "community:1a33f3ce-3dfe-5a8e-8e37-606544fa12fd",
+      "fields": {
+        "name": "workos-widgets",
+        "type": "Skill",
+        "website_url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos-widgets/SKILL.md",
+        "repository_url": "https://github.com/workos/skills",
+        "categories": [
+          "Authentication"
+        ],
+        "tags": [
+          "WorkOS",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "repository",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 49,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos-widgets/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Integrates account and organization widgets with server-generated tokens, UI wiring and verification."
+        },
+        {
+          "url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://workos.com/blog/widget-skills",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "WorkOS documents the official installation source."
+        }
+      ]
     }
   ],
   "corrections": [
@@ -71077,13 +72130,40 @@
       "id": "54a72b30-4148-5ec7-8ec8-fd8e4fdb699a",
       "fields": {
         "license": "MIT",
-        "license_scope": "repository"
+        "license_scope": "repository",
+        "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-workspace/SKILL.md",
+        "categories": [
+          "Software development"
+        ],
+        "tags": [
+          "Nx",
+          "SKILL.md"
+        ],
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+        "github_stars": 32,
+        "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00"
       },
       "evidence": [
         {
           "url": "https://github.com/nrwl/nx-ai-agents-config/blob/c48696730a83a180dadf4a3ce759a682e2268ddd/LICENSE",
           "checked_at": "2026-11-22",
           "note": "Read hash-verified public Git blob 00fa6062439cf3d8b94d7d651332ae58b8248aa6. Licence/scope decision is recorded in data/catalogue-license-review-2026-11-22.json."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-workspace/SKILL.md",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Inspects projects, configuration, targets and dependency relationships when starting work in an Nx workspace."
+        },
+        {
+          "url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "MIT license at the pinned revision."
+        },
+        {
+          "url": "https://nx.dev/docs/getting-started/ai-setup",
+          "checked_at": "2026-12-19T01:07:15.030668+00:00",
+          "note": "Nx documents the official installation source."
         }
       ]
     },

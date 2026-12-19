@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-3.md) · [Next →](uncategorized-770a5f-5.md)
 
-2,845 listings · Page 4 of 15
+2,844 listings · Page 4 of 15
 
 - **dart-add-unit-test** — [Website](<https://github.com/dart-lang/skills/blob/fa691671fda391ea1d1f8c7ae61bddc03348ec85/skills/dart-add-unit-test/SKILL.md>) · [GitHub](<https://github.com/dart-lang/skills>) · **License: BSD-3-Clause** · **★ 549** (as of 2026-11-09) · **Google · Official source** — dart-add-unit-test is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **dart-collect-coverage** — [Website](<https://github.com/dart-lang/skills/blob/fa691671fda391ea1d1f8c7ae61bddc03348ec85/skills/dart-collect-coverage/SKILL.md>) · [GitHub](<https://github.com/dart-lang/skills>) · **License: BSD-3-Clause** · **★ 549** (as of 2026-11-09) · **Google · Official source** — dart-collect-coverage is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

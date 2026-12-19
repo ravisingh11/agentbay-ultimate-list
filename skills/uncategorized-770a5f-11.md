@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-10.md) · [Next →](uncategorized-770a5f-12.md)
 
-2,845 listings · Page 11 of 15
+2,844 listings · Page 11 of 15
 
-- **Picsee Short Link** — [Website](<https://github.com/PicSeeInc/picsee-short-link>) · [GitHub](<https://github.com/PicSeeInc/picsee-short-link>) · **License: MIT** · Stars: not recorded — Picsee Short Link is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **pizaniadv/auditor-estrategico-juridico** — [Website](<https://github.com/pizaniadv/auditor-estrategico-juridico>) · [GitHub](<https://github.com/pizaniadv/auditor-estrategico-juridico>) · **License: AGPL-3.0-only** · Stars: not recorded — pizaniadv/auditor-estrategico-juridico is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **plain-writing** — [Website](<https://github.com/mobbin/skills>) · [GitHub](<https://github.com/mobbin/skills>) · **License: MIT** · Stars: not recorded — plain-writing is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **planetabhi/skills** — [Website](<https://github.com/planetabhi/skills>) · [GitHub](<https://github.com/planetabhi/skills>) · **License: LicenseRef-Publisher-Modified-MIT-3eb4756a49** · Stars: not recorded — planetabhi/skills is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
@@ -206,5 +205,6 @@
 - **RyanNSJ/notworking** — [Website](<https://github.com/ryannsj/notworking>) · [GitHub](<https://github.com/ryannsj/notworking>) · **License: MIT** · Stars: not recorded — RyanNSJ/notworking is listed as an agent-skill repository. Its catalogue topics include MCP tool integration.
 - **ryu111/telltale** — [Website](<https://github.com/ryu111/telltale>) · [GitHub](<https://github.com/ryu111/telltale>) · **License: MIT** · Stars: not recorded — ryu111/telltale is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **ryvn-dev/no-misread** — [Website](<https://github.com/ryvn-dev/no-misread>) · [GitHub](<https://github.com/ryvn-dev/no-misread>) · **License: MIT** · Stars: not recorded — ryvn-dev/no-misread is listed as an agent-skill repository. Its catalogue topics include content workflows.
+- **RZX00/niu-lai-skills** — [Website](<https://github.com/rzx00/niu-lai-skills>) · [GitHub](<https://github.com/rzx00/niu-lai-skills>) · **License: MIT** · Stars: not recorded — RZX00/niu-lai-skills is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-10.md) · [Next →](uncategorized-770a5f-12.md)

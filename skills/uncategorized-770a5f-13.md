@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-12.md) · [Next →](uncategorized-770a5f-14.md)
 
-2,845 listings · Page 13 of 15
+2,844 listings · Page 13 of 15
 
-- **swift-concurrency** — [Website](<https://github.com/avdlee/swift-concurrency-agent-skill>) · [GitHub](<https://github.com/avdlee/swift-concurrency-agent-skill>) · **License: MIT** · **★ 1,709** (as of 2026-11-08) — swift-concurrency is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **Swiftui Liquid Glass** — [Website](<https://github.com/steipete/agent-scripts/blob/main/skills/swiftui-liquid-glass/SKILL.md>) · [GitHub](<https://github.com/steipete/agent-scripts>) · **License: MIT** · Stars: not recorded — Swiftui Liquid Glass is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **Swiftui View Refactor** — [Website](<https://github.com/steipete/agent-scripts/blob/main/skills/swiftui-view-refactor/SKILL.md>) · [GitHub](<https://github.com/steipete/agent-scripts>) · **License: MIT** · Stars: not recorded — Swiftui View Refactor is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **sxhmilyoyo/sundayhao-plugins** — [Website](<https://github.com/sxhmilyoyo/sundayhao-plugins>) · [GitHub](<https://github.com/sxhmilyoyo/sundayhao-plugins>) · **License: Apache-2.0** · Stars: not recorded — sxhmilyoyo/sundayhao-plugins is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
@@ -206,5 +205,6 @@
 - **tonylofgren/aurora-smart-home** — [Website](<https://github.com/tonylofgren/aurora-smart-home>) · [GitHub](<https://github.com/tonylofgren/aurora-smart-home>) · **License: MIT** · Stars: not recorded — tonylofgren/aurora-smart-home is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **tonypiazza/gh-metrics** — [Website](<https://github.com/tonypiazza/gh-metrics>) · [GitHub](<https://github.com/tonypiazza/gh-metrics>) · **License: Apache-2.0** · Stars: not recorded — tonypiazza/gh-metrics is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **tonyprots/transcriber-skill** — [Website](<https://github.com/tonyprots/transcriber-skill>) · [GitHub](<https://github.com/tonyprots/transcriber-skill>) · **License: MIT** · Stars: not recorded — tonyprots/transcriber-skill is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
+- **toppynl/ecom-copycat-takedown** — [Website](<https://github.com/toppynl/ecom-copycat-takedown>) · [GitHub](<https://github.com/toppynl/ecom-copycat-takedown>) · **License: MIT** · Stars: not recorded — toppynl/ecom-copycat-takedown is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-12.md) · [Next →](uncategorized-770a5f-14.md)

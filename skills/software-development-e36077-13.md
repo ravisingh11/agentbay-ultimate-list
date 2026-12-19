@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-12.md) · [Next →](software-development-e36077-14.md)
 
-10,628 listings · Page 13 of 54
+10,638 listings · Page 13 of 54
 
 - **configure-claude-code-backend** — [Website](<https://github.com/aws-samples/sample-amazon-bedrock-agentcore-coding-agents/blob/8d9f29ea632f32d9be3d08eedfd299ba61d661dd/harness-skills/skills/configure-claude-code-backend/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-amazon-bedrock-agentcore-coding-agents>) · **License: MIT-0** · **★ 18** (as of 2026-11-08) · **Amazon Web Services · Official source** — configure-claude-code-backend is listed as an agent skill. Its catalogue topics include software engineering.
 - **configure-claude-code-validator** — [Website](<https://github.com/aws-samples/sample-amazon-bedrock-agentcore-coding-agents/blob/8d9f29ea632f32d9be3d08eedfd299ba61d661dd/harness-skills/skills/configure-claude-code-validator/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-amazon-bedrock-agentcore-coding-agents>) · **License: MIT-0** · **★ 18** (as of 2026-11-08) · **Amazon Web Services · Official source** — configure-claude-code-validator is listed as an agent skill. Its catalogue topics include software engineering.

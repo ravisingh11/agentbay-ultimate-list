@@ -165836,6 +165836,118 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:2db1abf3-fc60-54f8-992d-d1684cd0284b",
+    "name": "deno",
+    "description": "deno is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno/SKILL.md",
+    "repository_url": "https://github.com/denoland/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Deno",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 103,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Deno"
+  },
+  {
+    "id": "community:6a32e454-bd0d-57e2-a653-e9f38a8c8ced",
+    "name": "deno-deploy",
+    "description": "deno-deploy is listed as an agent skill. Its catalogue topics include deployment and cloud operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-deploy/SKILL.md",
+    "repository_url": "https://github.com/denoland/skills",
+    "categories": [
+      "Deployment and cloud"
+    ],
+    "tags": [
+      "Deno",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize application-deployment tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 103,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Deno"
+  },
+  {
+    "id": "community:a5ea6c1a-570b-5000-8a6d-743a4a488b37",
+    "name": "deno-frontend",
+    "description": "deno-frontend is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-frontend/SKILL.md",
+    "repository_url": "https://github.com/denoland/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Deno",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 103,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Deno"
+  },
+  {
+    "id": "community:7df335e4-3828-5442-ba20-8b120526da06",
+    "name": "deno-sandbox",
+    "description": "deno-sandbox is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/deno-sandbox/SKILL.md",
+    "repository_url": "https://github.com/denoland/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Deno",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 103,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Deno"
+  },
+  {
     "id": "c06aa7d1-4364-5bbd-91a0-0f8bd15c5c17",
     "name": "denys-petryniak/nativish",
     "description": "denys-petryniak/nativish is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.",
@@ -210396,6 +210508,34 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:e35c962a-b474-5f47-aacf-bb4558e26028",
+    "name": "falco",
+    "description": "falco is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/falco/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
     "id": "492ab087-0c0b-532e-a57f-ec076d697a48",
     "name": "fame-healthscreening/ZD-claude-plugin",
     "description": "fame-healthscreening/ZD-claude-plugin is listed as an agent-skill repository. Its catalogue topics include deployment and cloud operations and software engineering.",
@@ -211028,6 +211168,200 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:664b28f2-de83-5d65-8a2c-d2057b65a369",
+    "name": "fastlike",
+    "description": "fastlike is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastlike/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:972c2a7a-7c98-5b2f-b7f7-4806a282b060",
+    "name": "fastly",
+    "description": "fastly is listed as an agent skill. Its catalogue topics include deployment and cloud operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Deployment and cloud"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize application-deployment tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:931cd011-d718-553d-80b3-fae538a512de",
+    "name": "fastly-cli",
+    "description": "fastly-cli is listed as an agent skill. Its catalogue topics include deployment and cloud operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-cli/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Deployment and cloud"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize application-deployment tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:bc282611-0ce6-55ee-bed4-722623540f56",
+    "name": "fastly-fiddle",
+    "description": "fastly-fiddle is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-fiddle/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:94c9083f-27f0-52b0-8727-65d006b684ea",
+    "name": "fastly-ngwaf",
+    "description": "fastly-ngwaf is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-ngwaf/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Security and compliance"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:4115f7c6-3f71-5ee4-80ea-7489c4408e53",
+    "name": "fastly-reference-architectures",
+    "description": "fastly-reference-architectures is listed as an agent skill. Its catalogue topics include deployment and cloud operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-reference-architectures/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Deployment and cloud"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize application-deployment tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
+    "id": "community:40e7b033-9541-597a-aaf3-40d783808ea0",
+    "name": "fastly-stats",
+    "description": "fastly-stats is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/fastly-stats/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
   },
   {
     "id": "fb7ba602-1dd6-51d6-a6e1-16f162d63113",
@@ -262588,6 +262922,90 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Vercel"
+  },
+  {
+    "id": "community:f3618a75-90e6-566b-9de1-ac8a404f3c0a",
+    "name": "hono",
+    "description": "hono is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono/SKILL.md",
+    "repository_url": "https://github.com/honojs/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Hono",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 25,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Hono"
+  },
+  {
+    "id": "community:245b61e2-cadf-5b9e-bdfd-c6a3f1e28512",
+    "name": "hono-jsx",
+    "description": "hono-jsx is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-jsx/SKILL.md",
+    "repository_url": "https://github.com/honojs/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Hono",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 25,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Hono"
+  },
+  {
+    "id": "community:5216314c-2629-51f1-8bb0-e3741b17d047",
+    "name": "hono-void",
+    "description": "hono-void is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-void/SKILL.md",
+    "repository_url": "https://github.com/honojs/skills",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Hono",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 25,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Hono"
   },
   {
     "id": "08ac4423-d553-5a76-9193-e78c2f77241d",
@@ -348447,6 +348865,34 @@
     "preferred_provider": "Microsoft"
   },
   {
+    "id": "community:321e46aa-a0bc-5f56-b820-af41db68b321",
+    "name": "migrate-to-deno",
+    "description": "migrate-to-deno is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/skills/migrate-to-deno/SKILL.md",
+    "repository_url": "https://github.com/denoland/skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Deno",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 103,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Deno"
+  },
+  {
     "id": "a0799091-a405-5bfc-b297-9bf684fa3168",
     "name": "migrate-to-msk",
     "description": "migrate-to-msk is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.",
@@ -357539,6 +357985,34 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
+  },
+  {
+    "id": "community:0b5ae1af-c836-5539-b59f-5e93e31e4379",
+    "name": "monitor-ci",
+    "description": "monitor-ci is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/monitor-ci/SKILL.md",
+    "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Nx"
   },
   {
     "id": "c4555223-65d1-5fc5-a8d3-c0c0c58137c7",
@@ -379950,7 +380424,7 @@
     "github_stars": null,
     "github_stars_checked_at": null,
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "Nx"
   },
   {
     "id": "65260a6c-ca74-5d80-8676-ac0aa94f756e",
@@ -382902,6 +383376,90 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:0e404b96-6da1-54ec-b2e6-6012e7404bbf",
+    "name": "nx-cloud-api",
+    "description": "nx-cloud-api is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-api/SKILL.md",
+    "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Nx"
+  },
+  {
+    "id": "community:e09e68ad-b859-5df1-888f-13c964e003f7",
+    "name": "nx-cloud-cache-investigator",
+    "description": "nx-cloud-cache-investigator is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-cache-investigator/SKILL.md",
+    "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Nx"
+  },
+  {
+    "id": "community:14d0b26d-4274-5fd1-9bbf-094dd3936b3a",
+    "name": "nx-cloud-ci-failure-review",
+    "description": "nx-cloud-ci-failure-review is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-cloud-ci-failure-review/SKILL.md",
+    "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Nx"
+  },
+  {
     "id": "1fcf213b-527f-5834-a822-ac764e9f07d0",
     "name": "nx-generate",
     "description": "nx-generate is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -382928,6 +383486,34 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Supabase"
+  },
+  {
+    "id": "community:ebf84ac5-453b-580a-a96d-8d2844086292",
+    "name": "nx-generate",
+    "description": "nx-generate is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-generate/SKILL.md",
+    "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Nx"
   },
   {
     "id": "4699e13f-54c0-5cb6-895b-806f8f4bb76e",
@@ -383044,23 +383630,30 @@
   {
     "id": "54a72b30-4148-5ec7-8ec8-fd8e4fdb699a",
     "name": "nx-workspace",
-    "description": "nx-workspace is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.",
+    "description": "nx-workspace is listed as an agent skill. Its catalogue topics include software engineering.",
     "type": "Skill",
-    "website_url": "https://github.com/nrwl/nx-ai-agents-config",
+    "website_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/skills/nx-workspace/SKILL.md",
     "repository_url": "https://github.com/nrwl/nx-ai-agents-config",
-    "categories": [],
-    "tags": [],
-    "use_cases": [],
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Nx",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
     "license": "MIT",
     "license_scope": "repository",
     "listing_scope": "raw_inventory",
     "repository_archived": false,
-    "repository_status_checked_at": "2026-10-22T02:17:50.055870+00:00",
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
     "agentbay_url": "https://agentbay.io/?project=54a72b30-4148-5ec7-8ec8-fd8e4fdb699a#catalog",
-    "github_stars": null,
-    "github_stars_checked_at": null,
+    "github_stars": 32,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "Nx"
   },
   {
     "id": "7c9409fb-d4f2-5817-9ee6-cb7b19f6a8cd",
@@ -516095,6 +516688,62 @@
     "preferred_provider": "Vercel"
   },
   {
+    "id": "community:0795a44a-603c-5f66-8965-bcaf679df4e7",
+    "name": "svelte-code-writer",
+    "description": "svelte-code-writer is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-code-writer/SKILL.md",
+    "repository_url": "https://github.com/sveltejs/ai-tools",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Svelte",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 353,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Svelte"
+  },
+  {
+    "id": "community:eb84603c-c9e2-5b9e-8bdc-e176b9fb52c6",
+    "name": "svelte-core-bestpractices",
+    "description": "svelte-core-bestpractices is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-core-bestpractices/SKILL.md",
+    "repository_url": "https://github.com/sveltejs/ai-tools",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Svelte",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 353,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Svelte"
+  },
+  {
     "id": "ba33f489-4e2a-5e3b-a7bd-eab8be877b09",
     "name": "svelte5-best-practices",
     "description": "svelte5-best-practices is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.",
@@ -563898,6 +564547,34 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:19d2dcd5-5ce0-5ff7-afb3-e7d09e049388",
+    "name": "viceroy",
+    "description": "viceroy is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/viceroy/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Development and testing"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
+  },
+  {
     "id": "d666ccf9-0066-5673-9347-cc06b5085c87",
     "name": "vicky-tiq/skill-interview",
     "description": "vicky-tiq/skill-interview is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.",
@@ -582165,6 +582842,62 @@
     "preferred_provider": "Google"
   },
   {
+    "id": "community:de3e84f3-55d9-539a-a7ec-323fe3c55174",
+    "name": "workos",
+    "description": "workos is listed as an agent skill. Its catalogue topics include authentication workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos/SKILL.md",
+    "repository_url": "https://github.com/workos/skills",
+    "categories": [
+      "Authentication"
+    ],
+    "tags": [
+      "WorkOS",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with authentication-related integrations"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 49,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "WorkOS"
+  },
+  {
+    "id": "community:1a33f3ce-3dfe-5a8e-8e37-606544fa12fd",
+    "name": "workos-widgets",
+    "description": "workos-widgets is listed as an agent skill. Its catalogue topics include authentication workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/plugins/workos/skills/workos-widgets/SKILL.md",
+    "repository_url": "https://github.com/workos/skills",
+    "categories": [
+      "Authentication"
+    ],
+    "tags": [
+      "WorkOS",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with authentication-related integrations"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 49,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "WorkOS"
+  },
+  {
     "id": "1ae174aa-58c0-5faf-a909-923fdba37443",
     "name": "workshop",
     "description": "workshop is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -589248,6 +589981,34 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:9db37ef5-2133-5b4e-a6fa-e8bd8879cdad",
+    "name": "xvcl",
+    "description": "xvcl is listed as an agent skill. Its catalogue topics include deployment and cloud operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/skills/xvcl/SKILL.md",
+    "repository_url": "https://github.com/fastly/fastly-agent-toolkit",
+    "categories": [
+      "Deployment and cloud"
+    ],
+    "tags": [
+      "Fastly",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Organize application-deployment tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "agentbay_url": "",
+    "github_stars": 42,
+    "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
+    "recommended": false,
+    "preferred_provider": "Fastly"
   },
   {
     "id": "da2559f4-c87c-50c9-b552-df3278442036",

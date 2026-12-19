@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [Next →](uncategorized-770a5f-2.md)
 
-2,845 listings · Page 1 of 15
+2,844 listings · Page 1 of 15
 
 - **0ss/ship** — [Website](<https://github.com/0ss/ship>) · [GitHub](<https://github.com/0ss/ship>) · **License: MIT** · **★ 1** (as of 2026-11-08) — 0ss/ship is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **0xrome/agentshandbook** — [Website](<https://github.com/0xrome/agentshandbook>) · [GitHub](<https://github.com/0xrome/agentshandbook>) · **License: MIT** · **★ 0** (as of 2026-11-08) — 0xrome/agentshandbook is listed as an agent-skill repository. Its catalogue topics include MCP tool integration.

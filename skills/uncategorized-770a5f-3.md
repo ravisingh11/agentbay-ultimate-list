@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-2.md) · [Next →](uncategorized-770a5f-4.md)
 
-2,845 listings · Page 3 of 15
+2,844 listings · Page 3 of 15
 
 - **build-zoom-bot** — [Website](<https://github.com/anthropics/knowledge-work-plugins>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — build-zoom-bot is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **build-zoom-contact-center-app** — [Website](<https://github.com/anthropics/knowledge-work-plugins>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — build-zoom-contact-center-app is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

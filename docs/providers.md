@@ -23,15 +23,18 @@ Counts below are listings in this repository, including repository-level entries
 | [Convex](https://www.convex.dev/) | 36 |
 | [Databricks](https://www.databricks.com/) | 196 |
 | [Datadog](https://www.datadoghq.com/) | 5 |
+| [Deno](https://deno.com/) | 5 |
 | [Docker](https://www.docker.com/) | 35 |
 | [Elastic](https://www.elastic.co/) | 0 |
 | [ElevenLabs](https://elevenlabs.io/) | 12 |
 | [Expo](https://expo.dev/) | 36 |
+| [Fastly](https://www.fastly.com/) | 10 |
 | [Firecrawl](https://www.firecrawl.dev/) | 27 |
 | [GitHub](https://github.com/) | 630 |
 | [Google](https://www.google.com/) | 1,041 |
 | [Grafana Labs](https://grafana.com/) | 5 |
 | [HashiCorp](https://www.hashicorp.com/) | 0 |
+| [Hono](https://hono.dev/) | 3 |
 | [Hugging Face](https://huggingface.co/) | 97 |
 | [IBM](https://www.ibm.com/) | 151 |
 | [Inngest](https://www.inngest.com/) | 15 |
@@ -44,6 +47,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Neon](https://neon.com/) | 10 |
 | [Netlify](https://www.netlify.com/) | 5 |
 | [NVIDIA](https://www.nvidia.com/) | 1,446 |
+| [Nx](https://nx.dev/) | 7 |
 | [OpenAI](https://openai.com/) | 264 |
 | [Prisma](https://www.prisma.io/) | 12 |
 | [Pulumi](https://www.pulumi.com/) | 6 |
@@ -57,5 +61,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Snowflake](https://www.snowflake.com/) | 423 |
 | [Stripe](https://stripe.com/) | 11 |
 | [Supabase](https://supabase.com/) | 60 |
+| [Svelte](https://svelte.dev/) | 2 |
 | [Trigger.dev](https://trigger.dev/) | 16 |
 | [Vercel](https://vercel.com/) | 302 |
+| [WorkOS](https://workos.com/) | 2 |

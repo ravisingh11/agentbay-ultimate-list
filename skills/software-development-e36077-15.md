@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-14.md) · [Next →](software-development-e36077-16.md)
 
-10,628 listings · Page 15 of 54
+10,638 listings · Page 15 of 54
 
 - **cross-platform-paths** — [Website](<https://github.com/microsoft/vscode-python-environments/blob/92c13e7942499b7608a22bf1cb86b881a90afc98/.github/skills/cross-platform-paths/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode-python-environments>) · **License: MIT** · **★ 145** (as of 2026-10-31) · **Microsoft · Official source** — cross-platform-paths is listed as an agent skill. Its catalogue topics include software engineering.
 - **cross-repo-testing** — [Website](<https://github.com/microsoft/Loopsbench/blob/f44331c1b41a37a84e33c8f11bcc3648d96b12ed/loopsbench/agents/OpenHands/.agents/skills/cross-repo-testing/SKILL.md>) · [GitHub](<https://github.com/microsoft/Loopsbench>) · **License: MIT** · **★ 33** (as of 2026-10-31) · **Microsoft · Official source** — cross-repo-testing is listed as an agent skill. Its catalogue topics include software engineering.

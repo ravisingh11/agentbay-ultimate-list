@@ -102,6 +102,14 @@
       "homepage_url": "https://www.datadoghq.com/"
     },
     {
+      "name": "Deno",
+      "github_owners": [],
+      "github_repositories": [
+        "denoland/skills"
+      ],
+      "homepage_url": "https://deno.com/"
+    },
+    {
       "name": "Docker",
       "github_owners": [
         "docker"
@@ -128,6 +136,14 @@
         "expo"
       ],
       "homepage_url": "https://expo.dev/"
+    },
+    {
+      "name": "Fastly",
+      "github_owners": [],
+      "github_repositories": [
+        "fastly/fastly-agent-toolkit"
+      ],
+      "homepage_url": "https://www.fastly.com/"
     },
     {
       "name": "Firecrawl",
@@ -172,6 +188,14 @@
         "hashicorp"
       ],
       "homepage_url": "https://www.hashicorp.com/"
+    },
+    {
+      "name": "Hono",
+      "github_owners": [],
+      "github_repositories": [
+        "honojs/skills"
+      ],
+      "homepage_url": "https://hono.dev/"
     },
     {
       "name": "Hugging Face",
@@ -270,6 +294,14 @@
       "homepage_url": "https://www.nvidia.com/"
     },
     {
+      "name": "Nx",
+      "github_owners": [],
+      "github_repositories": [
+        "nrwl/nx-ai-agents-config"
+      ],
+      "homepage_url": "https://nx.dev/"
+    },
+    {
       "name": "OpenAI",
       "github_owners": [
         "openai"
@@ -366,6 +398,14 @@
       "homepage_url": "https://supabase.com/"
     },
     {
+      "name": "Svelte",
+      "github_owners": [],
+      "github_repositories": [
+        "sveltejs/ai-tools"
+      ],
+      "homepage_url": "https://svelte.dev/"
+    },
+    {
       "name": "Trigger.dev",
       "github_owners": [
         "triggerdotdev"
@@ -379,6 +419,14 @@
         "vercel-labs"
       ],
       "homepage_url": "https://vercel.com/"
+    },
+    {
+      "name": "WorkOS",
+      "github_owners": [],
+      "github_repositories": [
+        "workos/skills"
+      ],
+      "homepage_url": "https://workos.com/"
     }
   ]
 }

@@ -404,3 +404,11 @@ to their verified instruction files while preserving their IDs. The review
 records publisher documentation, exact Git revisions and blobs, and the
 license files at those revisions. The publisher instructions were inspected
 as source. Website enrollment uses the approved registry and its own release.
+
+## December 18 preferred-provider additions
+
+The [source review](../data/provider-expansion-review-2026-12-18.json) records
+28 skills from Deno, Fastly, Hono, Nx, Svelte and WorkOS, plus exact duplicates
+and package variants omitted from the batch. Each provider is scoped to its
+reviewed repository. The catalogue adds 27 listings and pins the existing
+`nx-workspace` listing to its verified source while preserving its ID.

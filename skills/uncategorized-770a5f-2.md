@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-1.md) · [Next →](uncategorized-770a5f-3.md)
 
-2,845 listings · Page 2 of 15
+2,844 listings · Page 2 of 15
 
 - **apollographql/apollo-kotlin** — [Website](<https://github.com/apollographql/skills>) · [GitHub](<https://github.com/apollographql/skills>) · **License: MIT** · **★ 128** (as of 2026-11-08) — apollographql/apollo-kotlin is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **apollographql/apollo-mcp-server** — [Website](<https://github.com/apollographql/skills>) · [GitHub](<https://github.com/apollographql/skills>) · **License: MIT** · **★ 128** (as of 2026-11-08) — apollographql/apollo-mcp-server is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

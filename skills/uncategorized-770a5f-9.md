@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-8.md) · [Next →](uncategorized-770a5f-10.md)
 
-2,845 listings · Page 9 of 15
+2,844 listings · Page 9 of 15
 
 - **MeiGen** — [Website](<https://github.com/jau123/MeiGen-AI-Design-MCP>) · [GitHub](<https://github.com/jau123/MeiGen-AI-Design-MCP>) · **License: MIT** · **★ 1,800** (as of 2026-11-08) — MeiGen is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.
 - **memory-management** — [Website](<https://github.com/anthropics/knowledge-work-plugins>) · [GitHub](<https://github.com/anthropics/knowledge-work-plugins>) · **License: Apache-2.0** · **★ 35,166** (as of 2026-11-08) · **Anthropic · Official source** — memory-management is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

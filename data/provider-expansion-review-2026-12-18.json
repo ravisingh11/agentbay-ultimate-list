@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "instruction_execution": false,
+  "providers": [
+    {
+      "provider": "Deno",
+      "official_documentation": "https://deno.com/agents.md",
+      "repository": "https://github.com/denoland/skills",
+      "repository_id": 1140026923,
+      "owner_id": 42048915,
+      "commit": "d5f6ace6b113aee71ba5286612fa1bde34c7d102",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "skill",
+      "license_url": "https://github.com/denoland/skills/blob/d5f6ace6b113aee71ba5286612fa1bde34c7d102/LICENSE",
+      "license_sha256": "1c1b4e606a9c030af58814d0324f81ef5205fb7fbee8647661a7dc50896b10da",
+      "skills": [
+        {
+          "name": "deno",
+          "path": "skills/deno/SKILL.md",
+          "blob": "08abb02c0815187fa3acc92a011869a7c4f360ce",
+          "task": "Runs and maintains Deno projects with dependency management, runtime permissions, formatting, linting and tests.",
+          "catalogue_id": "community:2db1abf3-fc60-54f8-992d-d1684cd0284b"
+        },
+        {
+          "name": "deno-deploy",
+          "path": "skills/deno-deploy/SKILL.md",
+          "blob": "f25bf4af8931ec2e6493324aeca238e9e10a17f0",
+          "task": "Prepares and deploys Deno projects with environment settings and verifies the running service.",
+          "catalogue_id": "community:6a32e454-bd0d-57e2-a653-e9f38a8c8ced"
+        },
+        {
+          "name": "deno-frontend",
+          "path": "skills/deno-frontend/SKILL.md",
+          "blob": "536333479a8318924bf748f9c7d8b0f9e038235b",
+          "task": "Chooses an existing frontend framework or Fresh and implements UI routes and islands under Deno.",
+          "catalogue_id": "community:a5ea6c1a-570b-5000-8a6d-743a4a488b37"
+        },
+        {
+          "name": "deno-sandbox",
+          "path": "skills/deno-sandbox/SKILL.md",
+          "blob": "06a9771b226d5dc25fb7c7ea4351b393143e58b6",
+          "task": "Builds isolated application execution with the Deno Sandbox SDK, including environment and network limits.",
+          "catalogue_id": "community:7df335e4-3828-5442-ba20-8b120526da06"
+        },
+        {
+          "name": "migrate-to-deno",
+          "path": "skills/migrate-to-deno/SKILL.md",
+          "blob": "5050cc6ce11be92d1346b742aed2ba9de4f0090c",
+          "task": "Plans and carries out an incremental migration from an existing JavaScript runtime or package manager.",
+          "catalogue_id": "community:321e46aa-a0bc-5f56-b820-af41db68b321"
+        }
+      ]
+    },
+    {
+      "provider": "Fastly",
+      "official_documentation": "https://www.fastly.com/documentation/reference/agent-setup/",
+      "repository": "https://github.com/fastly/fastly-agent-toolkit",
+      "repository_id": 1178247586,
+      "owner_id": 777070,
+      "commit": "4dc2fe2b3c345da145d97c9d3f27741f04f78ba4",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/fastly/fastly-agent-toolkit/blob/4dc2fe2b3c345da145d97c9d3f27741f04f78ba4/LICENSE",
+      "license_sha256": "e4d16738a1b13e7dd79aa2d532ffbd7e12ba4efe050bd67c6ddaa55b0f9ac794",
+      "skills": [
+        {
+          "name": "falco",
+          "path": "skills/falco/SKILL.md",
+          "blob": "c04fec9173ca5e69f34ec6cb1f1d46fdfbf16733",
+          "task": "Lints and tests Fastly VCL with request simulation and local assertion suites.",
+          "catalogue_id": "community:e35c962a-b474-5f47-aacf-bb4558e26028"
+        },
+        {
+          "name": "fastlike",
+          "path": "skills/fastlike/SKILL.md",
+          "blob": "d1283bf5ba2764058767129c7dbfc813a0e54d52",
+          "task": "Runs Fastly Compute WASM locally to validate host APIs and debug edge behavior.",
+          "catalogue_id": "community:664b28f2-de83-5d65-8a2c-d2057b65a369"
+        },
+        {
+          "name": "fastly",
+          "path": "skills/fastly/SKILL.md",
+          "blob": "abc44a770c8a7cc4c3b49d7571439ee6f3a9b49d",
+          "task": "Configures Fastly services, backend routing, caching and Compute, and diagnoses deployed service behavior.",
+          "catalogue_id": "community:972c2a7a-7c98-5b2f-b7f7-4806a282b060"
+        },
+        {
+          "name": "fastly-cli",
+          "path": "skills/fastly-cli/SKILL.md",
+          "blob": "ed4016f2b3f387e5ead588b5c58a859a520330fa",
+          "task": "Manages versioned CDN configuration and deploys Compute services using the Fastly CLI.",
+          "catalogue_id": "community:931cd011-d718-553d-80b3-fae538a512de"
+        },
+        {
+          "name": "fastly-fiddle",
+          "path": "skills/fastly-fiddle/SKILL.md",
+          "blob": "bbe12a1908378d08f8f45da4079560b99f149d38",
+          "task": "Builds assertion-based Fastly VCL integration tests on the edge and documents the public-upload boundary.",
+          "catalogue_id": "community:bc282611-0ce6-55ee-bed4-722623540f56"
+        },
+        {
+          "name": "fastly-ngwaf",
+          "path": "skills/fastly-ngwaf/SKILL.md",
+          "blob": "f35ad8e9ffc27fe06e36af62ec9a12ed8b638d5f",
+          "task": "Audits an authorized Fastly WAF workspace for missing or disabled documented protections.",
+          "catalogue_id": "community:94c9083f-27f0-52b0-8727-65d006b684ea"
+        },
+        {
+          "name": "fastly-reference-architectures",
+          "path": "skills/fastly-reference-architectures/SKILL.md",
+          "blob": "3e7fa6ea19f354fd90d21200f212110800a7a082",
+          "task": "Selects relevant Fastly architecture examples when designing an edge service.",
+          "catalogue_id": "community:4115f7c6-3f71-5ee4-80ea-7489c4408e53"
+        },
+        {
+          "name": "fastly-stats",
+          "path": "skills/fastly-stats/SKILL.md",
+          "blob": "e4f36ccc7297f285abdf4c1422c29445b7af3b5c",
+          "task": "Selects and interprets Fastly service metrics for cache, traffic, error and latency investigations.",
+          "catalogue_id": "community:40e7b033-9541-597a-aaf3-40d783808ea0"
+        },
+        {
+          "name": "viceroy",
+          "path": "skills/viceroy/SKILL.md",
+          "blob": "722dd406934b96a7860e0dd2fd25a8976d5b2ce7",
+          "task": "Runs Fastly Compute applications locally to test runtime and backend configuration.",
+          "catalogue_id": "community:19d2dcd5-5ce0-5ff7-afb3-e7d09e049388"
+        },
+        {
+          "name": "xvcl",
+          "path": "skills/xvcl/SKILL.md",
+          "blob": "642548f8b80473bc642e8f787000ccb620a1c058",
+          "task": "Builds reusable Fastly VCL configurations with the XVCL transpiler and validates compiled output.",
+          "catalogue_id": "community:9db37ef5-2133-5b4e-a6fa-e8bd8879cdad"
+        }
+      ]
+    },
+    {
+      "provider": "Hono",
+      "official_documentation": "https://hono.dev/docs/agents",
+      "repository": "https://github.com/honojs/skills",
+      "repository_id": 1352773419,
+      "owner_id": 98495527,
+      "commit": "e54ce51f6effaeb574ebd2629e89e086e14a2db3",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/LICENSE",
+      "license_sha256": "5cddf05ab7955c91818508831a233df4df502bd9fcdd1d8c9c01f53bba095d4b",
+      "skills": [
+        {
+          "name": "hono",
+          "path": "skills/hono/SKILL.md",
+          "blob": "d57ec4fa340202fd6d028da26b5b6152f29c4eb0",
+          "task": "Implements Hono routes, middleware and validation and verifies requests with the CLI and app test API.",
+          "catalogue_id": "community:f3618a75-90e6-566b-9de1-ac8a404f3c0a"
+        },
+        {
+          "name": "hono-jsx",
+          "path": "skills/hono-jsx/SKILL.md",
+          "blob": "be27d0a55e5af32c1cac5a44534806087fa0dca7",
+          "task": "Builds Hono server-rendered pages and browser components, including forms, styling and streaming.",
+          "catalogue_id": "community:245b61e2-cadf-5b9e-bdfd-c6a3f1e28512"
+        },
+        {
+          "name": "hono-void",
+          "path": "skills/hono-void/SKILL.md",
+          "blob": "6d338bd09a2598e9cfb76ddbb92eec7fbeb24c67",
+          "task": "Checks Void pages, actions and API routes with the Hono CLI and browser.",
+          "catalogue_id": "community:5216314c-2629-51f1-8bb0-e3741b17d047"
+        }
+      ]
+    },
+    {
+      "provider": "Nx",
+      "official_documentation": "https://nx.dev/docs/getting-started/ai-setup",
+      "repository": "https://github.com/nrwl/nx-ai-agents-config",
+      "repository_id": 1135642808,
+      "owner_id": 23692104,
+      "commit": "e12868afe87d8e4adc9bb6874c9fe62a32a59466",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/nrwl/nx-ai-agents-config/blob/e12868afe87d8e4adc9bb6874c9fe62a32a59466/LICENSE",
+      "license_sha256": "50bb7bf81374073606d3c3f277762d5222d82c918b2088f3789ed7e5f9f8b496",
+      "skills": [
+        {
+          "name": "monitor-ci",
+          "path": "skills/monitor-ci/SKILL.md",
+          "blob": "28e6656b6c0b541911fece0cc7972bebaccb6585",
+          "task": "Watches the associated Nx Cloud CI run, reports outcomes and handles suggested fixes within the configured approval mode.",
+          "catalogue_id": "community:0b5ae1af-c836-5539-b59f-5e93e31e4379"
+        },
+        {
+          "name": "nx-cloud-api",
+          "path": "skills/nx-cloud-api/SKILL.md",
+          "blob": "2f0ed4511ae48b53f1a75bf1999f666ae59aa632",
+          "task": "Queries the read-only Nx Cloud API for workspace and CI data with bounded results.",
+          "catalogue_id": "community:0e404b96-6da1-54ec-b2e6-6012e7404bbf"
+        },
+        {
+          "name": "nx-cloud-cache-investigator",
+          "path": "skills/nx-cloud-cache-investigator/SKILL.md",
+          "blob": "08774753dd14ab0bcfb0ddf1c41e62816782c01c",
+          "task": "Investigates an Nx cache replay or cache miss using task configuration and limited API evidence.",
+          "catalogue_id": "community:e09e68ad-b859-5df1-888f-13c964e003f7"
+        },
+        {
+          "name": "nx-cloud-ci-failure-review",
+          "path": "skills/nx-cloud-ci-failure-review/SKILL.md",
+          "blob": "a15587ab4e78f89a743c74203e7b9fb72557e12e",
+          "task": "Groups recurring Nx Cloud CI failures from bounded evidence and recommends the next diagnostic step.",
+          "catalogue_id": "community:14d0b26d-4274-5fd1-9bbf-094dd3936b3a"
+        },
+        {
+          "name": "nx-generate",
+          "path": "skills/nx-generate/SKILL.md",
+          "blob": "b21c62c7d2cb6354affeefc85136446534892adc",
+          "task": "Identifies and validates an Nx generator, then scaffolds the requested project or library.",
+          "catalogue_id": "community:ebf84ac5-453b-580a-a96d-8d2844086292"
+        },
+        {
+          "name": "nx-workspace",
+          "path": "skills/nx-workspace/SKILL.md",
+          "blob": "1616c50f51aa3599ce2ec250ecc38d2d23c9a49b",
+          "task": "Inspects projects, configuration, targets and dependency relationships when starting work in an Nx workspace.",
+          "catalogue_id": "54a72b30-4148-5ec7-8ec8-fd8e4fdb699a"
+        }
+      ]
+    },
+    {
+      "provider": "Svelte",
+      "official_documentation": "https://svelte.dev/docs/ai/claude-plugin",
+      "repository": "https://github.com/sveltejs/ai-tools",
+      "repository_id": 1054419133,
+      "owner_id": 23617963,
+      "commit": "32e081d9b0e5f444bbdfda1cdad6a67a57275692",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/LICENSE",
+      "license_sha256": "b94e2313723c4920d2919417a85261d02123a9ee3a0deb79a43c2cd960d5dd1d",
+      "skills": [
+        {
+          "name": "svelte-code-writer",
+          "path": "tools/skills/svelte-code-writer/SKILL.md",
+          "blob": "491c425652184a6f37e7154ac73d0d5217dbb0ff",
+          "task": "Looks up the matching Svelte API and analyzes or corrects component code with the Svelte CLI.",
+          "catalogue_id": "community:0795a44a-603c-5f66-8965-bcaf679df4e7"
+        },
+        {
+          "name": "svelte-core-bestpractices",
+          "path": "tools/skills/svelte-core-bestpractices/SKILL.md",
+          "blob": "dfd99f64e00a06d714dc28d72ba89b68a281b286",
+          "task": "Implements and reviews Svelte components using documented reactivity, events, styling and async patterns.",
+          "catalogue_id": "community:eb84603c-c9e2-5b9e-8bdc-e176b9fb52c6"
+        }
+      ]
+    },
+    {
+      "provider": "WorkOS",
+      "official_documentation": "https://workos.com/blog/widget-skills",
+      "repository": "https://github.com/workos/skills",
+      "repository_id": 1151642686,
+      "owner_id": 47638084,
+      "commit": "0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab",
+      "checked_at": "2026-12-19T01:07:15.030668+00:00",
+      "license": "MIT",
+      "license_scope": "repository",
+      "license_url": "https://github.com/workos/skills/blob/0d52ce6c7b91c0a97fe04c745d6a72635de2c7ab/LICENSE",
+      "license_sha256": "c33f799eb6e0a36c1d683f2814daf0a107a505830f107a0f8dfd20a9870c2f51",
+      "skills": [
+        {
+          "name": "workos",
+          "path": "plugins/workos/skills/workos/SKILL.md",
+          "blob": "f9513d15d48d357cc2e7730643ff4c339229d1d7",
+          "task": "Chooses product and SDK guidance for building, debugging and migrating WorkOS authentication and enterprise identity.",
+          "catalogue_id": "community:de3e84f3-55d9-539a-a7ec-323fe3c55174"
+        },
+        {
+          "name": "workos-widgets",
+          "path": "plugins/workos/skills/workos-widgets/SKILL.md",
+          "blob": "4581fee47540e2b955eafe99edccae9f08fe2683",
+          "task": "Integrates account and organization widgets with server-generated tokens, UI wiring and verification.",
+          "catalogue_id": "community:1a33f3ce-3dfe-5a8e-8e37-606544fa12fd"
+        }
+      ]
+    }
+  ],
+  "excluded_paths": [
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "path": "skills/link-workspace-packages/SKILL.md",
+      "blob": "de1313497a3ce22432f2711e00c72b542334ef08",
+      "existing_source": "https://github.com/supabase/supabase-js/blob/0b83a9c1594af9ee4667fcf32bf1f77a1a12f0db/.agents/skills/link-workspace-packages/SKILL.md",
+      "reason": "The exact instruction blob is already indexed."
+    },
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "path": "skills/nx-import/SKILL.md",
+      "blob": "b1cd381d3ddb5beabdb8207cecb17d68604f61f6",
+      "existing_source": "https://github.com/supabase/supabase-js/blob/0b83a9c1594af9ee4667fcf32bf1f77a1a12f0db/.agents/skills/nx-import/SKILL.md",
+      "reason": "The exact instruction blob is already indexed."
+    },
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "path": "skills/nx-plugins/SKILL.md",
+      "blob": "89223c7f2abf88a458253f7591c324a4fea802ee",
+      "existing_source": "https://github.com/supabase/supabase-js/blob/0b83a9c1594af9ee4667fcf32bf1f77a1a12f0db/.agents/skills/nx-plugins/SKILL.md",
+      "reason": "The exact instruction blob is already indexed."
+    },
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "path": "skills/nx-run-tasks/SKILL.md",
+      "blob": "7f1263a572503a8a1180a2e71e2cd851c71516d6",
+      "existing_source": "https://github.com/supabase/supabase-js/blob/0b83a9c1594af9ee4667fcf32bf1f77a1a12f0db/.agents/skills/nx-run-tasks/SKILL.md",
+      "reason": "The exact instruction blob is already indexed."
+    },
+    {
+      "repository": "sveltejs/ai-tools",
+      "reason": "Same-blob client copies and internal contributor skills omitted. The maintained common paths provide the two public Svelte development skills."
+    },
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "reason": "The official general installation collection is under skills/. Generated per-client copies and plugin-only variants omitted."
+    },
+    {
+      "repository": "workos/skills",
+      "path": "well-known/setup/SKILL.md",
+      "reason": "The published setup endpoint uses a directory other than its declared skill name. The main WorkOS skill covers the same AuthKit setup path."
+    }
+  ]
+}

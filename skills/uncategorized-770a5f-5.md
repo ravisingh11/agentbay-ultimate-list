@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-4.md) · [Next →](uncategorized-770a5f-6.md)
 
-2,845 listings · Page 5 of 15
+2,844 listings · Page 5 of 15
 
 - **ethbak/claude-code-minis** — [Website](<https://github.com/ethbak/claude-code-minis>) · [GitHub](<https://github.com/ethbak/claude-code-minis>) · **License: MIT** · **★ 1** (as of 2026-11-08) — ethbak/claude-code-minis is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **etsy-listing-photography** — [Website](<https://github.com/nexscope-ai/ecommerce-skills>) · [GitHub](<https://github.com/nexscope-ai/ecommerce-skills>) · **License: MIT** · Stars: not recorded — etsy-listing-photography is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.

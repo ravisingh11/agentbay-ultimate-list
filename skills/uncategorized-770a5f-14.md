@@ -4,9 +4,8 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-13.md) · [Next →](uncategorized-770a5f-15.md)
 
-2,845 listings · Page 14 of 15
+2,844 listings · Page 14 of 15
 
-- **toppynl/ecom-copycat-takedown** — [Website](<https://github.com/toppynl/ecom-copycat-takedown>) · [GitHub](<https://github.com/toppynl/ecom-copycat-takedown>) · **License: MIT** · Stars: not recorded — toppynl/ecom-copycat-takedown is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 - **totwo2/reskill** — [Website](<https://github.com/totwo2/reskill>) · [GitHub](<https://github.com/totwo2/reskill>) · **License: MIT** · Stars: not recorded — totwo2/reskill is listed as an agent-skill repository. Its catalogue topics include workflow automation and software engineering.
 - **toverux/cantrips** — [Website](<https://github.com/toverux/cantrips>) · [GitHub](<https://github.com/toverux/cantrips>) · **License: MIT** · Stars: not recorded — toverux/cantrips is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **TrackIQ-HQ/trackiq-amazon-listing-monitor** — [Website](<https://github.com/trackiq-hq/trackiq-amazon-listing-monitor>) · [GitHub](<https://github.com/trackiq-hq/trackiq-amazon-listing-monitor>) · **License: MIT** · Stars: not recorded — TrackIQ-HQ/trackiq-amazon-listing-monitor is listed as an agent-skill repository. Its catalogue topics include MCP tool integration.
@@ -206,5 +205,6 @@
 - **xnyzer/coding-kit** — [Website](<https://github.com/xnyzer/coding-kit>) · [GitHub](<https://github.com/xnyzer/coding-kit>) · **License: Apache-2.0** · Stars: not recorded — xnyzer/coding-kit is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **xs2tariqrasheed/strict-property-access** — [Website](<https://github.com/xs2tariqrasheed/strict-property-access>) · [GitHub](<https://github.com/xs2tariqrasheed/strict-property-access>) · **License: MIT** · Stars: not recorded — xs2tariqrasheed/strict-property-access is listed as an agent-skill repository. Its catalogue topics include software engineering.
 - **xsyetopz/claudetto** — [Website](<https://github.com/xsyetopz/claudetto>) · [GitHub](<https://github.com/xsyetopz/claudetto>) · **License: MIT** · Stars: not recorded — xsyetopz/claudetto is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
+- **xtieume/testcase** — [Website](<https://github.com/xtieume/testcase>) · [GitHub](<https://github.com/xtieume/testcase>) · **License: MIT** · Stars: not recorded — xtieume/testcase is listed as an agent-skill repository. A specific capability summary has not been established from the available catalogue metadata.
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](uncategorized-770a5f-13.md) · [Next →](uncategorized-770a5f-15.md)
