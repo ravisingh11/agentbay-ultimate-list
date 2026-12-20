@@ -1,0 +1,53 @@
+name: Render the provider catalogue proposal
+on:
+  push:
+    branches: [codex/provider-catalogue-render-20261220]
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.repository == 'ravisingh11/agentbay-ultimate-list'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c881273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Render and validate the catalogue from maintained inputs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import json
+          source = Path('data/curation.json')
+          previous = source.read_bytes()
+          manifest = json.loads(Path('sync-manifest.json').read_text())
+          assert hashlib.sha256(previous).hexdigest() == manifest['inputs'][str(source)]['sha256']
+          data = json.loads(previous)
+          additions = json.loads(Path('data/provider-catalogue-render-input-20261220.json').read_text())
+          ids = {row['id'] for group in ('additions', 'corrections', 'exclusions') for row in data[group]}
+          assert len(additions) == 23 and all(row['id'] not in ids for row in additions)
+          data['additions'].extend(additions)
+          source.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
+          python3 scripts/catalog.py render
+          python3 scripts/catalog.py check
+          python3 -m unittest discover -s tests -q
+          git diff --check
+      - name: Save the generated proposal on the staging branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_REF" = "refs/heads/codex/provider-catalogue-render-20261220"
+          git rm -- ".github/workflows/provider-catalogue-render-20261220.yml" "data/provider-catalogue-render-input-20261220.json"
+          git add -A -- README.md catalog.json catalog.csv data/curation.json docs/providers.md provenance projects skills sync-manifest.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Generate and validate provider catalogue outputs'
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/codex/provider-catalogue-render-20261220"
