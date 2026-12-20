@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-9.md) · [Next →](software-development-e36077-11.md)
 
-10,638 listings · Page 10 of 54
+10,650 listings · Page 10 of 54
 
 - **byted-tos-openclaw-backup** — [Website](<https://github.com/bytedance/agentkit-samples/blob/75abb6c5cb9b310338db8bafe3ffc7d7ecec2834/skills/byted-tos-openclaw-backup/SKILL.md>) · [GitHub](<https://github.com/bytedance/agentkit-samples>) · **License: Apache-2.0** · **★ 484** (as of 2026-11-08) · **ByteDance · Official source** — byted-tos-openclaw-backup is listed as an agent skill. Its catalogue topics include software engineering.
 - **byted-tos-workspace-netdrive** — [Website](<https://github.com/bytedance/agentkit-samples/blob/75abb6c5cb9b310338db8bafe3ffc7d7ecec2834/skills/byted-tos-workspace-netdrive/SKILL.md>) · [GitHub](<https://github.com/bytedance/agentkit-samples>) · **License: Apache-2.0** · **★ 484** (as of 2026-11-08) · **ByteDance · Official source** — byted-tos-workspace-netdrive is listed as an agent skill. Its catalogue topics include software engineering.

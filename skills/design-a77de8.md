@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md)
 
-47 listings · Page 1 of 1
+48 listings · Page 1 of 1
 
 - **adiolk98/clean-diagram** — [Website](<https://github.com/adiolk98/clean-diagram>) · [GitHub](<https://github.com/adiolk98/clean-diagram>) · **License: MIT** · **★ 0** (as of 2026-11-08) — adiolk98/clean-diagram is listed as an agent-skill repository. Its catalogue topics include design workflows and software engineering.
 - **ansh2807/creative-ui** — [Website](<https://github.com/ansh2807/creative-ui>) · [GitHub](<https://github.com/ansh2807/creative-ui>) · **License: MIT** · **★ 0** (as of 2026-11-08) — ansh2807/creative-ui is listed as an agent-skill repository. Its catalogue topics include design workflows and software engineering.
@@ -22,6 +22,7 @@
 - **EllypsisAI/ellypsis-plugin-labs** — [Website](<https://github.com/ellypsisai/ellypsis-plugin-labs>) · [GitHub](<https://github.com/ellypsisai/ellypsis-plugin-labs>) · **License: MIT** · **★ 0** (as of 2026-11-08) — EllypsisAI/ellypsis-plugin-labs is listed as an agent-skill repository. Its catalogue topics include design workflows.
 - **Ferousco-dev/anti-slop-design** — [Website](<https://github.com/ferousco-dev/anti-slop-design>) · [GitHub](<https://github.com/ferousco-dev/anti-slop-design>) · **License: MIT** · **★ 21** (as of 2026-11-08) — Ferousco-dev/anti-slop-design is listed as an agent-skill repository. Its catalogue topics include design workflows and software engineering.
 - **figma** — [Website](<https://github.com/heygen-com/hyperframes>) · [GitHub](<https://github.com/heygen-com/hyperframes>) · **License: Apache-2.0** · **★ 80,754** (as of 2026-11-08) — figma is listed as an agent skill. Its catalogue topics include design workflows.
+- **Figma MCP skills reference** — [Website](<https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP>) · [GitHub](<https://github.com/figma/mcp-server-guide>) · **License: LicenseRef-Figma-Developer-Terms** · Stars: not recorded · **Figma · Official source** — Figma MCP skills reference is listed as an agent-skill repository. Its catalogue topics include design workflows and MCP tool integration.
 - **frontend-design** — [Website](<https://github.com/anthropics/claude-code>) · [GitHub](<https://github.com/anthropics/claude-code>) · **License: LicenseRef-Anthropic-Commercial-Terms** · **★ 154,944** (as of 2026-11-08) · **Anthropic · Official source** — frontend-design is listed as an agent skill. Its catalogue topics include design workflows.
 - **game-ui-design** — [Website](<https://github.com/omer-metin/skills-for-antigravity>) · [GitHub](<https://github.com/omer-metin/skills-for-antigravity>) · **License: Apache-2.0** · Stars: not recorded — game-ui-design is listed as an agent skill. Its catalogue topics include design workflows.
 - **go165/agent-skill-groups** — [Website](<https://github.com/go165/agent-skill-groups>) · [GitHub](<https://github.com/go165/agent-skill-groups>) · **License: MIT** · **★ 3** (as of 2026-11-08) — go165/agent-skill-groups is listed as an agent-skill repository. Its catalogue topics include design workflows.
