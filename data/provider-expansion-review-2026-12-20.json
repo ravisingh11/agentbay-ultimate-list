@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "instruction_execution": false,
+  "providers": [
+    {
+      "provider": "Atlassian",
+      "repository": "https://github.com/atlassian/forge-skills",
+      "official_documentation": "https://developer.atlassian.com/platform/forge/ai-development-toolkit/forge-developer-skills/",
+      "commit": "73765c9f6a8b32981756cbb78a20144dce49420a",
+      "checked_at": "2026-12-20",
+      "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+      "license_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/LICENSE",
+      "license_blob": "4782fbd73a20e41ea716199be4436c9a8e659078",
+      "skills": [
+        {
+          "name": "forge-app-builder",
+          "path": "skills/forge-app-builder/SKILL.md",
+          "blob": "ea7f23e881cb7f17919e6bb36298fbc318dae7c9",
+          "task": "Build Forge apps with the platform APIs and deployment workflow.",
+          "category": "Software development",
+          "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+          "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+          "license_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/LICENSE",
+          "license_blob": "4782fbd73a20e41ea716199be4436c9a8e659078",
+          "catalogue_id": "community:c7b9daa5-3773-594e-9945-436bf613383c"
+        },
+        {
+          "name": "forge-app-review",
+          "path": "skills/forge-app-review/SKILL.md",
+          "blob": "f3125aad260d91214026bab318c73228332cc910",
+          "task": "Review a Forge app before deploying it.",
+          "category": "Software development",
+          "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+          "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+          "license_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/LICENSE",
+          "license_blob": "4782fbd73a20e41ea716199be4436c9a8e659078",
+          "catalogue_id": "community:037bdc40-e01e-5b85-970f-d2af9e9b2a66"
+        },
+        {
+          "name": "forge-debugger",
+          "path": "skills/forge-debugger/SKILL.md",
+          "blob": "b96cc3f64aaacb7b4fdaba5cae8c5b08e46e3022",
+          "task": "Use Forge logs and diagnostics to identify app and deployment problems.",
+          "category": "Software testing",
+          "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+          "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+          "license_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/LICENSE",
+          "license_blob": "4782fbd73a20e41ea716199be4436c9a8e659078",
+          "catalogue_id": "community:794c5dd0-47d8-5ed0-b4cc-72c3e1b10c72"
+        },
+        {
+          "name": "forge-cost-optimizer",
+          "path": "skills/forge-cost-optimizer/SKILL.md",
+          "blob": "ed02a4fc59a290bfda53c6c052c0e696b5f6c295",
+          "task": "Review Forge app resource use and identify avoidable runtime costs.",
+          "category": "Software development",
+          "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+          "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+          "license_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/LICENSE",
+          "license_blob": "4782fbd73a20e41ea716199be4436c9a8e659078",
+          "catalogue_id": "community:d9710258-73bb-5b91-a5fc-b00180601170"
+        }
+      ]
+    },
+    {
+      "provider": "ClickHouse",
+      "repository": "https://github.com/ClickHouse/agent-skills",
+      "official_documentation": "https://clickhouse.com/blog/introducing-clickhouse-agent-skills",
+      "commit": "1b0fead245915cea4521b5dd1afc880401e32dfa",
+      "checked_at": "2026-12-20",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "skills": [
+        {
+          "name": "clickhouse-best-practices",
+          "path": "skills/clickhouse-best-practices/SKILL.md",
+          "blob": "44515db9dc609aa44f1332c0a8014424782580e7",
+          "task": "Design ClickHouse schemas and improve ingestion and query performance.",
+          "category": "Data analysis",
+          "license": "Apache-2.0",
+          "license_scope": "skill",
+          "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+          "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "catalogue_id": "community:e347942d-8ee1-52b9-9562-71b9e8bc7a2e"
+        },
+        {
+          "name": "clickhouse-architecture-advisor",
+          "path": "skills/clickhouse-architecture-advisor/SKILL.md",
+          "blob": "c8516f71253cb81f7d58aab12885ac6ebd23727c",
+          "task": "Choose ClickHouse data models and ingestion patterns for a workload.",
+          "category": "Data analysis",
+          "license": "Apache-2.0",
+          "license_scope": "skill",
+          "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+          "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "catalogue_id": "community:b036fa72-3ace-5f53-a827-84130bafb366"
+        },
+        {
+          "name": "clickhouse-js-node-coding",
+          "path": "skills/clickhouse-js-node-coding/SKILL.md",
+          "blob": "6429830f784e6973564d16c31c65dbc1e1412aa9",
+          "task": "Add typed ClickHouse queries and inserts to Node.js applications.",
+          "category": "Software development",
+          "license": "Apache-2.0",
+          "license_scope": "repository",
+          "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+          "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "catalogue_id": "community:9ae2de10-3e91-53ca-bf4e-b8d82e55a702"
+        },
+        {
+          "name": "clickhouse-js-node-troubleshooting",
+          "path": "skills/clickhouse-js-node-troubleshooting/SKILL.md",
+          "blob": "3d3cebc8ec29c90db63a3d8f5e465dc2493ff21c",
+          "task": "Diagnose ClickHouse Node.js client connection and query problems.",
+          "category": "Software testing",
+          "license": "Apache-2.0",
+          "license_scope": "repository",
+          "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+          "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "catalogue_id": "community:9a3c1259-ced4-5de2-ac50-a831fbaf3951"
+        },
+        {
+          "name": "clickstack-otel-collector",
+          "path": "skills/clickstack-otel-collector/SKILL.md",
+          "blob": "e992ec129d31af200156d3f00953455c8f9a7902",
+          "task": "Configure OpenTelemetry collection for ClickStack.",
+          "category": "Monitoring and operations",
+          "license": "Apache-2.0",
+          "license_scope": "skill",
+          "license_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/LICENSE",
+          "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "catalogue_id": "community:1288743f-e859-5cc5-bc40-1420a22bde4e"
+        }
+      ]
+    },
+    {
+      "provider": "Figma",
+      "repository": "https://github.com/figma/mcp-server-guide",
+      "official_documentation": "https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP",
+      "commit": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e",
+      "checked_at": "2026-12-20",
+      "license": "LicenseRef-Figma-Developer-Terms",
+      "license_url": "https://www.figma.com/legal/developer-terms/",
+      "license_blob": "db57d6d6d497f252edcffa3d06771642d9e7a95f",
+      "skills": [],
+      "finder_enrollment": "source_link_only",
+      "catalogue_id": "community:09f0e7ad-7131-5097-b7b1-206d0415c4cd"
+    },
+    {
+      "provider": "Langfuse",
+      "repository": "https://github.com/langfuse/skills",
+      "official_documentation": "https://langfuse.com/docs/api-and-data-platform/features/agent-skill",
+      "commit": "e2b82c9d6b83520c1cba5476c98b3f9973f0d42d",
+      "checked_at": "2026-12-20",
+      "license": "MIT",
+      "license_url": "https://github.com/langfuse/skills/blob/e2b82c9d6b83520c1cba5476c98b3f9973f0d42d/LICENSE",
+      "license_blob": "550653a474546ca541c8b50ab3ad0b5cb5ba22a2",
+      "skills": [
+        {
+          "name": "langfuse",
+          "path": "skills/langfuse/SKILL.md",
+          "blob": "e71e3459050eeeb9435a2bf64a02ea3ca148559e",
+          "task": "Instrument LLM applications, inspect traces and prompts, and set up evaluations.",
+          "category": "Observability and eval ops",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/langfuse/skills/blob/e2b82c9d6b83520c1cba5476c98b3f9973f0d42d/LICENSE",
+          "license_blob": "550653a474546ca541c8b50ab3ad0b5cb5ba22a2",
+          "catalogue_id": "community:1a68629b-a197-51e6-ac15-2687695562eb"
+        },
+        {
+          "name": "migrate-to-langfuse",
+          "path": "skills/migrate-to-langfuse/SKILL.md",
+          "blob": "f77ffc0b4bc9157988e2eb64e8f0581325d2e80b",
+          "task": "Plan and carry out a migration of LLM traces, datasets, and evaluators to Langfuse.",
+          "category": "Observability and eval ops",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/langfuse/skills/blob/e2b82c9d6b83520c1cba5476c98b3f9973f0d42d/LICENSE",
+          "license_blob": "550653a474546ca541c8b50ab3ad0b5cb5ba22a2",
+          "catalogue_id": "community:80dcf98a-077c-5e24-b759-672ff8ee1419"
+        }
+      ]
+    },
+    {
+      "provider": "PostHog",
+      "repository": "https://github.com/PostHog/ai-plugin",
+      "official_documentation": "https://posthog.com/docs/model-context-protocol/codex",
+      "commit": "de8be0b2087a9c7cc5b17ffe5e8d72f021bf886c",
+      "checked_at": "2026-12-20",
+      "license": "MIT",
+      "license_url": "https://github.com/PostHog/ai-plugin/blob/de8be0b2087a9c7cc5b17ffe5e8d72f021bf886c/LICENSE",
+      "license_blob": "4267194a9f62c1cc253414457eb4059c4d2c8471",
+      "skills": [
+        {
+          "name": "setup",
+          "path": "openai-listing/plugin/skills/setup/SKILL.md",
+          "blob": "75d5d40041017ade994eeb04171cd65f98a27e85",
+          "task": "Set up the PostHog plugin and connect a project for product analytics.",
+          "category": "Data analysis",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/PostHog/ai-plugin/blob/de8be0b2087a9c7cc5b17ffe5e8d72f021bf886c/LICENSE",
+          "license_blob": "4267194a9f62c1cc253414457eb4059c4d2c8471",
+          "catalogue_id": "community:7636644f-7851-553b-be80-fd23cdb309a9"
+        }
+      ]
+    },
+    {
+      "provider": "RevenueCat",
+      "repository": "https://github.com/RevenueCat/ai-toolkit",
+      "official_documentation": "https://www.revenuecat.com/docs/tools/ai-toolkit/skills",
+      "commit": "1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+      "checked_at": "2026-12-20",
+      "license": "MIT",
+      "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+      "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+      "skills": [
+        {
+          "name": "integrate-revenuecat",
+          "path": "revenuecat/skills/integrate-revenuecat/SKILL.md",
+          "blob": "96c03a437f0da71bcd89e2b019d57c70f2331924",
+          "task": "Integrate the RevenueCat SDK into a mobile app.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+          "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+          "catalogue_id": "community:f6a81493-0371-579f-ba25-bb7ff9d646cc"
+        },
+        {
+          "name": "project-setup",
+          "path": "revenuecat/skills/project-setup/SKILL.md",
+          "blob": "7f668cae0871ea93b038e3606a34f36a50a298bd",
+          "task": "Configure a RevenueCat project and its products, entitlements, and offerings.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+          "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+          "catalogue_id": "community:bf130e10-6a31-5f22-87ec-11564786c104"
+        },
+        {
+          "name": "paywall",
+          "path": "revenuecat/skills/paywall/SKILL.md",
+          "blob": "ce85c94a20de35d846781831d8539318fd555ef5",
+          "task": "Configure and publish a RevenueCat paywall.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+          "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+          "catalogue_id": "community:0bc46d38-f973-58ca-98f2-b8d747e37744"
+        },
+        {
+          "name": "entitlements-gate",
+          "path": "revenuecat/skills/entitlements-gate/SKILL.md",
+          "blob": "4fabd7c6ae5fe37cdd93b5a714e8ec63064b384a",
+          "task": "Gate app features based on RevenueCat subscription entitlements.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+          "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+          "catalogue_id": "community:bddc2bfb-7e1d-530b-bbfa-7ca834c2991e"
+        },
+        {
+          "name": "testing-purchases",
+          "path": "revenuecat/skills/testing-purchases/SKILL.md",
+          "blob": "4b8c4c72eceaaa6808876130e3a7dcf22fd1c185",
+          "task": "Test purchase and restore flows before shipping a mobile app.",
+          "category": "Software testing",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/LICENSE",
+          "license_blob": "58dd17df07501e13c0260495fae71231e900b150",
+          "catalogue_id": "community:fb992ddf-966b-5169-9ba9-3d9e278a6784"
+        },
+        {
+          "name": "rc-plan-changes",
+          "path": "revenuecat-play-billing/skills/rc-plan-changes/SKILL.md",
+          "blob": "2d6e25f1202ee481fafa5a06557d7cee5c866ee1",
+          "task": "Handle Google Play subscription upgrades and downgrades.",
+          "category": "Software development",
+          "license": "Apache-2.0",
+          "license_scope": "skill",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat-play-billing/LICENSE",
+          "license_blob": "5f30b975615468d4793041600f769e173e8a3ffc",
+          "catalogue_id": "community:85795aa8-dc5d-5346-aa41-e23e91d45236"
+        },
+        {
+          "name": "rc-payment-recovery",
+          "path": "revenuecat-play-billing/skills/rc-payment-recovery/SKILL.md",
+          "blob": "1418881b99eb95091b6285eaf6ce741d4770147f",
+          "task": "Handle interrupted Google Play subscription payments and recovery states.",
+          "category": "Software development",
+          "license": "Apache-2.0",
+          "license_scope": "skill",
+          "license_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat-play-billing/LICENSE",
+          "license_blob": "5f30b975615468d4793041600f769e173e8a3ffc",
+          "catalogue_id": "community:ece9c8f0-b25f-56a4-b7ec-536ec82d3d05"
+        }
+      ]
+    },
+    {
+      "provider": "Temporal",
+      "repository": "https://github.com/temporalio/claude-temporal-plugin",
+      "official_documentation": "https://docs.temporal.io/with-ai",
+      "commit": "a33f5c174cdc53133eaec8b8f425176170c835d1",
+      "checked_at": "2026-12-20",
+      "license": "MIT",
+      "license_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/LICENSE",
+      "license_blob": "7092ef5b7509a89b861a4bda602424dfc19d2435",
+      "skills": [
+        {
+          "name": "temporal-developer",
+          "path": "skills/temporal-developer/SKILL.md",
+          "blob": "e73f2ea700bad115866d5289443100b1fad3b48f",
+          "task": "Design and test Temporal workflows, activities, and retry policies.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/LICENSE",
+          "license_blob": "7092ef5b7509a89b861a4bda602424dfc19d2435",
+          "catalogue_id": "community:1d84b733-7926-55ee-9def-2050dcb1a3a8"
+        },
+        {
+          "name": "temporal-observability",
+          "path": "skills/temporal-observability/SKILL.md",
+          "blob": "b578b9a2fa192523ddc5eed84132300a7ebbefd0",
+          "task": "Configure metrics collection and diagnose Temporal workflow and worker problems.",
+          "category": "Monitoring and operations",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/LICENSE",
+          "license_blob": "7092ef5b7509a89b861a4bda602424dfc19d2435",
+          "catalogue_id": "community:40001e9e-1f33-5ccc-85a1-450614ec6923"
+        },
+        {
+          "name": "temporal-serverless",
+          "path": "skills/temporal-serverless/SKILL.md",
+          "blob": "7fccb4abae3926e4e0d8e823acd83df2395612f8",
+          "task": "Build, configure, and troubleshoot serverless Temporal workers.",
+          "category": "Software development",
+          "license": "MIT",
+          "license_scope": "repository",
+          "license_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/LICENSE",
+          "license_blob": "7092ef5b7509a89b861a4bda602424dfc19d2435",
+          "catalogue_id": "community:d44c27a2-75a6-5b30-8d6a-47e7744f3155"
+        }
+      ]
+    }
+  ]
+}

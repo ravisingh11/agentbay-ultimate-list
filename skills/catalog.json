@@ -55176,7 +55176,7 @@
     "github_stars": 30,
     "github_stars_checked_at": "2026-11-08T10:03:05.440Z",
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "Atlassian"
   },
   {
     "id": "1cb0b071-96d5-59a5-a8b9-72ee1df8d9c4",
@@ -115039,6 +115039,118 @@
     "preferred_provider": "Meta"
   },
   {
+    "id": "community:b036fa72-3ace-5f53-a827-84130bafb366",
+    "name": "clickhouse-architecture-advisor",
+    "description": "clickhouse-architecture-advisor is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/skills/clickhouse-architecture-advisor/SKILL.md",
+    "repository_url": "https://github.com/ClickHouse/agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "ClickHouse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "ClickHouse"
+  },
+  {
+    "id": "community:e347942d-8ee1-52b9-9562-71b9e8bc7a2e",
+    "name": "clickhouse-best-practices",
+    "description": "clickhouse-best-practices is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/skills/clickhouse-best-practices/SKILL.md",
+    "repository_url": "https://github.com/ClickHouse/agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "ClickHouse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "ClickHouse"
+  },
+  {
+    "id": "community:9ae2de10-3e91-53ca-bf4e-b8d82e55a702",
+    "name": "clickhouse-js-node-coding",
+    "description": "clickhouse-js-node-coding is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/skills/clickhouse-js-node-coding/SKILL.md",
+    "repository_url": "https://github.com/ClickHouse/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "ClickHouse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "ClickHouse"
+  },
+  {
+    "id": "community:9a3c1259-ced4-5de2-ac50-a831fbaf3951",
+    "name": "clickhouse-js-node-troubleshooting",
+    "description": "clickhouse-js-node-troubleshooting is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/skills/clickhouse-js-node-troubleshooting/SKILL.md",
+    "repository_url": "https://github.com/ClickHouse/agent-skills",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "ClickHouse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "ClickHouse"
+  },
+  {
     "id": "8849e781-147d-53b6-84cb-5df469e81094",
     "name": "clickhouse-logs-queries",
     "description": "clickhouse-logs-queries is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -115093,6 +115205,34 @@
     "github_stars_checked_at": "2026-11-08T10:00:57.324Z",
     "recommended": false,
     "preferred_provider": "JetBrains"
+  },
+  {
+    "id": "community:1288743f-e859-5cc5-bc40-1420a22bde4e",
+    "name": "clickstack-otel-collector",
+    "description": "clickstack-otel-collector is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/ClickHouse/agent-skills/blob/1b0fead245915cea4521b5dd1afc880401e32dfa/skills/clickstack-otel-collector/SKILL.md",
+    "repository_url": "https://github.com/ClickHouse/agent-skills",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "ClickHouse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "ClickHouse"
   },
   {
     "id": "5455f465-8237-52f5-9687-0da63d701db3",
@@ -198994,6 +199134,34 @@
     "preferred_provider": "NVIDIA"
   },
   {
+    "id": "community:bddc2bfb-7e1d-530b-bbfa-7ca834c2991e",
+    "name": "entitlements-gate",
+    "description": "entitlements-gate is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/entitlements-gate/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
+  },
+  {
     "id": "2af7bf17-c038-5358-b5e3-88b04f0b4fc3",
     "name": "entity-compliance",
     "description": "entity-compliance is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -214517,6 +214685,36 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:09f0e7ad-7131-5097-b7b1-206d0415c4cd",
+    "name": "Figma MCP skills reference",
+    "description": "Figma MCP skills reference is listed as an agent-skill repository. Its catalogue topics include design workflows and MCP tool integration.",
+    "type": "Skill Repository",
+    "website_url": "https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP",
+    "repository_url": "https://github.com/figma/mcp-server-guide",
+    "categories": [
+      "Design"
+    ],
+    "tags": [
+      "Figma",
+      "MCP",
+      "Design"
+    ],
+    "use_cases": [
+      "Organize design-related work",
+      "Explore integrations with MCP tools"
+    ],
+    "license": "LicenseRef-Figma-Developer-Terms",
+    "license_scope": "Figma Developer Terms provide a limited grant for supported Figma integrations. See the publisher’s terms.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Figma"
+  },
+  {
     "id": "7e0c2810-57b0-59aa-9579-ba42a3a7ca46",
     "name": "figma-code-connect",
     "description": "figma-code-connect is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -222393,6 +222591,118 @@
     "github_stars_checked_at": "2026-11-08T10:01:26.805Z",
     "recommended": false,
     "preferred_provider": "Snowflake"
+  },
+  {
+    "id": "community:c7b9daa5-3773-594e-9945-436bf613383c",
+    "name": "forge-app-builder",
+    "description": "forge-app-builder is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/skills/forge-app-builder/SKILL.md",
+    "repository_url": "https://github.com/atlassian/forge-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Atlassian",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+    "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Atlassian"
+  },
+  {
+    "id": "community:037bdc40-e01e-5b85-970f-d2af9e9b2a66",
+    "name": "forge-app-review",
+    "description": "forge-app-review is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/skills/forge-app-review/SKILL.md",
+    "repository_url": "https://github.com/atlassian/forge-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Atlassian",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+    "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Atlassian"
+  },
+  {
+    "id": "community:d9710258-73bb-5b91-a5fc-b00180601170",
+    "name": "forge-cost-optimizer",
+    "description": "forge-cost-optimizer is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/skills/forge-cost-optimizer/SKILL.md",
+    "repository_url": "https://github.com/atlassian/forge-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Atlassian",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+    "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Atlassian"
+  },
+  {
+    "id": "community:794c5dd0-47d8-5ed0-b4cc-72c3e1b10c72",
+    "name": "forge-debugger",
+    "description": "forge-debugger is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/atlassian/forge-skills/blob/73765c9f6a8b32981756cbb78a20144dce49420a/skills/forge-debugger/SKILL.md",
+    "repository_url": "https://github.com/atlassian/forge-skills",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "Atlassian",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "LicenseRef-Publisher-Modified-Apache-2.0-4782fbd73a",
+    "license_scope": "Publisher-modified Apache 2.0 terms at the pinned revision. Follow the complete publisher licence for the grant and conditions.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Atlassian"
   },
   {
     "id": "84c56b22-1544-5741-85a6-eeb343584c7a",
@@ -279743,6 +280053,34 @@
     "preferred_provider": "GitHub"
   },
   {
+    "id": "community:f6a81493-0371-579f-ba25-bb7ff9d646cc",
+    "name": "integrate-revenuecat",
+    "description": "integrate-revenuecat is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/integrate-revenuecat/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
+  },
+  {
     "id": "1e0f6948-3666-5788-9e94-7057d50af81c",
     "name": "integrate-webapi",
     "description": "integrate-webapi is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -311306,6 +311644,34 @@
     "github_stars_checked_at": "2026-11-08T10:07:51.124Z",
     "recommended": false,
     "preferred_provider": "Google"
+  },
+  {
+    "id": "community:1a68629b-a197-51e6-ac15-2687695562eb",
+    "name": "langfuse",
+    "description": "langfuse is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/langfuse/skills/blob/e2b82c9d6b83520c1cba5476c98b3f9973f0d42d/skills/langfuse/SKILL.md",
+    "repository_url": "https://github.com/langfuse/skills",
+    "categories": [
+      "Observability and eval ops"
+    ],
+    "tags": [
+      "Langfuse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Langfuse"
   },
   {
     "id": "52a62594-dcf1-5edf-a678-766a1ba4bb49",
@@ -348891,6 +349257,34 @@
     "github_stars_checked_at": "2026-12-19T01:07:15.030668+00:00",
     "recommended": false,
     "preferred_provider": "Deno"
+  },
+  {
+    "id": "community:80dcf98a-077c-5e24-b759-672ff8ee1419",
+    "name": "migrate-to-langfuse",
+    "description": "migrate-to-langfuse is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/langfuse/skills/blob/e2b82c9d6b83520c1cba5476c98b3f9973f0d42d/skills/migrate-to-langfuse/SKILL.md",
+    "repository_url": "https://github.com/langfuse/skills",
+    "categories": [
+      "Observability and eval ops"
+    ],
+    "tags": [
+      "Langfuse",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Langfuse"
   },
   {
     "id": "a0799091-a405-5bfc-b297-9bf684fa3168",
@@ -399758,6 +400152,34 @@
     "preferred_provider": "Anthropic"
   },
   {
+    "id": "community:0bc46d38-f973-58ca-98f2-b8d747e37744",
+    "name": "paywall",
+    "description": "paywall is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/paywall/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
+  },
+  {
     "id": "9fb0f0ea-9309-5d38-b8c9-f54f4f34149c",
     "name": "pbakaus/impeccable",
     "description": "pbakaus/impeccable is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and design workflows.",
@@ -414507,7 +414929,7 @@
     "github_stars": null,
     "github_stars_checked_at": null,
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "PostHog"
   },
   {
     "id": "c609ab71-fe3d-55c8-bf64-3eb2bc61872a",
@@ -422927,6 +423349,34 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
+  },
+  {
+    "id": "community:bf130e10-6a31-5f22-87ec-11564786c104",
+    "name": "project-setup",
+    "description": "project-setup is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/project-setup/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
   },
   {
     "id": "0c874ee6-c4b4-51c3-804f-e95ae55dfb4d",
@@ -435319,6 +435769,62 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:ece9c8f0-b25f-56a4-b7ec-536ec82d3d05",
+    "name": "rc-payment-recovery",
+    "description": "rc-payment-recovery is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat-play-billing/skills/rc-payment-recovery/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
+  },
+  {
+    "id": "community:85795aa8-dc5d-5346-aa41-e23e91d45236",
+    "name": "rc-plan-changes",
+    "description": "rc-plan-changes is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat-play-billing/skills/rc-plan-changes/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
   },
   {
     "id": "ad258051-40ab-5f4a-ba1f-2c6545d3cd75",
@@ -449439,7 +449945,7 @@
     "github_stars": null,
     "github_stars_checked_at": null,
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "RevenueCat"
   },
   {
     "id": "04d57653-b9e1-5d90-aecf-98ffa18deca9",
@@ -449468,7 +449974,7 @@
     "github_stars": null,
     "github_stars_checked_at": null,
     "recommended": false,
-    "preferred_provider": ""
+    "preferred_provider": "RevenueCat"
   },
   {
     "id": "4053c9a4-0b99-59ea-857a-6b9e2881516a",
@@ -483370,6 +483876,34 @@
     "github_stars_checked_at": "2026-11-08T10:03:43.190Z",
     "recommended": false,
     "preferred_provider": "Amazon Web Services"
+  },
+  {
+    "id": "community:7636644f-7851-553b-be80-fd23cdb309a9",
+    "name": "setup",
+    "description": "setup is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/PostHog/ai-plugin/blob/de8be0b2087a9c7cc5b17ffe5e8d72f021bf886c/openai-listing/plugin/skills/setup/SKILL.md",
+    "repository_url": "https://github.com/PostHog/ai-plugin",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "PostHog",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "PostHog"
   },
   {
     "id": "ddee7cf8-d0d5-53fd-9120-7125093a4775",
@@ -527186,6 +527720,62 @@
     "preferred_provider": "OpenAI"
   },
   {
+    "id": "community:1d84b733-7926-55ee-9def-2050dcb1a3a8",
+    "name": "temporal-developer",
+    "description": "temporal-developer is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/skills/temporal-developer/SKILL.md",
+    "repository_url": "https://github.com/temporalio/claude-temporal-plugin",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Temporal",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Temporal"
+  },
+  {
+    "id": "community:40001e9e-1f33-5ccc-85a1-450614ec6923",
+    "name": "temporal-observability",
+    "description": "temporal-observability is listed as an agent skill. Its catalogue topics include monitoring and operations.",
+    "type": "Skill",
+    "website_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/skills/temporal-observability/SKILL.md",
+    "repository_url": "https://github.com/temporalio/claude-temporal-plugin",
+    "categories": [
+      "Monitoring and operations"
+    ],
+    "tags": [
+      "Temporal",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Work with operational monitoring tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Temporal"
+  },
+  {
     "id": "b4e88e9e-8069-5eef-bcae-42517cb1d94e",
     "name": "temporal-ops",
     "description": "temporal-ops is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -527240,6 +527830,34 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "OpenAI"
+  },
+  {
+    "id": "community:d44c27a2-75a6-5b30-8d6a-47e7744f3155",
+    "name": "temporal-serverless",
+    "description": "temporal-serverless is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/temporalio/claude-temporal-plugin/blob/a33f5c174cdc53133eaec8b8f425176170c835d1/skills/temporal-serverless/SKILL.md",
+    "repository_url": "https://github.com/temporalio/claude-temporal-plugin",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Temporal",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "Temporal"
   },
   {
     "id": "614072a1-eb4c-59b4-a8b0-c9d2b48b21fc",
@@ -531837,6 +532455,34 @@
     "github_stars_checked_at": "2026-11-08T10:07:41.255Z",
     "recommended": false,
     "preferred_provider": "GitHub"
+  },
+  {
+    "id": "community:fb992ddf-966b-5169-9ba9-3d9e278a6784",
+    "name": "testing-purchases",
+    "description": "testing-purchases is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/RevenueCat/ai-toolkit/blob/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/testing-purchases/SKILL.md",
+    "repository_url": "https://github.com/RevenueCat/ai-toolkit",
+    "categories": [
+      "Software testing"
+    ],
+    "tags": [
+      "RevenueCat",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": null,
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": "RevenueCat"
   },
   {
     "id": "1bbf9d38-7524-5583-86ca-228fd610e5b4",

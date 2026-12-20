@@ -34,8 +34,8 @@
   "source": "https://agentbay.io",
   "maintainer": "AgentBay",
   "update_policy": "Add and update upstream entries, preserve reviewed local changes and absent records; removals require curation.",
-  "entry_count": 20489,
-  "unique_repository_count": 8082,
+  "entry_count": 20512,
+  "unique_repository_count": 8086,
   "catalogue_license": {
     "spdx_id": "MIT",
     "path": "LICENSE",
@@ -43,10 +43,10 @@
   },
   "inputs": {
     "data/curation.json": {
-      "sha256": "94e9522420b31594ac6650b0e96004f2a705205b46ecd4ccd7df1b03ef7292f8"
+      "sha256": "ff80b3764bff5e2cd9fa7e05dc7646249f3a3aefc1f5358cc38d8e8c47f34f9b"
     },
     "data/preferred-providers.json": {
-      "sha256": "ac92e74ec2605fe629a880ad7d145178655e78633d04712815e6576c29eb4d87"
+      "sha256": "58a6622633ae0c380ae37d46add48f54b93786755a7bf8489b9d933b0ab1ba2e"
     },
     "data/disabled-skills.json": {
       "sha256": "16ff0612ad67682770d5ef6a7b0aeb9306e49f64836c3758fdc41cf9585d6fc5"
@@ -59,11 +59,11 @@
   },
   "preferred_providers": {
     "source": "data/preferred-providers.json",
-    "provider_count": 55
+    "provider_count": 62
   },
   "derived_exports": {
     "skills": {
-      "entry_count": 20192,
+      "entry_count": 20215,
       "json": "skills/catalog.json",
       "csv": "skills/catalog.csv"
     },
@@ -148,6 +148,7 @@
     "skills/memory-and-context-0eed3a.md",
     "skills/monitoring-and-operations-6596e7.md",
     "skills/n8n-automation-515747.md",
+    "skills/observability-and-eval-ops-277a62.md",
     "skills/office-efficiency-8e2cb1.md",
     "skills/other-d9298a.md",
     "skills/planning-and-project-management-c7d267-1.md",
@@ -246,20 +247,20 @@
   ],
   "files": {
     "README.md": {
-      "sha256": "e2b3da8cab1db96873d0b73275891718ff421710346d4bb931d0f9774379f959",
+      "sha256": "1bfed3691f34bc56b57b39837d90bf894694eeaa807001c72e9db5ea2303e772",
       "bytes": 10279
     },
     "catalog.csv": {
-      "sha256": "c3405c9d12cc5ef9aeaba700b063c3b39f2b504d22d90fa24207d13237a7b90c",
-      "bytes": 14343859
+      "sha256": "a544834321a6ff090514031d39f2133af600e40944b55a229dfc7abcdeba3baf",
+      "bytes": 14356516
     },
     "catalog.json": {
-      "sha256": "8ec9d648bb7247858e52097cb14a0594cc2294c632131c40ffd689ff970ea9a9",
-      "bytes": 23873282
+      "sha256": "9a50994846f0c36e755edd501baa786a3ac93ac0096ff51ac662a32f1ff29f61",
+      "bytes": 23896665
     },
     "docs/providers.md": {
-      "sha256": "bf59f79d8f7e295163be7985dd4da493d799499035dbd9b530c0e5dbd16edd7b",
-      "bytes": 3052
+      "sha256": "19222aa62fcab29b0c7b882d69a47803fbfb349262f090ee7193e0ab6ddfbb82",
+      "bytes": 3359
     },
     "projects/README.md": {
       "sha256": "d0904e6bb129a47aa9450250a459c343cae124c13a7d5ddc38a9adf71a7cc37a",
@@ -366,12 +367,12 @@
       "bytes": 17874
     },
     "provenance/descriptions.json": {
-      "sha256": "8ef55ba6396a09b9722edbf1f1c7589f28b714a377c4225d2f86a7653b2dd6c4",
-      "bytes": 9052351
+      "sha256": "56ce119a6ece5fddccad424f7fd792840c55d1fd574db5b16d316f1a39855a6b",
+      "bytes": 9062590
     },
     "skills/README.md": {
-      "sha256": "bc1dbccc6e934a6bd1d1519c6d8ed30f48fbd830ffb8cd1c71b125918d121856",
-      "bytes": 8388
+      "sha256": "5bb33a0160031963836dd11a6de94f0062db20abf2a72a4c40b2e8e2aad1db68",
+      "bytes": 8472
     },
     "skills/agent-development-1eeae9-1.md": {
       "sha256": "6df6e415d35974d07158ea9bf0c1cdafc1044dab0632d189ee7a4b36012f457a",
@@ -418,12 +419,12 @@
       "bytes": 7400
     },
     "skills/catalog.csv": {
-      "sha256": "b94538c85f91baa17a081e2cded86bbd9d22530e9f060eacb3884c25fa827d69",
-      "bytes": 14138858
+      "sha256": "4e748b1c8e7c52195d4f99c2ff09e86098cc8f29b9c71953ee105063be3d6972",
+      "bytes": 14151515
     },
     "skills/catalog.json": {
-      "sha256": "2996facd9d3289a6bf1df474cb1619905715e307bae6604c4c7c51470db86bcc",
-      "bytes": 23529197
+      "sha256": "23b0af2fded711162f9a13bb84ad8c52aa6024120542990e79a451c989fe9947",
+      "bytes": 23552580
     },
     "skills/content-creation-b3b99b.md": {
       "sha256": "64fb3d8cf87fd679cc4e581a21d64ffe074f50be2854b5fca4d822099b105e5d",
@@ -446,16 +447,16 @@
       "bytes": 2390
     },
     "skills/data-analysis-467119-1.md": {
-      "sha256": "520ed70bbad94ee885c3138b7d02196ccf07d00f3207598d818e99a246ed2a94",
-      "bytes": 86799
+      "sha256": "347ff82d75f920dff56ecf51143d8aa037b3aaba6ff0ccf442e69cc65cfa55e8",
+      "bytes": 86736
     },
     "skills/data-analysis-467119-2.md": {
-      "sha256": "3b568157144e2a348e364c776845cfbbc14c42f3d5447323e00fcab2d76407a0",
-      "bytes": 86358
+      "sha256": "a3c3741a9dbd3f16b58fc59cd9e744ff03a0957800817c1ac00b8b1cea828d09",
+      "bytes": 86172
     },
     "skills/data-analysis-467119-3.md": {
-      "sha256": "3c1c9aed2cf0e62e60965cb0d86318e2058866938e6b7933478c0dd93dcd59fd",
-      "bytes": 58374
+      "sha256": "f1b2b634a1b0dd97f0b067a892ba388fbd775090bbc89bbdc0895d9ce1cb3242",
+      "bytes": 59865
     },
     "skills/data-analysis-c938b7.md": {
       "sha256": "67b5fca5a111972f26284ff6fb817cebd44a9665adde52c2d6244057608758e8",
@@ -474,8 +475,8 @@
       "bytes": 18099
     },
     "skills/design-a77de8.md": {
-      "sha256": "9df179af2bd721530b1702695bcb6ea1c291a070f7d120fc7551962733a95f64",
-      "bytes": 15812
+      "sha256": "fc4040e4bda1c8d111d2c1957f0aa6c7ad798ef601583d2809d9607f9e329863",
+      "bytes": 16243
     },
     "skills/design-media-2c7713.md": {
       "sha256": "f4348ab71dd0ff35cb2b20601016d7a6352ab012925c1097946997f616cd453b",
@@ -562,12 +563,16 @@
       "bytes": 6491
     },
     "skills/monitoring-and-operations-6596e7.md": {
-      "sha256": "b005bf7b8055aa0a0fd511766c2f9cc120b13a4bf29226579f72755f084a7436",
-      "bytes": 47830
+      "sha256": "075f1ddd45537fd2b298b4eb3efc4788f476d958be3536fb87a849915b8cbf3b",
+      "bytes": 48712
     },
     "skills/n8n-automation-515747.md": {
       "sha256": "1dc89055566fa8d3862ac168c2bdae7612e9cb80ba9b15cf8b13971f843b182c",
       "bytes": 2038
+    },
+    "skills/observability-and-eval-ops-277a62.md": {
+      "sha256": "803b2e3e66f4ce5a437d71dafdd28b09b390f1db7e20ff72d8e334c365ae6cea",
+      "bytes": 1007
     },
     "skills/office-efficiency-8e2cb1.md": {
       "sha256": "58a28721330482e40b0d44fa447faf5f643742a048a06ddf4514b9c6d9068b35",
@@ -658,224 +663,224 @@
       "bytes": 56220
     },
     "skills/software-development-e36077-1.md": {
-      "sha256": "2829b19fca126377173ddf7c66538ede2ce22be961f0d1945cd37ec5165b1d93",
+      "sha256": "177db128b6f3913fea809c3e30ae91b302ace5aff1ab01e1ee217f1e49532a0f",
       "bytes": 86346
     },
     "skills/software-development-e36077-10.md": {
-      "sha256": "a9eed885ee04207490774297900b2fb614adb650972c9927192d6532e7c3a320",
+      "sha256": "4d49d44dd4f8d4dfccafd5b0baca31211a9d15e68f7309ae1ce59cb921f04ff1",
       "bytes": 85591
     },
     "skills/software-development-e36077-11.md": {
-      "sha256": "08606de6b991bdc0df194c6f6523e8dda05673945d5d6a4148600fc077cbdc79",
-      "bytes": 84915
+      "sha256": "8a27aeebfc4e3273e07d871731625dfa3ceca41bc362715c546bc966bfeab163",
+      "bytes": 84939
     },
     "skills/software-development-e36077-12.md": {
-      "sha256": "4c45b4f89c0cb9e009a1f9e99b94b8e68e16879315038b34146b477fee8b8902",
-      "bytes": 86201
+      "sha256": "2e747b26c019377a928bdc5f64e8a58f0b1348a2f667066237cf19d199aef043",
+      "bytes": 86184
     },
     "skills/software-development-e36077-13.md": {
-      "sha256": "adfd50309b5bf05e9b5e667b28b2fc262777be4c79fdaab477cf2ddea16be496",
-      "bytes": 88638
+      "sha256": "2181a029278988b1050019e5dfd5813caf98ba14ace4000724d59208d0eb4293",
+      "bytes": 88630
     },
     "skills/software-development-e36077-14.md": {
-      "sha256": "1cbc94855c57afd5849fd56c11557e3019898cd2b223cd8ada560e7d225966c0",
-      "bytes": 88829
+      "sha256": "5045b1ec400aee37621ecd88f7072b0bd2b8d4f8ba99b4d1f2356d5193c186f2",
+      "bytes": 88720
     },
     "skills/software-development-e36077-15.md": {
-      "sha256": "546e4e1ce813f87cbd86c2300c5031ef6a36ab1b98dbb81b2cdee815caaf0784",
-      "bytes": 86542
+      "sha256": "4640e5a4e6f8be8f34c1f781e90796328527c21f48e9c0a9fde9cbca39364580",
+      "bytes": 86711
     },
     "skills/software-development-e36077-16.md": {
-      "sha256": "32d5b66e62b5a6dcc3c7f54d6d0d7132d670c9392f09bd74efe9a749765cc0eb",
-      "bytes": 84993
+      "sha256": "23bbff2615a967f11a49a26ad390d8f7b19c7ac748f1510363c408d0b21534be",
+      "bytes": 84926
     },
     "skills/software-development-e36077-17.md": {
-      "sha256": "4ca083351d414835ccaf5a73758d7f2d472de8846cc2699db5cb4b2890e2f6d6",
-      "bytes": 86078
+      "sha256": "65283c11acd1fbcb10efeb5ce2f68e75f20b1c88c15b3e17e7600c97d3bfd96a",
+      "bytes": 86063
     },
     "skills/software-development-e36077-18.md": {
-      "sha256": "2d698b86578e64f8e8b80c2c68292bc7820763941640d8384ae7586d1add1383",
-      "bytes": 86447
+      "sha256": "dd5f59090796404e4bba92cc892f690699e4177836aa69041162bb8270888c14",
+      "bytes": 86448
     },
     "skills/software-development-e36077-19.md": {
-      "sha256": "05bbd3bdd743447ca10f837fce04842788593215ee4d68bc0d4904cfa5a78ad0",
-      "bytes": 87810
+      "sha256": "76c86b355734c2e6138b3865ba8f06663e0a949aae6578ef60520cbf2a38138c",
+      "bytes": 87882
     },
     "skills/software-development-e36077-2.md": {
-      "sha256": "7945d5d0b922537350901b3e5ac2ced6d6fdfa7344eafb1b9c778c1c70403390",
+      "sha256": "e857923ef5662dae60cfd3d809d592f07129cfadbeffebb7c416ebe116cdc4a3",
       "bytes": 84599
     },
     "skills/software-development-e36077-20.md": {
-      "sha256": "6d85da4dc99690d9754139b66b7c0d29912aa1e5f93fa7f9fe01c66527f11f99",
-      "bytes": 85720
+      "sha256": "35535266d37b8e69a821e7959889a4dd2e11da3071c399452115eec0f1d9e973",
+      "bytes": 85759
     },
     "skills/software-development-e36077-21.md": {
-      "sha256": "02404bdb087a9e3c8abbf441e9be9f6c4bd1d32e6e8d2f8ad6d19f7212ab6e74",
-      "bytes": 87930
+      "sha256": "106dbae72c9daf036505c01dfc731ac8921d0f4038b22b83a6ba6bc21c63798f",
+      "bytes": 87745
     },
     "skills/software-development-e36077-22.md": {
-      "sha256": "cf9c065db7497875141ab7416c939a17823fe289757de3d10f5284d96000474b",
-      "bytes": 88140
+      "sha256": "ffc5f4abe680d4d22dee488a901a7295fb7dfc541ef041fbc4015095c0cffb27",
+      "bytes": 88334
     },
     "skills/software-development-e36077-23.md": {
-      "sha256": "c1241483d8acfbd05984a02b2d35513e8dadf2feb8c8b2505baca1c64557e931",
-      "bytes": 85953
+      "sha256": "5e70fc2b8973a93f4d15c61791fc9ffb6cfce79007bac9dcfb986eb24eb1462e",
+      "bytes": 85848
     },
     "skills/software-development-e36077-24.md": {
-      "sha256": "64b994caaaadc7106756db9e58c0df6a742c8af30979b37c1558c6da3de54876",
-      "bytes": 82672
+      "sha256": "aa79e54e15d3173a9f786dede483dd6510f4f8b7957aae633332fd8c6292cde9",
+      "bytes": 82811
     },
     "skills/software-development-e36077-25.md": {
-      "sha256": "63da8f01f72d51047a178298ad42bfeb22636ad15786652941a3a363070e2b93",
-      "bytes": 87604
+      "sha256": "539414f9a791b67c24ad643128459dfb7481b4524f73e04bc16eeb9a506fedec",
+      "bytes": 87666
     },
     "skills/software-development-e36077-26.md": {
-      "sha256": "342c230f41064bb3c3eb840b307c586ffc34857655c02234fe0d7320d90a7e87",
-      "bytes": 87017
+      "sha256": "2c77e1477f86e063e5cfee1b093bbff13a5b1a1c517914f64f8cbd2c135855d2",
+      "bytes": 87153
     },
     "skills/software-development-e36077-27.md": {
-      "sha256": "5001b1cab3fbff0738d61772a4d19d6229693babad512144f14923ed7844d2b9",
-      "bytes": 81530
+      "sha256": "894c4a73b974ac321a68bf43b10f8c55aedd5b8efde044e765cb857f8f2ed6dd",
+      "bytes": 80999
     },
     "skills/software-development-e36077-28.md": {
-      "sha256": "17c0f170b6efdff18e9f86db3ad4b115cd3a9f42260900d01d0ebf29fbdbb5c1",
-      "bytes": 83130
+      "sha256": "60f3e1cf8952a90dcda3e4e793d2e3f704c3fd67e45610f7bf7c09201512912a",
+      "bytes": 83424
     },
     "skills/software-development-e36077-29.md": {
-      "sha256": "f756020ca1fd8cf228a3fae7ef236a04267201c52be298f9082d8f8820b31ca8",
-      "bytes": 85269
+      "sha256": "271a0f9d4031169cc40b42fcccb5841e67359884e50e699d549b7486db8f457a",
+      "bytes": 85157
     },
     "skills/software-development-e36077-3.md": {
-      "sha256": "4e7073455e767609e72beba5e13c48441e1dcf04378434e1606c6f8e538e332d",
+      "sha256": "01f00170d1a254ccf3706f64da2eb52b882112f2618a737d6a64b335be37caca",
       "bytes": 88241
     },
     "skills/software-development-e36077-30.md": {
-      "sha256": "45509884bf22402198386f78680d16361c0b3d12876fab6698ec9a0182c0145b",
-      "bytes": 84557
+      "sha256": "fd7a6f956206694af66d9ab0d5ebdedb4105b66d3e735c11e0e390faeb597dbe",
+      "bytes": 84676
     },
     "skills/software-development-e36077-31.md": {
-      "sha256": "57e2900b3989154b3e1b8a3f3d881f165cdd0380c5a741e68eac55cec825538d",
-      "bytes": 93654
+      "sha256": "1bd601c2ff14e6ce3824d09b86f4f651068812e6c4ee927ac213e33ac7d434a1",
+      "bytes": 93716
     },
     "skills/software-development-e36077-32.md": {
-      "sha256": "195f6b008e7ab626344a841d5020642c4b2e5924c52b1259e61f6bedbdc34cdd",
-      "bytes": 86291
+      "sha256": "062898c41f9475c80cefc5ac8a391a92e410f6b02555bb716ddb9fd528ce15cc",
+      "bytes": 86390
     },
     "skills/software-development-e36077-33.md": {
-      "sha256": "b4dc109f7d7d2a2d04ec73fc31e60e1587dda6cf41b19a1bb862a75b05e02a03",
-      "bytes": 84012
+      "sha256": "e319c212028c5732c70d139822d6abad3b70ce8daf99054eaa74fb4ee19accd2",
+      "bytes": 83859
     },
     "skills/software-development-e36077-34.md": {
-      "sha256": "2e198c26067c1ac8566433850e268baa6436ec6c62cc9497992ad61d88b8d686",
-      "bytes": 84281
+      "sha256": "265c3d94751fc53c01abb17ca56abf66e8e43d0726d69a6e4fd3fb30e3eb3e7a",
+      "bytes": 84513
     },
     "skills/software-development-e36077-35.md": {
-      "sha256": "7d86560b0028c6086524c0b3e4ad26839b3a6746000b70ad77692895aa1d486c",
-      "bytes": 85109
+      "sha256": "6f053d8558f6e91e63ba02c1e4b65b3be2907fddc9c37283239356fefd39594d",
+      "bytes": 84640
     },
     "skills/software-development-e36077-36.md": {
-      "sha256": "534b7458c1f61f9a091f69ea228552fcb4497f8be260cf0bbdf93d459d3f64c2",
-      "bytes": 87895
+      "sha256": "3fd2572cccb3e70b30a35f06bab6bb2b1542154f6c8a1833c8e0d29fc9851314",
+      "bytes": 88067
     },
     "skills/software-development-e36077-37.md": {
-      "sha256": "3e35ce96580ba93a044890a37f67e1c6d7209fa0b4544be05df31b6f7f949c95",
-      "bytes": 87565
+      "sha256": "124c07c2791eb1403543645639411461bf0dbf1e995972b694a423836909bb03",
+      "bytes": 87371
     },
     "skills/software-development-e36077-38.md": {
-      "sha256": "6e656b0617fcf5f6332aa58acea5e29150f7824fcd220dddf29947ccd7c4af64",
-      "bytes": 84039
+      "sha256": "281d56710841f616285dd1c5b8da1ac98090fc53e2fa037dcff11ad7cd537a25",
+      "bytes": 84333
     },
     "skills/software-development-e36077-39.md": {
-      "sha256": "a7faaf518cf62b1656dda51663c3bc0a574df926b8168b2db9510228ecb0a10d",
-      "bytes": 87461
+      "sha256": "f18c488f899e81bd8ef1f30734332ece498c22fd087414f3a5c012ccb0d83726",
+      "bytes": 87427
     },
     "skills/software-development-e36077-4.md": {
-      "sha256": "0ea10dc5ac1d925d062aae9088fd8e6131e67d560d41578c7ff0e131ceb56f24",
+      "sha256": "a6c0680cec620c1883c84d7042b93d6392524bd1fb57fdb8a62f99c02c02f812",
       "bytes": 86717
     },
     "skills/software-development-e36077-40.md": {
-      "sha256": "cd96f83985714433030efc125e3ded330dea17b389d3250ff12777b6dcd62ffd",
-      "bytes": 87202
+      "sha256": "d6fdf20485313675d5f40102fed808fea2c133cbd9e706a8294b8a7c65e0fd16",
+      "bytes": 87371
     },
     "skills/software-development-e36077-41.md": {
-      "sha256": "b0d87a743f52c5ba47f4bf9755b6387dba74b901aa410e89a6d28bbb2ce41df1",
-      "bytes": 86026
+      "sha256": "1b42ba5f3ff8c93fd4671d20377e35fac20213fb551fc68a37bd38fe432b54e5",
+      "bytes": 85866
     },
     "skills/software-development-e36077-42.md": {
-      "sha256": "a1ab5b649ab61260202b7b7df0354a35a27f32dbea45103a264fd680cd5c430d",
-      "bytes": 85970
+      "sha256": "bfbba42c7d198ec235acaa5479f1f49bc39355ba5bf99b640f4431b3034a8875",
+      "bytes": 85991
     },
     "skills/software-development-e36077-43.md": {
-      "sha256": "22f142461f0855c8f337dd53d661f0d1e20aacd6c3b3aa5d73fac76ddeef9b98",
-      "bytes": 86447
+      "sha256": "2d5f1cd2f8e5a27b00e7dcc052482a9f7c51272ef42a3e8812190f71406eb910",
+      "bytes": 86203
     },
     "skills/software-development-e36077-44.md": {
-      "sha256": "f41038c60cec4320eea877585e5d1f390c0c875484c398ce66a95e62dab603e2",
-      "bytes": 88157
+      "sha256": "80c65a1c8a8ad2c3d4042cf61eea6a7fd3fc9560fa0106a72e30936973c4f5b8",
+      "bytes": 88310
     },
     "skills/software-development-e36077-45.md": {
-      "sha256": "c90a087053da7c42a9e5ea622be1e873bdc6f6cfd7746ed8349138591df6cf27",
-      "bytes": 85863
+      "sha256": "0f01c029c5b179913bf66a33bc4f02750d490e21e9fa5ccfb4e0b2ec5e5df792",
+      "bytes": 85388
     },
     "skills/software-development-e36077-46.md": {
-      "sha256": "a6f2b7cf5e0db72cd962ddc67984bbe93987231ddc881aabef5bf905e366158e",
-      "bytes": 86183
+      "sha256": "d60887381623f53914bc304d4418485153c9d31839f22c4beabebd487da4dbc8",
+      "bytes": 86346
     },
     "skills/software-development-e36077-47.md": {
-      "sha256": "0aa524448eaf4215df3c71bff663e192dda4c2d018c6281f453b5656fc08dddc",
-      "bytes": 85862
+      "sha256": "fa84421cb7bd79c7619530f8691d65f8b15229d670cc17791bded0deb30d7bc6",
+      "bytes": 86239
     },
     "skills/software-development-e36077-48.md": {
-      "sha256": "a9d2d4872d6569c7a50b68c3b9ad5d8c5b3496d6266cbb38ebdd607762cf127d",
-      "bytes": 85134
+      "sha256": "3e69e34b9d1e6a42aba42c01d3a8d49307b9e954e10068be42e5bca70e0aec04",
+      "bytes": 85451
     },
     "skills/software-development-e36077-49.md": {
-      "sha256": "1295d96815765bb9157fd6f4d2900738650ccb7b67f0d4a92299aa27ddf40d91",
-      "bytes": 86741
+      "sha256": "2cb84024c6955bf77c6f51cf43fe753e40aac98f1988f0cad68b8328ad484f9e",
+      "bytes": 86094
     },
     "skills/software-development-e36077-5.md": {
-      "sha256": "d4b3e81a00e13c88cd601a144dcfe431e01b3fa5f03dbfa8e1c74398191b3f4e",
-      "bytes": 87884
+      "sha256": "baac46b56ecfda19f7c404c56db8121272a9a5ce10ca9dce1f956bdc9f4b3f8a",
+      "bytes": 87920
     },
     "skills/software-development-e36077-50.md": {
-      "sha256": "819ec33942d6920cf3f8070b1d7b50ffba49da431927232f44456397ee28d66b",
-      "bytes": 85865
+      "sha256": "70504511728faf900281d442e0c3a5a8e5e6e0fcbffd9aacc27760e5171bf347",
+      "bytes": 86554
     },
     "skills/software-development-e36077-51.md": {
-      "sha256": "24510bd207993e7cd7a01eda7ccd31932c0e269f65ba1888af801dfc88c8b8ff",
-      "bytes": 84668
+      "sha256": "66114d2c2571bb91ca484e9b9a4470dc8856e14f9690687ece12a5fc7b789ce9",
+      "bytes": 84378
     },
     "skills/software-development-e36077-52.md": {
-      "sha256": "eec450ba3b33cba63d9bbf02e2ac786facdbd511480f0ca2059ca51b7127e819",
-      "bytes": 86073
+      "sha256": "6a5a73a049824acb6fc74eae5ec62a3409a6f06fb02b6a80aba6bb5897de18de",
+      "bytes": 85817
     },
     "skills/software-development-e36077-53.md": {
-      "sha256": "5373bb7cb5e3c0f772f689f95172e5e31cad85ccccff31cd63a3ca31b1ef171a",
-      "bytes": 82701
+      "sha256": "a42cdbf91747b69f9b2574da70902a0c1c92fe365bc141ee8a79ec236a701acb",
+      "bytes": 83739
     },
     "skills/software-development-e36077-54.md": {
-      "sha256": "2b28e82600de6b90f66f7e8081e78c1569fbabe3dc76136c7b618e01a76f6a9e",
-      "bytes": 14967
+      "sha256": "fe9f18b67ac310874a6e08f5d321cbbac2b328e2a14bf1696fa9f149e41587ee",
+      "bytes": 19188
     },
     "skills/software-development-e36077-6.md": {
-      "sha256": "992e59deb7661d0cf5938e17032c4b3b9d4ad5eebe102b13097febd1c05dceb1",
+      "sha256": "e91dc23fa8e3f1181a54f54f3aaceb249336ea1a05c82b1f1c42ca5b905affa1",
       "bytes": 91193
     },
     "skills/software-development-e36077-7.md": {
-      "sha256": "45d922a74e8a0957cf7a01de0db1a9d0abb66b3bc5ef74a19bb1aa28e2bce9b4",
+      "sha256": "4382b56d5e970b05ea67413c95aa8fe8a3d0e5bb24c6eebbb1ab9cff758c6f0a",
       "bytes": 91365
     },
     "skills/software-development-e36077-8.md": {
-      "sha256": "caad546b324fda4a9d1f2242042bc10dcb27d967ad71eb8b29d7351e6e35dab2",
+      "sha256": "703462966a04ab2b88d74319ceef6b5a48408ef862434ee98270b8873bbdf3c5",
       "bytes": 85792
     },
     "skills/software-development-e36077-9.md": {
-      "sha256": "66a55b56cdacebca6b95b1f3ae0d409006fb5a2d2a490c3ef9421063e1d04b6f",
+      "sha256": "8545220334d10f0b389801de2aed5160faf7e4c7af9647e073b2b6961481331b",
       "bytes": 87667
     },
     "skills/software-testing-a19c6d.md": {
-      "sha256": "28bc187a27866681ff95352e27de53d7b6e2e96c142544b29d67e5049e68bc36",
-      "bytes": 10882
+      "sha256": "648bfd08c458b93d160cec6332a34ef57c80723067576f0c004845fb65a6f3fb",
+      "bytes": 12195
     },
     "skills/specialized-domains-c5db52.md": {
       "sha256": "2f78968c2f6acc68d8ac3217bcf9604381e2ce2c39073d3afe45ef61ab285a84",
@@ -894,8 +899,8 @@
       "bytes": 78305
     },
     "skills/uncategorized-770a5f-11.md": {
-      "sha256": "ad93d35b111077a860cb12bedc36ca021c11a98c2df39a1c0a88fb2acc187d5f",
-      "bytes": 71776
+      "sha256": "57a6d0cb3cb38dbe6e80ab4262bdc9ed7b361cf4a3236e993b323572f3101c35",
+      "bytes": 71813
     },
     "skills/uncategorized-770a5f-12.md": {
       "sha256": "f30bd508c40df7905def20fa0e3cbff2d0a7ed39a6ea21d331a028064172562f",
