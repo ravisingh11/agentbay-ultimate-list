@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-5.md) · [Next →](software-development-e36077-7.md)
 
-10,638 listings · Page 6 of 54
+10,650 listings · Page 6 of 54
 
 - **aws-dynamodb** — [Website](<https://github.com/Azure/git-ape/blob/0f7e3ef2b327eded343c24143f9dc53b23e419c1/.github/community-skills/aws-dynamodb/SKILL.md>) · [GitHub](<https://github.com/Azure/git-ape>) · **License: MIT** · **★ 279** (as of 2026-11-08) · **Microsoft · Official source** — aws-dynamodb is listed as an agent skill. Its catalogue topics include software engineering.
 - **aws-ec2** — [Website](<https://github.com/Azure/git-ape/blob/0f7e3ef2b327eded343c24143f9dc53b23e419c1/.github/community-skills/aws-ec2/SKILL.md>) · [GitHub](<https://github.com/Azure/git-ape>) · **License: MIT** · **★ 279** (as of 2026-11-08) · **Microsoft · Official source** — aws-ec2 is listed as an agent skill. Its catalogue topics include software engineering.

@@ -15,9 +15,11 @@ Counts below are listings in this repository, including repository-level entries
 | [Amazon Web Services](https://aws.amazon.com/) | 1,518 |
 | [Anthropic](https://www.anthropic.com/) | 555 |
 | [Apple](https://www.apple.com/) | 37 |
+| [Atlassian](https://www.atlassian.com/) | 5 |
 | [Elevate](https://binomial.network/) | 32 |
 | [Browserbase](https://www.browserbase.com/) | 14 |
 | [ByteDance](https://www.bytedance.com/) | 180 |
+| [ClickHouse](https://clickhouse.com/) | 5 |
 | [Clerk](https://clerk.com/) | 20 |
 | [Cloudflare](https://www.cloudflare.com/) | 88 |
 | [Convex](https://www.convex.dev/) | 36 |
@@ -29,6 +31,7 @@ Counts below are listings in this repository, including repository-level entries
 | [ElevenLabs](https://elevenlabs.io/) | 12 |
 | [Expo](https://expo.dev/) | 36 |
 | [Fastly](https://www.fastly.com/) | 10 |
+| [Figma](https://www.figma.com/) | 1 |
 | [Firecrawl](https://www.firecrawl.dev/) | 27 |
 | [GitHub](https://github.com/) | 630 |
 | [Google](https://www.google.com/) | 1,041 |
@@ -40,6 +43,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Inngest](https://www.inngest.com/) | 15 |
 | [JetBrains](https://www.jetbrains.com/) | 213 |
 | [LangChain](https://www.langchain.com/) | 4 |
+| [Langfuse](https://langfuse.com/) | 2 |
 | [Meta](https://ai.meta.com/) | 187 |
 | [Microsoft](https://www.microsoft.com/) | 3,461 |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | 50 |
@@ -49,11 +53,13 @@ Counts below are listings in this repository, including repository-level entries
 | [NVIDIA](https://www.nvidia.com/) | 1,446 |
 | [Nx](https://nx.dev/) | 7 |
 | [OpenAI](https://openai.com/) | 264 |
+| [PostHog](https://posthog.com/) | 2 |
 | [Prisma](https://www.prisma.io/) | 12 |
 | [Pulumi](https://www.pulumi.com/) | 6 |
 | [Qwen](https://qwen.ai/) | 51 |
 | [Redis](https://redis.io/) | 79 |
 | [Resend](https://resend.com/) | 7 |
+| [RevenueCat](https://www.revenuecat.com/) | 9 |
 | [Salesforce](https://www.salesforce.com/) | 102 |
 | [Sanity](https://www.sanity.io/) | 11 |
 | [Sentry](https://sentry.io/) | 317 |
@@ -62,6 +68,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Stripe](https://stripe.com/) | 11 |
 | [Supabase](https://supabase.com/) | 60 |
 | [Svelte](https://svelte.dev/) | 2 |
+| [Temporal](https://temporal.io/) | 3 |
 | [Trigger.dev](https://trigger.dev/) | 16 |
 | [Vercel](https://vercel.com/) | 302 |
 | [WorkOS](https://workos.com/) | 2 |

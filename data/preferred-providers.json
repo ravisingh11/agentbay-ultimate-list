@@ -43,6 +43,14 @@
       "homepage_url": "https://www.apple.com/"
     },
     {
+      "name": "Atlassian",
+      "github_owners": [],
+      "github_repositories": [
+        "atlassian/forge-skills"
+      ],
+      "homepage_url": "https://www.atlassian.com/"
+    },
+    {
       "name": "Elevate",
       "github_owners": [],
       "github_repositories": [
@@ -63,6 +71,14 @@
         "bytedance"
       ],
       "homepage_url": "https://www.bytedance.com/"
+    },
+    {
+      "name": "ClickHouse",
+      "github_owners": [],
+      "github_repositories": [
+        "clickhouse/agent-skills"
+      ],
+      "homepage_url": "https://clickhouse.com/"
     },
     {
       "name": "Clerk",
@@ -144,6 +160,14 @@
         "fastly/fastly-agent-toolkit"
       ],
       "homepage_url": "https://www.fastly.com/"
+    },
+    {
+      "name": "Figma",
+      "github_owners": [],
+      "github_repositories": [
+        "figma/mcp-server-guide"
+      ],
+      "homepage_url": "https://www.figma.com/"
     },
     {
       "name": "Firecrawl",
@@ -236,6 +260,14 @@
       "homepage_url": "https://www.langchain.com/"
     },
     {
+      "name": "Langfuse",
+      "github_owners": [],
+      "github_repositories": [
+        "langfuse/skills"
+      ],
+      "homepage_url": "https://langfuse.com/"
+    },
+    {
       "name": "Meta",
       "github_owners": [
         "facebookresearch",
@@ -309,6 +341,14 @@
       "homepage_url": "https://openai.com/"
     },
     {
+      "name": "PostHog",
+      "github_owners": [],
+      "github_repositories": [
+        "posthog/ai-plugin"
+      ],
+      "homepage_url": "https://posthog.com/"
+    },
+    {
       "name": "Prisma",
       "github_owners": [],
       "github_repositories": [
@@ -344,6 +384,14 @@
         "resend"
       ],
       "homepage_url": "https://resend.com/"
+    },
+    {
+      "name": "RevenueCat",
+      "github_owners": [],
+      "github_repositories": [
+        "revenuecat/ai-toolkit"
+      ],
+      "homepage_url": "https://www.revenuecat.com/"
     },
     {
       "name": "Salesforce",
@@ -404,6 +452,14 @@
         "sveltejs/ai-tools"
       ],
       "homepage_url": "https://svelte.dev/"
+    },
+    {
+      "name": "Temporal",
+      "github_owners": [],
+      "github_repositories": [
+        "temporalio/claude-temporal-plugin"
+      ],
+      "homepage_url": "https://temporal.io/"
     },
     {
       "name": "Trigger.dev",
