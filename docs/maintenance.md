@@ -105,6 +105,8 @@ To add a provider, use the [provider nomination form](https://github.com/ravisin
 
 The [December 20 provider review](../data/provider-expansion-review-2026-12-20.json) records the official sources, pinned instruction files and applicable licences for Atlassian, ClickHouse, Langfuse, PostHog, RevenueCat and Temporal. It includes 22 individual skills. The Figma entry links to Figma’s own MCP skill documentation under the Figma Developer Terms.
 
+The [December 25 provider review](../data/provider-expansion-review-2026-12-25.json) adds repository-scoped attribution for WordPress, dbt Labs and Streamlit and records 36 pinned instruction paths. The dbt migration skill that reports telemetry and a maintainer-only audit skill remain excluded. The review records source and licence evidence; it did not execute the skills.
+
 The repository names in `data/refresh-source-holds.json` are held for maintainer review. Both the upstream import and Finder proposal skip incoming records for those repositories. The import also defers aliases pointing to retained held records and lists the deferrals in the optional review report. Existing catalogue records for held sources are retained.
 
 For a review that names changed or absent upstream records, use `python3 scripts/catalog.py refresh --report ../agentbay-refresh-review.json` with a new output filename outside the checkout. The report resolves aliases and lists new/changed upstream records and records retained despite absence; absence alone is not permission to remove them. Public catalogue schemas and default refresh behavior remain compatible.
