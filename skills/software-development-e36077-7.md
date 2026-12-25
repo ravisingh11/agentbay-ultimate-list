@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-6.md) · [Next →](software-development-e36077-8.md)
 
-10,650 listings · Page 7 of 54
+10,671 listings · Page 7 of 54
 
 - **azure-functions-hosted-skills-canvas** — [Website](<https://github.com/microsoft/azure-dev-tools/blob/9718865ce93334acfc18b60111a6c0f68078c672/canvases/azure-functions-hosted-skills/skills/azure-functions-hosted-skills-canvas/SKILL.md>) · [GitHub](<https://github.com/microsoft/azure-dev-tools>) · **License: MIT** · **★ 9** (as of 2026-10-31) · **Microsoft · Official source** — azure-functions-hosted-skills-canvas is listed as an agent skill. Its catalogue topics include software engineering.
 - **azure-functions-hosted-skills-canvas** — [Website](<https://github.com/Azure/azure-dev-tools/blob/3df39e320711710ba49a40a2fbf8b9682d33ddc1/canvases/azure-functions-hosted-skills/skills/azure-functions-hosted-skills-canvas/SKILL.md>) · [GitHub](<https://github.com/Azure/azure-dev-tools>) · **License: MIT** · **★ 0** (as of 2026-10-25) · **Microsoft · Official source** — azure-functions-hosted-skills-canvas is listed as an agent skill. Its catalogue topics include software engineering.

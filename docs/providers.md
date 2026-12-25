@@ -72,3 +72,6 @@ Counts below are listings in this repository, including repository-level entries
 | [Trigger.dev](https://trigger.dev/) | 16 |
 | [Vercel](https://vercel.com/) | 302 |
 | [WorkOS](https://workos.com/) | 2 |
+| [WordPress](https://wordpress.org/) | 20 |
+| [dbt Labs](https://www.getdbt.com/) | 15 |
+| [Streamlit](https://streamlit.io/) | 1 |
