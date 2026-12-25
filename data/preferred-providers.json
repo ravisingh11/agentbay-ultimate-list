@@ -483,6 +483,30 @@
         "workos/skills"
       ],
       "homepage_url": "https://workos.com/"
+    },
+    {
+      "name": "WordPress",
+      "github_owners": [],
+      "github_repositories": [
+        "wordpress/agent-skills"
+      ],
+      "homepage_url": "https://wordpress.org/"
+    },
+    {
+      "name": "dbt Labs",
+      "github_owners": [],
+      "github_repositories": [
+        "dbt-labs/dbt-agent-skills"
+      ],
+      "homepage_url": "https://www.getdbt.com/"
+    },
+    {
+      "name": "Streamlit",
+      "github_owners": [],
+      "github_repositories": [
+        "streamlit/agent-skills"
+      ],
+      "homepage_url": "https://streamlit.io/"
     }
   ]
 }

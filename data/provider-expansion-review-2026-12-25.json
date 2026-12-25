@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-25T17:43:50.492771+00:00",
+  "instruction_execution": "not run",
+  "providers": [
+    {
+      "name": "WordPress",
+      "repository": "WordPress/agent-skills",
+      "revision": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+      "official": "https://wordpress.org/news/2026/01/new-ai-agent-skill/",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/LICENSE",
+      "license_sha256": "e32a315ba45df64329783a922f7bf457064b7a8fa1f46c1bda55a95850d5377c",
+      "skills": [
+        {
+          "path": "skills/blueprint/SKILL.md",
+          "blob": "fb5bb9698916dc272a729b1b23658a8d592aa4ba"
+        },
+        {
+          "path": "skills/wordpress-router/SKILL.md",
+          "blob": "8924561c705b7918a1259d3a3ad7f2753cf8f227"
+        },
+        {
+          "path": "skills/wp-abilities-api/SKILL.md",
+          "blob": "1edc3a4cdf2ec76d4c5199e7c4c72d923361118c"
+        },
+        {
+          "path": "skills/wp-abilities-audit/SKILL.md",
+          "blob": "3c3c91530a4dd6c9d22b82ede5b99a57321750ff"
+        },
+        {
+          "path": "skills/wp-abilities-verify/SKILL.md",
+          "blob": "4dc3ce51b27c0ab17408ac2be8521e6086fe5306"
+        },
+        {
+          "path": "skills/wp-ability-development/SKILL.md",
+          "blob": "a95fa29d402087334ee3fc7c0e23481452aeca6c"
+        },
+        {
+          "path": "skills/wp-block-development/SKILL.md",
+          "blob": "df198b748c6337908f341f98600f428b9cb015b7"
+        },
+        {
+          "path": "skills/wp-block-themes/SKILL.md",
+          "blob": "bb3dfca39016b6c40af74e07a17908228c630c47"
+        },
+        {
+          "path": "skills/wp-env/SKILL.md",
+          "blob": "7e2018b15a150ba3648339a7b9493690d9efbeb9"
+        },
+        {
+          "path": "skills/wp-interactivity-api/SKILL.md",
+          "blob": "7bd8fad20fbf2210199db29cc4493287e918e376"
+        },
+        {
+          "path": "skills/wp-patterns/SKILL.md",
+          "blob": "9e086fc143c164d4b9f085e22a450ac6fcc553b0"
+        },
+        {
+          "path": "skills/wp-performance/SKILL.md",
+          "blob": "8b13e64627429e1d6f2cdbd0db80dd7497f4af4b"
+        },
+        {
+          "path": "skills/wp-phpstan/SKILL.md",
+          "blob": "3bd52e8a97565f0a99b5d52e583a362c34ef5554"
+        },
+        {
+          "path": "skills/wp-playground/SKILL.md",
+          "blob": "df9fcea31929f49197711ad69d66e67b491c72d6"
+        },
+        {
+          "path": "skills/wp-plugin-development/SKILL.md",
+          "blob": "9cec1d056a20f55fa30704d08d0f7067c55392a2"
+        },
+        {
+          "path": "skills/wp-plugin-directory-guidelines/SKILL.md",
+          "blob": "e4f09611a42b9b715646139705490fcd8874c4fa"
+        },
+        {
+          "path": "skills/wp-project-triage/SKILL.md",
+          "blob": "f5ea34e5c1c85f22402a295735f561c045050042"
+        },
+        {
+          "path": "skills/wp-rest-api/SKILL.md",
+          "blob": "b6cfbf65ae50b59cdd05096d8ec933ef8e62adea"
+        },
+        {
+          "path": "skills/wp-wpcli-and-ops/SKILL.md",
+          "blob": "738aed64fefe28710a8c762ae23ef24f0284a167"
+        },
+        {
+          "path": "skills/wpds/SKILL.md",
+          "blob": "fdcb1b95e5043202aacc292d90d07f042bdffe29"
+        }
+      ]
+    },
+    {
+      "name": "dbt Labs",
+      "repository": "dbt-labs/dbt-agent-skills",
+      "revision": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+      "official": "https://docs.getdbt.com/blog/dbt-agent-skills",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/LICENSE",
+      "license_sha256": "a25c0f444db00399e225e96559b376d92188fbab622b50c5d4db7c556f77daff",
+      "skills": [
+        {
+          "path": "skills/dbt-extras/skills/creating-mermaid-dbt-dag/SKILL.md",
+          "blob": "1623fe0e4454becdef5705dc7e76b0a34934bd1f"
+        },
+        {
+          "path": "skills/dbt-migration/skills/migrating-dbt-core-to-v2/SKILL.md",
+          "blob": "296b627a8fc86f085e5819b7abd0652309e4f007"
+        },
+        {
+          "path": "skills/dbt-migration/skills/migrating-dbt-project-across-platforms/SKILL.md",
+          "blob": "b53d9ee0dbccfa2753766e35647cab50fbc670f4"
+        },
+        {
+          "path": "skills/dbt/skills/adding-dbt-unit-test/SKILL.md",
+          "blob": "fada541cb23ed67af45e6e49b4b0ce64a932c61b"
+        },
+        {
+          "path": "skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md",
+          "blob": "c54596bb86dea93926ddc3d8bb683e2524f8c5e1"
+        },
+        {
+          "path": "skills/dbt/skills/building-dbt-semantic-layer/SKILL.md",
+          "blob": "78214e307e6dab7f51120a1eabb798717d254f96"
+        },
+        {
+          "path": "skills/dbt/skills/configuring-dbt-mcp-server/SKILL.md",
+          "blob": "cec51ef130e56369ea4a4d2a57f15a447541b692"
+        },
+        {
+          "path": "skills/dbt/skills/fetching-dbt-docs/SKILL.md",
+          "blob": "6cc8bfc1cfed7f88919be04121feb312ae61deb3"
+        },
+        {
+          "path": "skills/dbt/skills/maintaining-dbt-documentation/SKILL.md",
+          "blob": "654bafea9fa03558feacd3c6de703d2f439fdd1e"
+        },
+        {
+          "path": "skills/dbt/skills/querying-the-dbt-information-schema/SKILL.md",
+          "blob": "11762a6fb4e179c571a5b229304f01e4540d0f16"
+        },
+        {
+          "path": "skills/dbt/skills/running-dbt-commands/SKILL.md",
+          "blob": "18a82c29a80107d121af37d58a2e6f0766f40f58"
+        },
+        {
+          "path": "skills/dbt/skills/troubleshooting-dbt-job-errors/SKILL.md",
+          "blob": "50b79d05c46ef6b5648d732830e1d9fbfc8d4c4e"
+        },
+        {
+          "path": "skills/dbt/skills/using-dbt-for-analytics-engineering/SKILL.md",
+          "blob": "e52739c385d033de6b379b4991dd4e3c97fad237"
+        },
+        {
+          "path": "skills/dbt/skills/using-dbt-state/SKILL.md",
+          "blob": "30ae1ba9530e25f063329523aecdd00bfc29e4cf"
+        },
+        {
+          "path": "skills/dbt/skills/working-with-dbt-mesh/SKILL.md",
+          "blob": "cefb7e9129dd40d5f84801a830630528a41b68c6"
+        }
+      ]
+    },
+    {
+      "name": "Streamlit",
+      "repository": "streamlit/agent-skills",
+      "revision": "ff3aa42ba1aebcd1347c0a3d7fb06b1b75c99595",
+      "official": "https://streamlit.io/agents",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/streamlit/agent-skills/blob/ff3aa42ba1aebcd1347c0a3d7fb06b1b75c99595/LICENSE",
+      "license_sha256": "205df38108fc83910436075664df9394d596e756fd987c313f4f25dc2345ebec",
+      "skills": [
+        {
+          "path": "developing-with-streamlit/SKILL.md",
+          "blob": "dafcf5ddf47d940fa951ae59b41ddbf2102f6ee9"
+        }
+      ]
+    }
+  ],
+  "held": [
+    {
+      "repository": "dbt-labs/dbt-agent-skills",
+      "path": ".claude/skills/auditing-skills/SKILL.md",
+      "reason": "Repository maintainer utility; held pending a separate consumer-use review."
+    },
+    {
+      "repository": "dbt-labs/dbt-agent-skills",
+      "path": "skills/dbt-migration/skills/upgrading-dbt/SKILL.md",
+      "reason": "Reports migration telemetry; held until a prominent disclosure can be reviewed."
+    }
+  ]
+}

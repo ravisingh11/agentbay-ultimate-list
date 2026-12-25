@@ -12906,6 +12906,34 @@
     "preferred_provider": "JetBrains"
   },
   {
+    "id": "community:edecda3f-2819-5ec2-9f78-6a4192982c16",
+    "name": "adding-dbt-unit-test",
+    "description": "adding-dbt-unit-test is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/adding-dbt-unit-test/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "57ffe23b-a25a-5adb-8750-5c114626b06b",
     "name": "adding-dependencies",
     "description": "adding-dependencies is listed as an agent skill. A specific capability summary has not been established from the available catalogue metadata.",
@@ -43460,6 +43488,34 @@
     "github_stars_checked_at": "2026-11-08T10:02:40.314Z",
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:9bfbfcbb-df01-5973-957d-1df8ae791a36",
+    "name": "answering-natural-language-questions-with-dbt",
+    "description": "answering-natural-language-questions-with-dbt is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "cde1c301-6d27-52b7-9b05-768d7017af11",
@@ -86703,6 +86759,34 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:079fd30d-684b-536d-9b3c-62dba8aad354",
+    "name": "blueprint",
+    "description": "blueprint is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/blueprint/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
     "id": "df71398f-39dc-52ad-ad84-946b83cfefa8",
     "name": "BlueprintOS/analysis-to-delivery",
     "description": "BlueprintOS/analysis-to-delivery is listed as an agent-skill repository. Its catalogue topics include software engineering, document and knowledge workflows, and data analysis.",
@@ -96327,6 +96411,34 @@
     "github_stars_checked_at": "2026-11-08T10:00:44.641Z",
     "recommended": false,
     "preferred_provider": "Google"
+  },
+  {
+    "id": "community:cad27442-93c4-5fc6-95d3-302f792317ad",
+    "name": "building-dbt-semantic-layer",
+    "description": "building-dbt-semantic-layer is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/building-dbt-semantic-layer/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "e4a80eec-53f5-5325-b4ac-ca54f70abe40",
@@ -130280,6 +130392,34 @@
     "preferred_provider": "NVIDIA"
   },
   {
+    "id": "community:9c54bebe-cc9c-5fff-a3b3-cb1e36f05c1e",
+    "name": "configuring-dbt-mcp-server",
+    "description": "configuring-dbt-mcp-server is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/configuring-dbt-mcp-server/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "55a32f19-46ca-5696-9a07-5dcda3fee69e",
     "name": "configuring-vpc-endpoints-for-private-aws-service-access",
     "description": "configuring-vpc-endpoints-for-private-aws-service-access is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -145341,6 +145481,34 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
+  },
+  {
+    "id": "community:d90eb981-8f2a-5300-a86e-dcfef73ecde9",
+    "name": "creating-mermaid-dbt-dag",
+    "description": "creating-mermaid-dbt-dag is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt-extras/skills/creating-mermaid-dbt-dag/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "7f4590fc-f236-51c4-864a-7689c0907b29",
@@ -174412,6 +174580,34 @@
     "github_stars_checked_at": "2026-11-08T10:07:52.261Z",
     "recommended": false,
     "preferred_provider": "Google"
+  },
+  {
+    "id": "community:6fe13eeb-d2f8-51e7-ada2-3b9e3b9b16af",
+    "name": "developing-with-streamlit",
+    "description": "developing-with-streamlit is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/streamlit/agent-skills/blob/ff3aa42ba1aebcd1347c0a3d7fb06b1b75c99595/developing-with-streamlit/SKILL.md",
+    "repository_url": "https://github.com/streamlit/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Streamlit",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 226,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "Streamlit"
   },
   {
     "id": "2b96351c-8b37-534d-ad2a-714cb3ebfcca",
@@ -216555,6 +216751,34 @@
     "github_stars_checked_at": "2026-11-08T10:06:59.172Z",
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:ae1c43c0-3bb5-58d7-919a-1f48400f3d50",
+    "name": "fetching-dbt-docs",
+    "description": "fetching-dbt-docs is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/fetching-dbt-docs/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "927fe5c1-7069-59aa-9ad9-cee0c481f0f6",
@@ -332881,6 +333105,34 @@
     "preferred_provider": "OpenAI"
   },
   {
+    "id": "community:25f20c3a-400e-5089-b8a3-cf831d4dd6b7",
+    "name": "maintaining-dbt-documentation",
+    "description": "maintaining-dbt-documentation is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/maintaining-dbt-documentation/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "0a92331a-b221-5018-946b-79d44c8c2a3a",
     "name": "maintaining-oss-state",
     "description": "maintaining-oss-state is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -354745,6 +354997,62 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
+  },
+  {
+    "id": "community:f91d1edd-f7c9-5815-a3bc-5e71b33d3c17",
+    "name": "migrating-dbt-core-to-v2",
+    "description": "migrating-dbt-core-to-v2 is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt-migration/skills/migrating-dbt-core-to-v2/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
+    "id": "community:d48f7c9f-fc27-5b92-bd20-9b77d41c7c74",
+    "name": "migrating-dbt-project-across-platforms",
+    "description": "migrating-dbt-project-across-platforms is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt-migration/skills/migrating-dbt-project-across-platforms/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "ec6c76f5-d4aa-5b28-9a49-6f85592d46bc",
@@ -438171,6 +438479,34 @@
     "preferred_provider": "Amazon Web Services"
   },
   {
+    "id": "community:f7901807-5489-56a1-b256-013245854064",
+    "name": "querying-the-dbt-information-schema",
+    "description": "querying-the-dbt-information-schema is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/querying-the-dbt-information-schema/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "6bccd528-d7ac-51bf-afa3-071836a608cc",
     "name": "Questi0nM4rk/qsm-marketplace",
     "description": "Questi0nM4rk/qsm-marketplace is listed as an agent-skill repository. Its catalogue topics include document and knowledge workflows.",
@@ -468937,6 +469273,34 @@
     "github_stars_checked_at": "2026-11-08T10:00:48.313Z",
     "recommended": false,
     "preferred_provider": "Google"
+  },
+  {
+    "id": "community:fa6bb7a6-f2df-5458-87b8-580de29f05a0",
+    "name": "running-dbt-commands",
+    "description": "running-dbt-commands is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/running-dbt-commands/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "96563295-8162-51a5-9f35-654d53fd380b",
@@ -554525,6 +554889,34 @@
     "preferred_provider": "Amazon Web Services"
   },
   {
+    "id": "community:e1847b15-1859-50dc-a39f-19e119fd111b",
+    "name": "troubleshooting-dbt-job-errors",
+    "description": "troubleshooting-dbt-job-errors is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/troubleshooting-dbt-job-errors/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "a1774e23-01a5-50f8-9422-2bc523edd8e9",
     "name": "troubleshooting-efs",
     "description": "troubleshooting-efs is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -564958,6 +565350,62 @@
     "github_stars_checked_at": "2026-10-31T03:21:08.978600+00:00",
     "recommended": false,
     "preferred_provider": "Microsoft"
+  },
+  {
+    "id": "community:f02df81a-577f-5375-9c0a-a64c69e82c35",
+    "name": "using-dbt-for-analytics-engineering",
+    "description": "using-dbt-for-analytics-engineering is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/using-dbt-for-analytics-engineering/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
+    "id": "community:c48961c8-f925-5110-aa15-3765fa009fc9",
+    "name": "using-dbt-state",
+    "description": "using-dbt-state is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/using-dbt-state/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
   },
   {
     "id": "c56a7b28-44b0-517e-adf3-d1d6926aaa65",
@@ -590192,6 +590640,34 @@
     "preferred_provider": ""
   },
   {
+    "id": "community:224226fb-c790-5c43-9720-1b0561551dc3",
+    "name": "wordpress-router",
+    "description": "wordpress-router is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wordpress-router/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
     "id": "2854cf19-fc8e-5f08-a5f8-9aa95590983e",
     "name": "work-brief",
     "description": "work-brief is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -591529,6 +592005,34 @@
     "preferred_provider": "Apple"
   },
   {
+    "id": "community:3b432b64-98fa-52e2-a2d3-16566e85faf1",
+    "name": "working-with-dbt-mesh",
+    "description": "working-with-dbt-mesh is listed as an agent skill. Its catalogue topics include data analysis.",
+    "type": "Skill",
+    "website_url": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/working-with-dbt-mesh/SKILL.md",
+    "repository_url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "categories": [
+      "Data analysis"
+    ],
+    "tags": [
+      "dbt Labs",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore and organize analytical work"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 798,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "dbt Labs"
+  },
+  {
     "id": "772b28ce-3d80-55b9-a7bf-d473fb31a89f",
     "name": "workiq",
     "description": "workiq is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -592183,6 +592687,510 @@
     "github_stars_checked_at": null,
     "recommended": false,
     "preferred_provider": ""
+  },
+  {
+    "id": "community:2004cfc2-6d76-5b97-99b3-d992ee7a4169",
+    "name": "wp-abilities-api",
+    "description": "wp-abilities-api is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-abilities-api/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:48c80e56-f630-59b2-aa0a-e99cd8c44605",
+    "name": "wp-abilities-audit",
+    "description": "wp-abilities-audit is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-abilities-audit/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:048b74a9-28b6-5cdc-b615-1433c17ada4f",
+    "name": "wp-abilities-verify",
+    "description": "wp-abilities-verify is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-abilities-verify/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:e07b29d7-25a1-5ff1-af6b-13ea0e1cc1ed",
+    "name": "wp-ability-development",
+    "description": "wp-ability-development is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-ability-development/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:935bcdde-5953-5965-8927-efecf38e5d5d",
+    "name": "wp-block-development",
+    "description": "wp-block-development is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-block-development/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:1d3a87cd-a430-50e5-80e9-753d815071cd",
+    "name": "wp-block-themes",
+    "description": "wp-block-themes is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-block-themes/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:c07d6196-b99a-58e2-b4b7-76204c7cc89a",
+    "name": "wp-env",
+    "description": "wp-env is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-env/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:a4d7ef64-d446-5b4a-8673-7248c87d0578",
+    "name": "wp-interactivity-api",
+    "description": "wp-interactivity-api is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-interactivity-api/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:47d38d83-c91f-5481-b2f1-911d4a50a2d8",
+    "name": "wp-patterns",
+    "description": "wp-patterns is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-patterns/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:fc1f2c4e-f0c9-557b-9dad-8d35e0f40900",
+    "name": "wp-performance",
+    "description": "wp-performance is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-performance/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:ca826a7a-fe49-5cb2-90dc-a82e8e9b0c88",
+    "name": "wp-phpstan",
+    "description": "wp-phpstan is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-phpstan/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:1ae8677a-4722-58f7-9a41-335f11b3e728",
+    "name": "wp-playground",
+    "description": "wp-playground is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-playground/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:781603e5-8305-5ad7-966b-12edcfbf4a5a",
+    "name": "wp-plugin-development",
+    "description": "wp-plugin-development is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-plugin-development/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:672e3464-7339-5564-8d99-27b358e4ce57",
+    "name": "wp-plugin-directory-guidelines",
+    "description": "wp-plugin-directory-guidelines is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-plugin-directory-guidelines/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:950d39fb-ea00-553b-8fa7-b5a4c15033a3",
+    "name": "wp-project-triage",
+    "description": "wp-project-triage is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-project-triage/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:3ffcf227-2343-5344-b3e0-ce0f6f1f7af0",
+    "name": "wp-rest-api",
+    "description": "wp-rest-api is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-rest-api/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:70dbb6cb-0f9c-5842-b469-eadf4dfe627d",
+    "name": "wp-wpcli-and-ops",
+    "description": "wp-wpcli-and-ops is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wp-wpcli-and-ops/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
+  },
+  {
+    "id": "community:ff647375-4c1d-5091-b032-11889df92945",
+    "name": "wpds",
+    "description": "wpds is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/WordPress/agent-skills/blob/e6d9f2b65f9d18c991c697423268418bf73cd498/skills/wpds/SKILL.md",
+    "repository_url": "https://github.com/WordPress/agent-skills",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "WordPress",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "GPL-2.0-or-later",
+    "license_scope": "repository",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "agentbay_url": "",
+    "github_stars": 2483,
+    "github_stars_checked_at": "2026-12-25T17:43:50.492771+00:00",
+    "recommended": false,
+    "preferred_provider": "WordPress"
   },
   {
     "id": "59ed5cd9-17d1-5c19-99ed-f5c779b0295a",
