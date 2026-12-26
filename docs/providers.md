@@ -16,7 +16,7 @@ Counts below are listings in this repository, including repository-level entries
 | [Anthropic](https://www.anthropic.com/) | 555 |
 | [Apple](https://www.apple.com/) | 37 |
 | [Atlassian](https://www.atlassian.com/) | 5 |
-| [Elevate](https://binomial.network/) | 32 |
+| [Elevate](https://binomial.network/) | 38 |
 | [Browserbase](https://www.browserbase.com/) | 14 |
 | [ByteDance](https://www.bytedance.com/) | 180 |
 | [ClickHouse](https://clickhouse.com/) | 5 |

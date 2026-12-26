@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-15.md) · [Next →](software-development-e36077-17.md)
 
-10,671 listings · Page 16 of 54
+10,677 listings · Page 16 of 54
 
 - **debug** — [Website](<https://github.com/microsoft/vscode-team-kit/blob/5bb403cf26437f24d00f1847f9164576713a93ab/debug/skills/debug/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode-team-kit>) · **License: MIT** · **★ 64** (as of 2026-10-31) · **Microsoft · Official source** — debug is listed as an agent skill. Its catalogue topics include software engineering.
 - **debug** — [Website](<https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/.codex/skills/debug/SKILL.md>) · [GitHub](<https://github.com/openai/symphony>) · **License: Apache-2.0** · **★ 27,879** (as of 2026-10-31) · **OpenAI · Official source** — debug is listed as an agent skill. Its catalogue topics include software engineering.

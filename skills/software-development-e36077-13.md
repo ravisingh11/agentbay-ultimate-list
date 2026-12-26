@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-12.md) · [Next →](software-development-e36077-14.md)
 
-10,671 listings · Page 13 of 54
+10,677 listings · Page 13 of 54
 
 - **configure** — [Website](<https://github.com/anthropics/claude-plugins-official/blob/a7ba5b93db0c7c8d17f3f1d25853adca79598a1a/external_plugins/discord/skills/configure/SKILL.md>) · [GitHub](<https://github.com/anthropics/claude-plugins-official>) · **License: Apache-2.0** · **★ 46,403** (as of 2026-11-08) · **Anthropic · Official source** — configure is listed as an agent skill. Its catalogue topics include software engineering.
 - **configure** — [Website](<https://github.com/salesforce/salesforce-skills/blob/6b989d6490589647c4c164f7f55c2797cf322f04/salesforce-for-sales/skills/configure/SKILL.md>) · [GitHub](<https://github.com/salesforce/salesforce-skills>) · **License: Apache-2.0** · **★ 19** (as of 2026-10-31) · **Salesforce · Official source** — configure is listed as an agent skill. Its catalogue topics include software engineering.

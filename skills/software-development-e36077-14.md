@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-13.md) · [Next →](software-development-e36077-15.md)
 
-10,671 listings · Page 14 of 54
+10,677 listings · Page 14 of 54
 
 - **cosmos3-setup** — [Website](<https://github.com/NVIDIA/cosmos-framework/blob/50e883466491abacdcb69843e1e026479d927a95/.agents/skills/cosmos3-setup/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/cosmos-framework>) · **License: LicenseRef-OpenMDW-1.1** · **★ 622** (as of 2026-11-08) · **NVIDIA · Official source** — cosmos3-setup is listed as an agent skill. Its catalogue topics include software engineering.
 - **cosmosdb-best-practices** — [Website](<https://github.com/microsoft/vscode-cosmosdb/blob/22e3f2cccbfcc6622cacbf1873b9c620acba085e/skills/cosmosdb-best-practices/SKILL.md>) · [GitHub](<https://github.com/microsoft/vscode-cosmosdb>) · **License: MIT** · **★ 200** (as of 2026-10-31) · **Microsoft · Official source** — cosmosdb-best-practices is listed as an agent skill. Its catalogue topics include software engineering.
