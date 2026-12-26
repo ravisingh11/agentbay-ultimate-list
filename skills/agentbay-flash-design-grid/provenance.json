@@ -1,0 +1,17 @@
+{
+  "publisher": "AgentBay",
+  "upstream": {
+    "repository": "GoogleCloudPlatform/devrel-demos",
+    "commit": "9ac3f9ba1778fa31a191af0407ffde10ef5b01df",
+    "path": "agents/flash-design-grid/SKILL.md",
+    "blob": "e8a3b83ad3f6fa39e8663bc19518c9a7d64dab89",
+    "url": "https://github.com/GoogleCloudPlatform/devrel-demos/blob/9ac3f9ba1778fa31a191af0407ffde10ef5b01df/agents/flash-design-grid/SKILL.md",
+    "license_path": "agents/flash-design-grid/LICENSE"
+  },
+  "changes": "Explicit comparisons only. Removed tools, agents, API, filesystem and runtime steps.",
+  "sha256": {
+    "LICENSE": "d0704b6841b6b8170e4a4e594bbd64668b157759d113718342bbca8889df59f4",
+    "NOTICE.txt": "faa0f38947289a24c841ffe59a65d16799386823a74fad26a992db338058f57e",
+    "SKILL.md": "0d31efa24dbecfbbc0934bf2a882cb852a8158cb82521f9e25d515fd633a0bf4"
+  }
+}

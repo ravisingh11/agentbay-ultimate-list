@@ -1,0 +1,17 @@
+{
+  "publisher": "AgentBay",
+  "upstream": {
+    "repository": "meta/agentic-tools",
+    "commit": "d691271044560b6caa8a70eddb881c116c619819",
+    "path": "plugins/ads-crossborder/skills/account-opening/SKILL.md",
+    "blob": "070638dd876c477dfe483a464b2bfc49227cb6de",
+    "url": "https://github.com/meta/agentic-tools/blob/d691271044560b6caa8a70eddb881c116c619819/plugins/ads-crossborder/skills/account-opening/SKILL.md",
+    "license_path": "LICENSE"
+  },
+  "changes": "Advisory checklist only. Removed tracking and all application or transaction steps.",
+  "sha256": {
+    "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "NOTICE.txt": "4b6ae3793f2ddd5870908374107d1ebfd3b3377c075a3d37651de37b9fa31311",
+    "SKILL.md": "7aeb8d1b2a5b364da85b3c04e4267bf4e12d268343ef6dcae3a598e32dec1760"
+  }
+}
