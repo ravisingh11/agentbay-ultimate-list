@@ -1,0 +1,7 @@
+Upstream credit: Google LLC
+Upstream source: https://github.com/GoogleCloudPlatform/devrel-demos/blob/9ac3f9ba1778fa31a191af0407ffde10ef5b01df/agents/flash-design-grid/SKILL.md
+Upstream Git blob: e8a3b83ad3f6fa39e8663bc19518c9a7d64dab89
+License: Apache-2.0. See LICENSE for the exact upstream text.
+
+Modified by AgentBay into an instruction-only chat workflow. See SKILL.md.
+This is an AgentBay distribution. No upstream endorsement is implied.

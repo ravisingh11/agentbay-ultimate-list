@@ -1,0 +1,7 @@
+Upstream credit: Meta Platforms, Inc. and affiliates
+Upstream source: https://github.com/meta/agentic-tools/blob/d691271044560b6caa8a70eddb881c116c619819/plugins/ads-crossborder/skills/account-opening/SKILL.md
+Upstream Git blob: 070638dd876c477dfe483a464b2bfc49227cb6de
+License: MIT. See LICENSE for the exact upstream text.
+
+Modified by AgentBay into an instruction-only chat workflow. See SKILL.md.
+This is an AgentBay distribution. No upstream endorsement is implied.

@@ -12411,6 +12411,88 @@
           "note": "Verified standalone MIT notice; preserve its copyright and licence terms."
         }
       ]
+    },
+    {
+      "id": "community:b0eeee1c-21e5-5931-86a9-f8e1386211f1",
+      "fields": {
+        "name": "Flash Design Grid — AgentBay adaptation (Google upstream)",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-flash-design-grid/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
+        "categories": [
+          "Other"
+        ],
+        "tags": [
+          "AgentBay adaptation",
+          "Google upstream",
+          "Design comparison",
+          "UI design",
+          "Design grid",
+          "SKILL.md"
+        ],
+        "license": "Apache-2.0",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-26T07:59:31Z"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-flash-design-grid/SKILL.md",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "AgentBay instruction-only adaptation."
+        },
+        {
+          "url": "https://github.com/GoogleCloudPlatform/devrel-demos/blob/9ac3f9ba1778fa31a191af0407ffde10ef5b01df/agents/flash-design-grid/SKILL.md",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "Pinned upstream authorship and attribution."
+        },
+        {
+          "url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-flash-design-grid/LICENSE",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "Exact upstream license for this package."
+        }
+      ]
+    },
+    {
+      "id": "community:02237602-4134-5439-a0f9-62557aae2721",
+      "fields": {
+        "name": "Meta Ad Reseller Checklist — AgentBay adaptation (Meta upstream)",
+        "type": "Skill",
+        "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-meta-ad-reseller-checklist/SKILL.md",
+        "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
+        "categories": [
+          "Other"
+        ],
+        "tags": [
+          "AgentBay adaptation",
+          "Meta upstream",
+          "Meta ads",
+          "Authorized resellers",
+          "Mainland China onboarding",
+          "SKILL.md"
+        ],
+        "license": "MIT",
+        "license_scope": "skill",
+        "repository_archived": false,
+        "repository_status_checked_at": "2026-12-26T07:59:31Z"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-meta-ad-reseller-checklist/SKILL.md",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "AgentBay instruction-only adaptation."
+        },
+        {
+          "url": "https://github.com/meta/agentic-tools/blob/d691271044560b6caa8a70eddb881c116c619819/plugins/ads-crossborder/skills/account-opening/SKILL.md",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "Pinned upstream authorship and attribution."
+        },
+        {
+          "url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-meta-ad-reseller-checklist/LICENSE",
+          "checked_at": "2026-12-26T07:59:31Z",
+          "note": "Exact upstream license for this package."
+        }
+      ]
     }
   ],
   "corrections": [

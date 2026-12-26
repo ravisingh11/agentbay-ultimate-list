@@ -2,7 +2,7 @@
 
 # AgentBay skills
 
-**20,257 listings.** [Home](../README.md) · [JSON](catalog.json) · [CSV](catalog.csv)
+**20,259 listings.** [Home](../README.md) · [JSON](catalog.json) · [CSV](catalog.csv)
 
 [Get AgentBay Skill Installer](../docs/using-skills.md) · [Read its SKILL.md](agentbay-skill-installer/SKILL.md) · [Disabled skills](disabled.md)
 
@@ -44,7 +44,7 @@ Each listing appears once under its primary category. Categories, tags and compl
 | n8n Automation | 5 | [Page 1](n8n-automation-515747.md) |
 | Observability and eval ops | 2 | [Page 1](observability-and-eval-ops-277a62.md) |
 | office-efficiency | 24 | [Page 1](office-efficiency-8e2cb1.md) |
-| other | 2 | [Page 1](other-d9298a.md) |
+| Other | 4 | [Page 1](other-d9298a.md) |
 | Planning and project management | 521 | [Page 1](planning-and-project-management-c7d267-1.md) · [Page 2](planning-and-project-management-c7d267-2.md) · [Page 3](planning-and-project-management-c7d267-3.md) |
 | Product Management Skills by Pawel Huryn | 59 | [Page 1](product-management-skills-by-pawel-huryn-cedcfc.md) |
 | Product Manager Skills by Dean Peters | 39 | [Page 1](product-manager-skills-by-dean-peters-75a3fb.md) |

@@ -42,3 +42,5 @@ By submitting original contributions for inclusion, you agree they may be distri
 ## Installed engineering toolkit
 
 The Proof runtime, installed agent skills and workflow templates come from [AI Software Toolkit v2.3.2](https://github.com/ravisingh11/ai-software-toolkit/tree/v2.3.2), copyright (c) 2026 Ravi Singh, under MIT. Its full [license notice](docs/licenses/ai-software-toolkit-MIT.txt) is retained here. `toolkit.lock.json` records the installed source revision and managed-file hashes. Contribution/review guidance is adapted for AgentBay; no third-party provider certification is implied.
+
+The [Meta Ad Reseller Checklist](skills/agentbay-meta-ad-reseller-checklist/SKILL.md) and [Flash Design Grid](skills/agentbay-flash-design-grid/SKILL.md) are AgentBay adaptations with per-package upstream MIT and Apache-2.0 licenses respectively. Each package includes its exact license, attribution and pinned provenance. The [download manifest](downloads/adapted-advisory-manifest.json) records both ZIP hashes.
