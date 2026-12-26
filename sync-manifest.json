@@ -34,7 +34,7 @@
   "source": "https://agentbay.io",
   "maintainer": "AgentBay",
   "update_policy": "Add and update upstream entries, preserve reviewed local changes and absent records; removals require curation.",
-  "entry_count": 20554,
+  "entry_count": 20556,
   "unique_repository_count": 8089,
   "catalogue_license": {
     "spdx_id": "MIT",
@@ -43,7 +43,7 @@
   },
   "inputs": {
     "data/curation.json": {
-      "sha256": "c6a821bb824d5b3c9eb0694cf1b47cd9d39b3550adbf8e9ea6ddba9d1c6ab022"
+      "sha256": "ec51fcf9e89de304d59fc3752285d78ed6cdc36d06eaa01fc91dd027150ef891"
     },
     "data/preferred-providers.json": {
       "sha256": "d670bbcd25baafa207e71db69d315acd0088c26e1950b2b446c9b87a362512ba"
@@ -63,7 +63,7 @@
   },
   "derived_exports": {
     "skills": {
-      "entry_count": 20257,
+      "entry_count": 20259,
       "json": "skills/catalog.json",
       "csv": "skills/catalog.csv"
     },
@@ -247,16 +247,16 @@
   ],
   "files": {
     "README.md": {
-      "sha256": "249cc07a63641e6a714d3e43cbe728a2237631b10bf1642366bf6287bca8aad1",
+      "sha256": "c64b4dca9c6c10f4c323b8da8f8cd7d62bc25a08ea39d7961700d3d1cefb2267",
       "bytes": 10451
     },
     "catalog.csv": {
-      "sha256": "16d8b425486ad25b50f2351d9a2fd6c1cc60f026455eacfb6dc6ec966b2fed15",
-      "bytes": 14381746
+      "sha256": "58b884e47f86376dbcc0686fe5ee6deb812664010eb70d022c0b9d4faca71f3f",
+      "bytes": 14383152
     },
     "catalog.json": {
-      "sha256": "5b7085886a2cf85017f1e4671f67a1925377fa98fc2dc3f8199077293640f227",
-      "bytes": 23941131
+      "sha256": "b3c852eedc11b0de466a01a511a1d34d89761cbfe8f97e20a61b70f77258c8dd",
+      "bytes": 23943497
     },
     "docs/providers.md": {
       "sha256": "0710b26ca1ea93f2de04eba4d68280a418b6bcab00875c645c6ab2506c722069",
@@ -367,11 +367,11 @@
       "bytes": 17874
     },
     "provenance/descriptions.json": {
-      "sha256": "a775cebf348e1d12cdc27fc57845e532ea3939db2235cfaea93c1c4597f103b2",
-      "bytes": 9081133
+      "sha256": "21a99fd788bd7fb6f92beb6b99952f72097338cb8a750bb72387fdd46db3d58b",
+      "bytes": 9082023
     },
     "skills/README.md": {
-      "sha256": "7ada96b152b8c9c10d8d369809b7a437a44fd0f0301660a26c10c349d2d00e40",
+      "sha256": "8789dbfd7fe4460275c31c473613640d3e99c94913b12397dcda13118118ba24",
       "bytes": 8472
     },
     "skills/agent-development-1eeae9-1.md": {
@@ -419,12 +419,12 @@
       "bytes": 7400
     },
     "skills/catalog.csv": {
-      "sha256": "35d18d85881a1552825e75ba55f3266018a4f711286d573d86ff4a04f04c8995",
-      "bytes": 14176745
+      "sha256": "c061582a843304e7685d7acba4d4ee5d9a5b6a80aaf4dbd61de07278e372eac1",
+      "bytes": 14178151
     },
     "skills/catalog.json": {
-      "sha256": "c2bb0c3eead5ab10bfed78af0bf359444e660b35b611b06af2fd58421a838e3f",
-      "bytes": 23597046
+      "sha256": "d4386528355fa5e5a9d4962aee57d4ef98e316feda29bd2c88ab0885c4b6a6cb",
+      "bytes": 23599412
     },
     "skills/content-creation-b3b99b.md": {
       "sha256": "64fb3d8cf87fd679cc4e581a21d64ffe074f50be2854b5fca4d822099b105e5d",
@@ -579,8 +579,8 @@
       "bytes": 8044
     },
     "skills/other-d9298a.md": {
-      "sha256": "fb9f03398cac7c188fcc34c5ac6dfd2099692c44f6133c09fbabb32e6a181ab3",
-      "bytes": 857
+      "sha256": "b44de8ed4a5229eadd5aca822d83abf792177513acbaea2358d26d4092a36c6d",
+      "bytes": 1853
     },
     "skills/planning-and-project-management-c7d267-1.md": {
       "sha256": "82281e529508e7d5c992317b6b0a5b5ee20f29399e6cb50d3edbda8629c42ddb",

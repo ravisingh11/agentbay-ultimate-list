@@ -223004,6 +223004,38 @@
     "preferred_provider": "Microsoft"
   },
   {
+    "id": "community:b0eeee1c-21e5-5931-86a9-f8e1386211f1",
+    "name": "Flash Design Grid — AgentBay adaptation (Google upstream)",
+    "description": "Flash Design Grid — AgentBay adaptation (Google upstream) is listed as an agent skill. Its catalogue topics include specialized workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-flash-design-grid/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "AgentBay adaptation",
+      "Google upstream",
+      "Design comparison",
+      "UI design",
+      "Design grid",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore topic-specific workflows"
+    ],
+    "license": "Apache-2.0",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-26T07:59:31Z",
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": ""
+  },
+  {
     "id": "4f35b31a-0d27-52e6-b327-e84ab39c69f5",
     "name": "flashcards",
     "description": "flashcards is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -347518,6 +347550,38 @@
     "github_stars_checked_at": "2026-11-08T10:00:45.407Z",
     "recommended": false,
     "preferred_provider": "Google"
+  },
+  {
+    "id": "community:02237602-4134-5439-a0f9-62557aae2721",
+    "name": "Meta Ad Reseller Checklist — AgentBay adaptation (Meta upstream)",
+    "description": "Meta Ad Reseller Checklist — AgentBay adaptation (Meta upstream) is listed as an agent skill. Its catalogue topics include specialized workflows.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/agentbay-ultimate-list/blob/0a26b953f44caaa1a3575efdd7ac29ba49f0fdfe/skills/agentbay-meta-ad-reseller-checklist/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/agentbay-ultimate-list",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "AgentBay adaptation",
+      "Meta upstream",
+      "Meta ads",
+      "Authorized resellers",
+      "Mainland China onboarding",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Explore topic-specific workflows"
+    ],
+    "license": "MIT",
+    "license_scope": "skill",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-26T07:59:31Z",
+    "agentbay_url": "",
+    "github_stars": null,
+    "github_stars_checked_at": null,
+    "recommended": false,
+    "preferred_provider": ""
   },
   {
     "id": "56be7dbb-6435-544b-94ae-84f0359cca6a",
