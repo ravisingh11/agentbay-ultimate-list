@@ -15,6 +15,8 @@ python3 -m unittest discover -s tests -v
 
 The first command checks the entry point's name, frontmatter and body. The source change also needs an installation and use check; structural validation alone does not establish that Codex can use it.
 
+The README smoke test checks the installation of AgentBay itself. Its worked examples explicitly request a repository install for the selected skill. Also check the [default and explicit skill destinations](installer-validation.md#task-matching-and-scope-regression-checks) in a disposable home before publishing a change to installation scope.
+
 ## Publish an approved revision
 
 After approval, choose the exact committed revision to publish. Stage its bytes into the website's public directory:

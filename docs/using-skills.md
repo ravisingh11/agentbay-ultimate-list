@@ -30,13 +30,15 @@ Ask naturally, replacing the bracketed task:
 
 > Find a skill for [my task] with AgentBay.
 
-This asks for verified choices. To install and use your chosen skill, follow up with: "Install this skill in my project, check its prerequisites, then use it for the task." If Codex does not select AgentBay automatically, choose `agentbay-skill-installer` from its Skills view or selector and repeat the request. The installed name and path stay compatible with existing installations.
+This asks for verified choices. To install and use your chosen skill, follow up with: "Install this skill, check its prerequisites, then use it for the task." If Codex does not select AgentBay automatically, choose `agentbay-skill-installer` from its Skills view or selector and repeat the request. The installed name and path stay compatible with existing installations.
 
 The skill should report installation/discovery, tools/project configuration and account readiness separately. A missing cloud sign-in need not block a local test. Task success requires checking the requested behavior after the work; installation alone is not a success result. [Follow the Cloudflare Worker walkthrough](cloudflare-first-use.md) for a complete diagnosis-and-fix example with local runtime checks.
 
 ## Choose installation scope
 
-The quick-start command installs only in the current project, at `.agents/skills/agentbay-skill-installer/SKILL.md`. To make the skill available across projects on this computer, add `--global` to the chosen install command. For Codex, Skills CLI installs that user-scoped copy under `~/.agents/skills/agentbay-skill-installer/`.
+**Skills you ask AgentBay to install** are available across all your projects on this computer by default. In Codex or Claude Code, AgentBay uses `--global` for the selected agent. To restrict a skill, ask “Install it only in this repo” or specify another repository. For Codex, check the default with `npx skills@1.7.4 list --global --agent codex`. For a repository install, omit `--global` and check from that repository.
+
+**AgentBay itself** has a separate installation scope. The GitHub quick-start command installs AgentBay only in the current project, at `.agents/skills/agentbay-skill-installer/SKILL.md`. To make the skill available across projects on this computer, add `--global` to the chosen install command. For Codex, Skills CLI installs that user-scoped copy under `~/.agents/skills/agentbay-skill-installer/`.
 
 Choose one scope and one source. Check the installer listing and existing files before adding another copy; Codex can show duplicate names if both a project and user installation exist. A local installation does not automatically install the skill on another computer or remote environment.
 

@@ -686,7 +686,7 @@ def render_browse(rows, manifest):
         '**2. Open the skill.** [Read the maintained SKILL.md](skills/agentbay-skill-installer/SKILL.md). In Codex, open the same project, start a fresh chat and check its Skills view or `/skills` selector. The project copy is `.agents/skills/agentbay-skill-installer/SKILL.md`.', '',
         '**3. Describe your task.**', '',
         '> Find a skill for [my task] with AgentBay.', '',
-        'After choosing a result, ask: “Install this skill in my project, check its prerequisites, then use it for the task.” If AgentBay is not selected automatically, choose it in your app’s skill selector. Expect a source link, a readiness check and a verified task result. Installation does not grant cloud or account permissions.', '',
+        'After choosing a result, ask “Install this skill, check its prerequisites, then use it for the task.” In Codex and Claude Code, AgentBay installs selected skills for all your projects on this computer by default. To limit a skill to one repository, say “Install it only in this repo.” If AgentBay is not selected automatically, choose it in your app’s skill selector. Expect a source link, a readiness check and a verified task result. Installation does not grant cloud or account permissions.', '',
         '[Try the Cloudflare Worker walkthrough](docs/cloudflare-first-use.md) · [Review an HTML example](docs/using-skills.md#first-worked-example) · [Updates, removal and version pinning](docs/using-skills.md) · [Verification and app test status](docs/installer-validation.md).', '',
         '## Explore', '',
         '- [Skills by category](skills/README.md)',

@@ -50,6 +50,10 @@ Ask: **Find a skill for [my task] with AgentBay.**
 
 Then: **Install and use the chosen skill for this task.** Choose AgentBay in your app's skill selector if it is not selected automatically. Ask it to report the selected source, missing prerequisites and the checked task result; cloud access requires your own account permissions.
 
+### Where selected skills go
+
+In Codex and Claude Code, “install this skill” makes it available to your user across all projects on this computer, even when AgentBay itself is installed in just one project. For a local copy, say “Install this skill only in this repo” or name the destination repository. Mentioning a project to explain your task leaves the default unchanged. Claude desktop uses its own upload flow.
+
 ## Prerequisites and public access
 
 The repository is public. Coding-agent installation needs Node.js 22.20+, Git and internet access; no GitHub account, invitation or full checkout is required. The command installs only the selected AgentBay skill folder. AgentBay retrieves the repository catalogue when you ask it to find a skill, then inspects the original publisher's instructions.

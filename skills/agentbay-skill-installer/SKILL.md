@@ -62,24 +62,24 @@ Check candidate repository and path against the unavailable-path reviews, includ
 
 ## Choose install or one-time use
 
-- If the user wants to add a persistent capability, install the selected skill(s) to the intended project or global agent location.
-- If the user only needs a capability for the current task and their supported CLI provides one-time use, prefer that over a persistent install.
-- Preserve the user's project/global scope and selected runtime. Infer the active runtime when clear; ask a short question if the destination is genuinely ambiguous.
-- For a task in a project, install in that project unless the user explicitly requests global installation. Keep application edits within the requested files and report skill files/lock metadata separately; do not install globally just to avoid project metadata changes.
-- Before installation, inspect existing skills with `npx skills@1.7.4 list` and the runtime's configured skill directories. Reuse an existing suitable installation; do not create duplicate copies or overwrite a different skill with the same name.
+- When the user asks to install a skill, make it available to that user across all projects on this computer by default. Use `--global` for the selected coding agent, even when working inside a repository. A project mentioned as task context or as the source of a skill does not change the destination.
+- Install locally only when the user explicitly requests installation in a particular repository (for example, “install only in this repo”). Run the command from that repository without `--global`. If the requested repository is unclear, ask which one. Never silently switch scopes on failure.
+- For use on a single task without an installation request, prefer one-time use when supported. A discovery request alone never authorizes installation.
+- Use the requested runtime or infer it when clear. If prompted by the CLI, select the scope above and respect the user's link or copy preference. For Claude desktop, use its upload and enable flow.
+- Inspect both `npx skills@1.7.4 list --global` and `npx skills@1.7.4 list` in the relevant project, plus the runtime's configured directories. Reuse a matching installation in the intended scope. If a copy conflicts or exists only in another scope, explain the mismatch and ask before making changes. Do not create duplicate copies or overwrite a different skill with the same name.
 - Use the Skills CLI's targeted repository or skill path forms. Install only shortlisted skill names, and target the requested runtime. Do not use `--all` or `--skill '*'` unless the user explicitly asks for a full collection.
-- The CLI may prompt about project versus global installation, agent, and symlink versus copy. Preserve existing choices when they are visible; otherwise choose the narrowest scope that satisfies the request.
+- Keep application edits within the requested files and report skill files and lock metadata separately.
 
 Requires Node.js 22.20+ and network access. The examples use Skills CLI 1.7.4, the version validated with this release.
 
 Examples (confirm CLI syntax with `npx skills@1.7.4 --help` if the installed version differs):
 
 ```sh
-# Install the inspected skill directory at its verified commit for Codex in this project
-npx skills@1.7.4 add https://github.com/OWNER/REPOSITORY/tree/COMMIT/PATH_TO_SKILL --skill SKILL_NAME --agent codex
+# Default for Codex across all projects
+npx skills@1.7.4 add https://github.com/OWNER/REPOSITORY/tree/COMMIT/PATH_TO_SKILL --skill SKILL_NAME --agent codex --global
 
-# Install one named skill for Codex across projects
-npx skills@1.7.4 add OWNER/REPOSITORY --skill SKILL_NAME --global --agent codex
+# Only on explicit request, from the requested repository
+npx skills@1.7.4 add https://github.com/OWNER/REPOSITORY/tree/COMMIT/PATH_TO_SKILL --skill SKILL_NAME --agent codex
 
 # Use one skill for a single task without a persistent installation
 npx skills@1.7.4 use OWNER/REPOSITORY@SKILL_NAME --agent codex
@@ -100,7 +100,7 @@ These checks establish readiness, not task success. After doing the work, verify
 
 ## Verify and use
 
-1. After installation, use `npx skills@1.7.4 list --agent codex` for Codex (or the chosen agent's listing) and inspect the reported path(s) to confirm the chosen skill is available to the intended runtime. Check that required companion files arrived with it.
+1. Verify a user-wide install with `npx skills@1.7.4 list --global --agent codex`. For an explicit repository install, run `npx skills@1.7.4 list --agent codex` in that repository. Substitute the chosen agent and confirm the reported path matches the requested scope. Check that required companion files arrived with it.
 2. Read the installed `SKILL.md` and relevant resources from the installed copy, then apply them to the requested task. Check native agent discovery when available. Installing files alone does not prove that the current session loaded them. Codex detects new skills automatically; if discovery fails, start a fresh session in the same project. Do not claim native discovery based only on the installer's listing.
 3. Follow the skill's task-relevant guidance while preserving the user's request and higher-priority instructions. Inspect any scripts before running them; installation alone does not authorize execution of downloaded code.
 4. If the skill is broken, stale, incompatible, or unavailable to the active runtime, report that and continue with a safe direct workflow where possible.
