@@ -194683,6 +194683,34 @@
     "preferred_provider": "NVIDIA"
   },
   {
+    "id": "community:93538dc1-498e-5c83-b6ea-b5c8ee7ba5e9",
+    "name": "elevate-agent-evaluation",
+    "description": "elevate-agent-evaluation is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/c2ed4841174106b082d8567357c3d70a36e62798/skills/elevate-agent-evaluation/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-20T14:12:03+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-20T14:12:03+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
     "id": "community:62bdfcfb-e435-58c5-8250-5f6f8447fdc9",
     "name": "elevate-api-contract-auditor",
     "description": "elevate-api-contract-auditor is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -194739,6 +194767,34 @@
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-15T15:22:11.229451+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
+    "id": "community:cfa30095-f64b-59c5-b27b-1a4b962de929",
+    "name": "elevate-browser-journey-qa",
+    "description": "elevate-browser-journey-qa is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/c2ed4841174106b082d8567357c3d70a36e62798/skills/elevate-browser-journey-qa/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-20T14:12:03+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-20T14:12:03+00:00",
     "recommended": false,
     "preferred_provider": "Elevate"
   },
@@ -194949,6 +195005,34 @@
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-15T15:22:11.229451+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
+    "id": "community:6a8fc867-db31-5562-8f87-ff6593aa46b1",
+    "name": "elevate-deployment-troubleshooter",
+    "description": "elevate-deployment-troubleshooter is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/c2ed4841174106b082d8567357c3d70a36e62798/skills/elevate-deployment-troubleshooter/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-20T14:12:03+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-20T14:12:03+00:00",
     "recommended": false,
     "preferred_provider": "Elevate"
   },
@@ -195374,6 +195458,34 @@
     "preferred_provider": "Elevate"
   },
   {
+    "id": "community:ef2c7528-1379-58ed-a491-4830a0d946f7",
+    "name": "elevate-performance-profiler",
+    "description": "elevate-performance-profiler is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/c2ed4841174106b082d8567357c3d70a36e62798/skills/elevate-performance-profiler/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-20T14:12:03+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-20T14:12:03+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
     "id": "community:e21f5a70-130f-5bd8-93a1-fb8ca214afbd",
     "name": "elevate-refactor-safety-check",
     "description": "elevate-refactor-safety-check is listed as an agent skill. Its catalogue topics include software engineering.",
@@ -195524,6 +195636,34 @@
     "preferred_provider": "Elevate"
   },
   {
+    "id": "community:4db5de73-b7c6-56f8-8060-e97ed60ba948",
+    "name": "elevate-scheduled-job-reliability",
+    "description": "elevate-scheduled-job-reliability is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/c2ed4841174106b082d8567357c3d70a36e62798/skills/elevate-scheduled-job-reliability/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-20T14:12:03+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-20T14:12:03+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
     "id": "community:055b71d5-2e14-5fa0-9892-1bfdae031d5d",
     "name": "elevate-security-audit-lite",
     "description": "elevate-security-audit-lite is listed as an agent skill. Its catalogue topics include security and privacy.",
@@ -195550,6 +195690,34 @@
     "agentbay_url": "",
     "github_stars": 0,
     "github_stars_checked_at": "2026-12-15T15:22:11.229451+00:00",
+    "recommended": false,
+    "preferred_provider": "Elevate"
+  },
+  {
+    "id": "community:a53d2142-ab91-5e6f-bc61-4a8cebaa2904",
+    "name": "elevate-smart-testing",
+    "description": "elevate-smart-testing is listed as an agent skill. Its catalogue topics include software engineering.",
+    "type": "Skill",
+    "website_url": "https://github.com/ravisingh11/elevate/blob/a35c1793a8ae8e630c2a98a07c6bc15ecaf4525b/skills/elevate-smart-testing/SKILL.md",
+    "repository_url": "https://github.com/ravisingh11/elevate",
+    "categories": [
+      "Software development"
+    ],
+    "tags": [
+      "Elevate",
+      "SKILL.md"
+    ],
+    "use_cases": [
+      "Assist with implementation and code-maintenance tasks"
+    ],
+    "license": "MIT",
+    "license_scope": "MIT licence for this standalone skill bundle; preserve the Binomial copyright and licence notice.",
+    "listing_scope": "community",
+    "repository_archived": false,
+    "repository_status_checked_at": "2026-12-26T03:28:11.348861+00:00",
+    "agentbay_url": "",
+    "github_stars": 0,
+    "github_stars_checked_at": "2026-12-26T03:28:11.348861+00:00",
     "recommended": false,
     "preferred_provider": "Elevate"
   },

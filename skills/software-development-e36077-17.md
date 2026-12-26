@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-16.md) · [Next →](software-development-e36077-18.md)
 
-10,671 listings · Page 17 of 54
+10,677 listings · Page 17 of 54
 
 - **diagnose-driver-install** — [Website](<https://github.com/NVIDIA/deepops/blob/e85fe321356a5155c91a9b71cd98f422a0b5391a/skills/diagnose-driver-install/SKILL.md>) · [GitHub](<https://github.com/NVIDIA/deepops>) · **License: BSD-3-Clause** · **★ 1,486** (as of 2026-11-08) · **NVIDIA · Official source** — diagnose-driver-install is listed as an agent skill. Its catalogue topics include software engineering.
 - **diagnose-failure** — [Website](<https://github.com/a2aproject/a2a-tck/blob/d4d6fae7887f88ef607fb461c13e3b0e1802f19b/.agents/skills/diagnose-failure/SKILL.md>) · [GitHub](<https://github.com/a2aproject/a2a-tck>) · **License: Apache-2.0** · **★ 57** (as of 2026-11-08) · **Agent2Agent Project · Official source** — diagnose-failure is listed as an agent skill. Its catalogue topics include software engineering.

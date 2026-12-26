@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-11.md) · [Next →](software-development-e36077-13.md)
 
-10,671 listings · Page 12 of 54
+10,677 listings · Page 12 of 54
 
 - **code-review** — [Website](<https://github.com/adobe/spectrum-hub/blob/1cde757263c280c4ff68eb175a70341bd9f36679/.ai/skills/code-review/SKILL.md>) · [GitHub](<https://github.com/adobe/spectrum-hub>) · **License: Apache-2.0** · **★ 2** (as of 2026-11-08) · **Adobe · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.
 - **code-review** — [Website](<https://github.com/microsoft/mssql-django/blob/5ac98205820014f031093b895faef25cae4ea2e9/.github/skills/code-review/SKILL.md>) · [GitHub](<https://github.com/microsoft/mssql-django>) · **License: BSD-3-Clause** · **★ 399** (as of 2026-10-31) · **Microsoft · Official source** — code-review is listed as an agent skill. Its catalogue topics include software engineering.

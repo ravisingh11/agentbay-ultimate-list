@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-14.md) · [Next →](software-development-e36077-16.md)
 
-10,671 listings · Page 15 of 54
+10,677 listings · Page 15 of 54
 
 - **cross-account-inventory-compare** — [Website](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent/blob/9a9f9b118215198283b6fb171342deb62cfbd1ad/devops-agent-cn-management/cross-account-inventory-compare/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent>) · **License: MIT** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — cross-account-inventory-compare is listed as an agent skill. Its catalogue topics include software engineering.
 - **cross-account-security-posture-check** — [Website](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent/blob/9a9f9b118215198283b6fb171342deb62cfbd1ad/devops-agent-cn-management/cross-account-security-posture-check/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent>) · **License: MIT** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — cross-account-security-posture-check is listed as an agent skill. Its catalogue topics include software engineering.

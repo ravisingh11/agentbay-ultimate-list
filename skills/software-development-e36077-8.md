@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-7.md) · [Next →](software-development-e36077-9.md)
 
-10,671 listings · Page 8 of 54
+10,677 listings · Page 8 of 54
 
 - **baoyu-infographic** — [Website](<https://github.com/microsoft/frontier-ai-governance-rvas/blob/653b12ebe42d8d4fb0ce41896196cb51189927a9/.agents/skills/baoyu-infographic/SKILL.md>) · [GitHub](<https://github.com/microsoft/frontier-ai-governance-rvas>) · **License: MIT** · **★ 1** (as of 2026-10-31) · **Microsoft · Official source** — baoyu-infographic is listed as an agent skill. Its catalogue topics include software engineering.
 - **bar-prep-questions** — [Website](<https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/bar-prep-questions/SKILL.md>) · [GitHub](<https://github.com/anthropics/claude-for-legal>) · **License: Apache-2.0** · **★ 9,932** (as of 2026-11-08) · **Anthropic · Official source** — bar-prep-questions is listed as an agent skill. Its catalogue topics include software engineering.

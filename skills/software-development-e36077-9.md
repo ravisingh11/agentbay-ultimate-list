@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-8.md) · [Next →](software-development-e36077-10.md)
 
-10,671 listings · Page 9 of 54
+10,677 listings · Page 9 of 54
 
 - **breaking-changes** — [Website](<https://github.com/modelcontextprotocol/csharp-sdk/blob/deb6afa98d49c4dc9a43715dd9b1036b78e8d863/.github/skills/breaking-changes/SKILL.md>) · [GitHub](<https://github.com/modelcontextprotocol/csharp-sdk>) · **License: Apache-2.0** · **★ 4,605** (as of 2026-10-31) · **Model Context Protocol · Official source** — breaking-changes is listed as an agent skill. Its catalogue topics include software engineering and MCP tool integration.
 - **breakthrough-edu/breakthrough-whatsapp-triage** — [Website](<https://github.com/breakthrough-edu/breakthrough-whatsapp-triage>) · [GitHub](<https://github.com/breakthrough-edu/breakthrough-whatsapp-triage>) · **License: MIT** · **★ 1** (as of 2026-11-08) — breakthrough-edu/breakthrough-whatsapp-triage is listed as an agent-skill repository. Its catalogue topics include software engineering.

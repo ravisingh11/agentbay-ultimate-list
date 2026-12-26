@@ -23,13 +23,34 @@ class BinomialProviderTests(unittest.TestCase):
   self.assertEqual(len(added),1)
   added,_=finder.propose({'skills':[{**row,'repository':'ravisingh11/unrelated'}],'repositories':{}},[],curation,catalog.PREFERRED_PROVIDERS,verify=lambda _:meta)
   self.assertEqual(added,[])
+ def test_smart_testing_is_listed_with_approved_identity_and_pin(self):
+  rows=json.loads((ROOT/'skills/catalog.json').read_text())
+  row=next(r for r in rows if r['name']=='elevate-smart-testing')
+  self.assertEqual(row['id'],'community:a53d2142-ab91-5e6f-bc61-4a8cebaa2904')
+  self.assertEqual(row['website_url'],'https://github.com/ravisingh11/elevate/blob/a35c1793a8ae8e630c2a98a07c6bc15ecaf4525b/skills/elevate-smart-testing/SKILL.md')
+  self.assertEqual(row['license'],'MIT')
  def test_curated_skills_match_reviewed_sources_and_mit_notices(self):
   review=json.loads((ROOT/'data/elevate-source-migration-2026-12-15.json').read_text())
   expected={'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+f['path'] for f in review['skills']}
   rows=json.loads((ROOT/'skills/catalog.json').read_text());rows=[r for r in rows if r['repository_url']=='https://github.com/'+review['repository']]
   self.assertEqual(len(expected),34);disabled=json.loads((ROOT/'data/disabled-skills.json').read_text())['skills'];blocked={r['path'] for r in disabled if r.get('decision')=='quality-disabled' and r['repository']==review['repository']}
   expected={url for url in expected if url.split('/blob/'+review['revision']+'/')[1] not in blocked}
-  self.assertEqual(len(rows),32);self.assertEqual({r['website_url']for r in rows},expected)
+  historical=[r for r in rows if r['website_url'] in expected]
+  self.assertEqual(len(historical),32);self.assertEqual({r['website_url']for r in historical},expected)
+  historical_by_id={r['id']:r for r in historical}
+  for source in review['skills']:
+   if source['path'] not in blocked:
+    self.assertEqual(historical_by_id[source['id']]['name'],source['name'])
+    self.assertEqual(historical_by_id[source['id']]['website_url'],'https://github.com/'+review['repository']+'/blob/'+review['revision']+'/'+source['path'])
+  additions=json.loads((ROOT/'data/curation.json').read_text())['additions']
+  newer=[a for a in additions if a['fields']['repository_url']=='https://github.com/'+review['repository']]
+  self.assertEqual({r['id'] for r in rows},{r['id'] for r in historical}|{a['id'] for a in newer})
+  for addition in newer:
+   row=next(r for r in rows if r['id']==addition['id'])
+   self.assertEqual(row['website_url'],addition['fields']['website_url'])
+   self.assertEqual(row['name'],addition['fields']['name'])
+   license_url=row['website_url'].removesuffix('SKILL.md')+'LICENSE'
+   self.assertIn(license_url,{e['url'] for e in addition['evidence']})
   self.assertEqual(len({r['id']for r in rows}),len(rows))
   original_ids={
    'elevate-bug-hunter':'community:c96b6c88-c1d9-5e89-9310-a177dff09aca',
@@ -43,7 +64,7 @@ class BinomialProviderTests(unittest.TestCase):
   self.assertEqual({name:current_ids[name] for name in original_ids},original_ids)
   paths={f['path'] for f in review['tree']}
   for r in rows:
-   self.assertIn('skills/'+r['name']+'/LICENSE',paths)
+   if r in historical:self.assertIn('skills/'+r['name']+'/LICENSE',paths)
    self.assertEqual(r['preferred_provider'],'Elevate');self.assertEqual(r['license'],'MIT');self.assertFalse(r['recommended'])
 if __name__=='__main__':unittest.main()
 

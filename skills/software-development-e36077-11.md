@@ -4,7 +4,7 @@
 
 [Skills index](README.md) · [Home](../README.md) · [← Previous](software-development-e36077-10.md) · [Next →](software-development-e36077-12.md)
 
-10,671 listings · Page 11 of 54
+10,677 listings · Page 11 of 54
 
 - **china-incident-rca** — [Website](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent/blob/9a9f9b118215198283b6fb171342deb62cfbd1ad/devops-agent-cn-management/china-incident-rca/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent>) · **License: MIT** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — china-incident-rca is listed as an agent skill. Its catalogue topics include software engineering.
 - **china-incident-triage** — [Website](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent/blob/9a9f9b118215198283b6fb171342deb62cfbd1ad/devops-agent-cn-management/china-incident-triage/SKILL.md>) · [GitHub](<https://github.com/aws-samples/sample-skills-for-AWS-Devops-agent>) · **License: MIT** · **★ 6** (as of 2026-11-08) · **Amazon Web Services · Official source** — china-incident-triage is listed as an agent skill. Its catalogue topics include software engineering.

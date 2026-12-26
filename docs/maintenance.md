@@ -79,6 +79,22 @@ python3 scripts/catalog.py refresh --site-source /path/to/agentbay/public
 
 This verifies every fetched static source against its local bytes. A mismatch fails before output changes. It does not import application code. The website deployment helper may invoke this command when this data repository exists at its configured local path.
 
+## Automated Elevate additions
+
+Approved new Elevate packages can arrive through a focused data-only pull request.
+The importer compares the approved catalogue and Finder by exact pinned source
+URL and preserves existing IDs, source revisions and explicit exclusions. It adds
+only listing facts and public source and license evidence to
+`data/curation.json`. The renderer generates the catalogue descriptions locally.
+Changed packages, license terms and removals require separate review.
+
+The catalogue renderer creates the downloads, browsing pages, summary provenance
+and manifest. Before merge, require the normal checks and verify exact accepted
+IDs, names and pinned URLs against the approved source, plus manifest integrity.
+The importer verifies the merged catalogue before publishing a new website
+listing. A repeat run with the same approved packages produces no changes.
+The normal review rules and branch protections apply.
+
 ## Review and publish
 
 Use a focused branch and pull request for imports and curation changes. Review counts, exclusions, alias changes, sources and generated output. Check that no private data, copied publisher prose or unsupported claims have entered the list. CI validates the same offline outputs as contributors can reproduce locally.
