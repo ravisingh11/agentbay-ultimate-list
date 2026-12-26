@@ -18,6 +18,19 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(result['name'],'agentbay-skill-installer')
         self.assertGreater(result['bytes'],0)
 
+    def test_selected_skill_scope_and_pinned_commands(self):
+        text = (ROOT / installer.RELATIVE).read_text()
+        policy = text.split('## Choose install or one-time use', 1)[1].split('## Establish readiness', 1)[0]
+        self.assertIn('all projects on this computer by default', policy)
+        self.assertIn('only when the user explicitly requests installation in a particular repository', policy)
+        self.assertNotIn('unless the user explicitly requests global installation', policy)
+        add = [line for line in policy.splitlines() if line.startswith(f'npx skills@{installer.CLI_VERSION} add ')]
+        pinned = f'npx skills@{installer.CLI_VERSION} add https://github.com/OWNER/REPOSITORY/tree/COMMIT/PATH_TO_SKILL --skill SKILL_NAME --agent codex'
+        self.assertEqual(add, [pinned + ' --global', pinned])
+        self.assertIn('list --global --agent codex', text)
+        self.assertIn('one-time use', policy)
+        self.assertIn('install or apply it only when the user requests', text)
+
     def test_stage_and_verify_identical_candidate(self):
         with tempfile.TemporaryDirectory() as directory:
             output=pathlib.Path(directory)

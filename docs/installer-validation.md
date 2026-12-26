@@ -92,7 +92,7 @@ Reproduce with the [real GitHub route procedure](public-release.md#verify-the-re
 
 For the input “Excel to PDF”, require inspection of the actual converter instructions and prerequisites. A PDF-to-Excel or Excel-to-Markdown match is not a successful recommendation. Check that AgentBay searches its repository catalogue even when no conversion skill is installed; catalogue access failures must remain visible. An unavailable connector must be reported before task execution.
 
-Project-scoped installation remains the default. Check Codex native discovery for the package `agentbay-skill-installer` with display name **AgentBay**. An explicit user-wide install may use `--global`; do not silently add a second installation to fix a wrong-project chat. File parity, native discovery and task execution are distinct outcomes. See PR evidence for the exact source hash and checks performed on a candidate; these criteria alone are not a new desktop or model-backed pass.
+Check Codex native discovery for the package `agentbay-skill-installer` with display name **AgentBay**. In an isolated home, ask AgentBay to install a selected skill while working in one repository. Verify user-wide discovery from a second repository and no project skill or lock changes. For a different skill, explicitly request “only in this repo” and verify discovery only in that repository. A discovery-only request should add neither kind of installation. File parity, native discovery and task execution are distinct outcomes. See PR evidence for the exact source hash and checks performed on a candidate; these criteria alone are not a new desktop or model-backed pass.
 
 ### October 29: native Codex first-use regression
 
