@@ -434,3 +434,7 @@ The [source review](../data/provider-expansion-review-2026-12-18.json) records
 and package variants omitted from the batch. Each provider is scoped to its
 reviewed repository. The catalogue adds 27 listings and pins the existing
 `nx-workspace` listing to its verified source while preserving its ID.
+
+### Advisory adaptations
+
+The Meta reseller checklist and Google Flash Design Grid are standalone AgentBay adaptations. Their catalogue entries point to immutable package revisions. Each ZIP contains only the adapted instructions, upstream license, attribution notice and provenance. Keep the [package manifest](../downloads/adapted-advisory-manifest.json) in sync with the ZIPs and verify its hashes when updating either package.
